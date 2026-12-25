@@ -13,8 +13,9 @@ Checks (docs/architecture.md 3.6, the parts that exist in batch 1a):
   reproducible   normalized records and the distribution report are byte-identical to a
                  fresh rebuild from the raw change log
   snapshots      snapshot manifest fields; sha256 matches if the file is in build/
-  integrations   integrations/textile-quality-cases.json is valid; if it is not empty,
-                 every left-hand id must exist in vocab/ (there is no vocab/ in 1a)
+  integrations   integrations/us-reg-monitor.json is the only file in integrations/ (D-25), names
+                 its target repository, and is valid; if it is not empty, every left-hand id
+                 must exist in vocab/ (there is no vocab/ in 1a). The other repository is never read
   sources        sources.md registers SR-01 to SR-04 with official links, and R-01
 Batch 1b adds (docs/architecture.md 3.6, section 4):
   decisions      docs/decisions.md is the only decision log: D-xx and R-xx numbers unique and contiguous;
@@ -80,7 +81,8 @@ DROP_RATIO = 0.99
 URL_RE = re.compile(r"^https://www\.cpsc\.gov/Recalls/\d{4}/\S+$")
 DAY_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 TS_RE = re.compile(r"^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}Z$")
-INTEGRATION = C.ROOT / "integrations" / "textile-quality-cases.json"
+INTEGRATION = C.ROOT / "integrations" / "us-reg-monitor.json"
+INTEGRATION_TARGET = "SAPPORORONIN/us-reg-monitor"  # D-25 (replaces the D-09 target)
 SOURCES = C.ROOT / "sources.md"
 
 
@@ -250,11 +252,17 @@ def vocab_ids():
 
 
 def check_integrations(res):
+    others = sorted(p.name for p in INTEGRATION.parent.iterdir() if p.name != INTEGRATION.name) \
+        if INTEGRATION.parent.is_dir() else []
+    if others:
+        res.fail("integrations", f"integrations/ may only hold {INTEGRATION.name} (D-25); also found {others}")
     try:
         data = json.loads(INTEGRATION.read_text(encoding="utf-8"))
     except Exception as exc:  # noqa: BLE001
         res.fail("integrations", f"{INTEGRATION.name} missing or not JSON: {exc}")
         return
+    if data.get("target") != INTEGRATION_TARGET:
+        res.fail("integrations", f"{INTEGRATION.name}: 'target' must be {INTEGRATION_TARGET!r} (D-25)")
     maps = data.get("mappings")
     if not isinstance(maps, list):
         res.fail("integrations", "'mappings' must be a list")

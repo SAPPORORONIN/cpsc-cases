@@ -152,13 +152,41 @@ class EndToEnd(unittest.TestCase):
         r.run("scripts/report.py")
         r.mark_uploaded()
         self.assertEqual(r.run("scripts/check.py", "--data-layer-only").returncode, 0)
-        path = r.dir / "integrations" / "textile-quality-cases.json"
+        path = r.dir / "integrations" / "us-reg-monitor.json"
         data = json.loads(path.read_text())
         data["mappings"] = [{"cpsc_cases_id": "flammability-sleepwear", "external_id": "flammability"}]
         path.write_text(json.dumps(data))
         p = r.run("scripts/check.py", "--data-layer-only")
         self.assertEqual(p.returncode, 1)
         self.assertIn("[integrations]", p.stdout)
+
+    def _data_layer_ready(self):
+        r = self.repo
+        r.write_feed([A, B])
+        self.assertEqual(r.fetch().returncode, 0)
+        r.run("scripts/normalize.py")
+        r.run("scripts/report.py")
+        r.mark_uploaded()
+        self.assertEqual(r.run("scripts/check.py", "--data-layer-only").returncode, 0)
+        return r
+
+    def test_integrations_only_the_d25_file(self):
+        """D-25: the link target is us-reg-monitor only; a leftover mapping file for another repo fails."""
+        r = self._data_layer_ready()
+        (r.dir / "integrations" / "textile-quality-cases.json").write_text('{"mappings": []}')
+        p = r.run("scripts/check.py", "--data-layer-only")
+        self.assertEqual(p.returncode, 1)
+        self.assertIn("integrations/ may only hold us-reg-monitor.json", p.stdout)
+
+    def test_integrations_target_must_be_us_reg_monitor(self):
+        r = self._data_layer_ready()
+        path = r.dir / "integrations" / "us-reg-monitor.json"
+        data = json.loads(path.read_text())
+        data["target"] = "SAPPORORONIN/textile-quality-cases"
+        path.write_text(json.dumps(data))
+        p = r.run("scripts/check.py", "--data-layer-only")
+        self.assertEqual(p.returncode, 1)
+        self.assertIn("'target' must be 'SAPPORORONIN/us-reg-monitor'", p.stdout)
 
     def test_bad_structure_is_rejected_before_writing(self):
         r = self.repo

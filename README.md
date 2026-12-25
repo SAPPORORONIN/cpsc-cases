@@ -20,9 +20,9 @@ data/recalls/recalls.jsonl          标准化记录（2020 年起全接口，未
 reports/distribution-1a.md          全量分布报告（自动生成，不手改）
 reports/distribution-1a.json        同一份报告的机器可读版，给 1b 用
 config/keywords-1a.json             分布报告用的诊断关键词（不是 1b 冻结的筛选词表）
-integrations/textile-quality-cases.json   将来联动的映射文件，构建阶段为空
+integrations/us-reg-monitor.json    将来和 SAPPORORONIN/us-reg-monitor 联动的映射文件，目前为空（D-25）
 docs/architecture.md、docs/plan.md  定稿方案（架构为准）
-docs/decisions.md                   决策日志和评审来源的唯一正本（D-01 至 D-22，R-01 至 R-02）
+docs/decisions.md                   决策日志和评审来源的唯一正本（D-01 至 D-25，R-01 至 R-02）
 rules/filter.json、rules/overrides.json             收录筛选规则和人工覆盖表
 rules/classify.json、rules/classify_overrides.json 四维分类规则和人工标签
 rules/prevention_map.json           失效机理 → 预防环节对应表（推断，第 2 批）
@@ -80,7 +80,7 @@ python3 -m unittest discover -s tests         # 测试
 | structure | 标准化记录必填字段、日期格式、链接是 cpsc.gov 召回公告地址、RecallID 不重复、日期在 2020-01-01 之后 | 不合并 |
 | reproducible | 标准化记录和分布报告与从原始数据重新生成的结果逐字节相同 | 不合并 |
 | snapshots | 快照清单字段齐全，本地有文件时哈希一致；未上传到 Release 的算失败（D-14）；Release 附件哈希由 `snapshot_release.py verify` 核对 | 不合并 |
-| integrations | 映射文件合法；不为空时左边的 id 必须在 `vocab/`（1a 没有词表，所以必须为空） | 不合并 |
+| integrations | `integrations/` 只有 `us-reg-monitor.json` 一个文件（D-25），`target` 对得上，文件合法；不为空时左边的 id 必须在 `vocab/`（1a 没有词表，所以必须为空）；不读外部仓库 | 不合并 |
 | sources | `sources.md` 登记了 SR-01 至 SR-04（带官方链接）和 R-01 | 不合并 |
 | decisions | `docs/decisions.md` 的 D、R 编号唯一且连续；方案第 8 节只留链接（R-02） | 不合并 |
 | vocab | 词表 id 唯一；已发布 id 不能删除或改名 | 不合并 |

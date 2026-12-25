@@ -1,0 +1,5 @@
+{
+  "_note": "Link point for a future connection to SAPPORORONIN/us-reg-monitor (architecture.md section 6). Empty until the link is designed (decision D-25, which replaces the D-09 target SAPPORORONIN/textile-quality-cases). Each entry will be {\"cpsc_cases_id\": <id in vocab/>, \"external_id\": <id in the other repository>}. check.py only verifies the left-hand id and never reads the other repository.",
+  "target": "SAPPORORONIN/us-reg-monitor",
+  "mappings": []
+}
