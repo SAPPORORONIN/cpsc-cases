@@ -220,7 +220,7 @@
 
 ## 8. 类目关键词命中分布（只是描述，不是筛选）
 
-关键词取自 `plan.md` 2.2–2.4 和 `architecture.md` 3.6.2（见 `config/keywords-1a.json`），在标题、产品名、产品描述、召回描述四处做整词、不分大小写、可带复数的匹配。“任一处”是四处任一命中；“标题或产品名”更接近 1b 会用的强信号。
+关键词取自 `docs/plan.md` 2.2–2.4 和 `docs/architecture.md` 3.6.2（见 `config/keywords-1a.json`），在标题、产品名、产品描述、召回描述四处做整词、不分大小写、可带复数的匹配。“任一处”是四处任一命中；“标题或产品名”更接近 1b 会用的强信号。
 
 ### apparel
 
@@ -396,7 +396,7 @@
   - 1 × 'About 1.06 million'
   - 1 × 'About 1.1 million pairs of gloves'
   - 1 × 'About 1.3 million'
-- 一条召回有多个产品行的 0/2393（0.0%），Units 要按召回汇总（第 4 节口径），1b 处理。
+- 一条召回有多个产品行的 0/2393：每条召回只有一个产品行，Units 就是这一行的 NumberOfUnits，不用汇总。
 - RemedyOptions：Refund 1380，Repair 694，Replace 486，Dispose 15，New Instructions 10，Inspect 4，Label 3，No Remedy Available 2，Consumers should immediately stop using the recalled boilers and contact NTI Boilers to arrange to have a certified technician install the repair at no cost to the consumer. Consumers who must continue using the boiler while awaiting repair should have working smoke and carbon monoxide alarms in their homes. 1，R 1
 - 产地（ManufacturerCountries，按记录，前 15）：China 1504，United States 376，Vietnam 92，Taiwan 84，Mexico 62，India 48，Canada 33，Thailand 22，Japan 20，Indonesia 17，Malaysia 15，Cambodia 14，Italy 14，Austria 13，Turkey 13
 - Injuries 有文字的 2390/2393（99.9%）；这一栏是叙述句（如“has received N reports …”），不是结构化计数，1b 若要统计伤害/死亡需另写解析规则。
@@ -422,6 +422,7 @@
 | 没有危害描述 | 2 |
 | 链接写法不统一（已统一） | 135 |
 | 链接开头写错（已修正） | 2 |
+| 链接指向另一条召回（按标题和链接的主体词判断） | 1 |
 | 链接重复 | 2 |
 
 ### LastPublishDate 早于召回日期
@@ -496,6 +497,10 @@
 
 - [23-137](https://www.cpsc.gov/Recalls/2023/TJX-Recalls-Office-Chairs-Due-to-Fall-Hazard) 2023-03-02 RecallID 9546：原始链接：hhttps://www.cpsc.gov/Recalls/2023/TJX-Recalls-Office-Chairs-Due-to-Fall-Hazard
 - [26-479](https://www.cpsc.gov/Recalls/2026/Minka-Lighting-Group-Recalls-Bardon-Series-Pendant-Light-Fixtures-Due-to-Risk-of-Serious-Injury-or-Death-from-an-Impact-Hazard) 2026-05-14 RecallID 10766：原始链接：https:/www.cpsc.gov/Recalls/2026/Minka-Lighting-Group-Recalls-Bardon-Series-Pendant-Light-Fixtures-Due-to-Risk-of-Serious-Injury-or-Death-from-an-Impact-Hazard
+
+### 链接指向另一条召回（按标题和链接的主体词判断）
+
+- [22-164](https://www.cpsc.gov/Recalls/2022/Aurohealth-Recalls-Walgreens-Brand-Acetaminophen-Due-to-Failure-to-Meet-Child-Resistant-Packaging-Requirement-Risk-of-Poisoning) 2022-06-16 RecallID 9330：标题：Aurohealth Recalls Kroger Brand Acetaminophen Due to Failure to Meet Child Resistant Packaging Requirement; Risk of Poisoning；链接的主体词和同链接的另一条召回更吻合
 
 ### 链接重复
 

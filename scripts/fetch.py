@@ -5,7 +5,7 @@ Usage:
   python3 scripts/fetch.py --mode incremental   # LastPublishDate in the last N days
   python3 scripts/fetch.py --mode full --from-dir DIR   # use saved year files instead of the network
 
-What it writes (architecture.md 3.2):
+What it writes (docs/architecture.md 3.2):
   data/raw/changes/YYYY-MM.jsonl.gz  new and changed records in scope (RecallDate >= 2020-01-01),
                                      plus "missing" events after a full fetch
   data/raw/fetch-log.jsonl           one line per run (counts used by the drop check)
@@ -14,7 +14,7 @@ What it writes (architecture.md 3.2):
 
 Before anything is written, the response is checked: every item must be an
 object with an integer RecallID, and a full fetch must not have fewer than 99%
-of the records of the previous full fetch (architecture.md 3.6.3).
+of the records of the previous full fetch (docs/architecture.md 3.6.3).
 """
 from __future__ import annotations
 
@@ -32,7 +32,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import common as C  # noqa: E402
 
 USER_AGENT = "cpsc-cases-fetcher/1.0 (open-source recall dashboard)"
-DROP_RATIO = 0.99  # initial threshold, architecture.md 3.6.3
+DROP_RATIO = 0.99  # initial threshold, docs/architecture.md 3.6.3
 
 
 class FetchError(RuntimeError):

@@ -3,7 +3,7 @@
 Output: data/recalls/recalls.jsonl, one recall per line, sorted by RecallID.
 
 Normalization only unifies formats; it never rewrites the official text
-(architecture.md 3.2):
+(docs/architecture.md 3.2):
   - dates -> YYYY-MM-DD (the API returns YYYY-MM-DDT00:00:00)
   - URL   -> https://www.cpsc.gov/... : http -> https, cpsc.gov -> www.cpsc.gov,
              obvious scheme typos (hhttps://, https:/), spaces percent-encoded,

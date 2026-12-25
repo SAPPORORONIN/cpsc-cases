@@ -64,6 +64,18 @@ def tokens(text):
             if len(t) > 2 and t not in STOP}
 
 
+def subject_overlap(r):
+    """Share of title words before "Due to" that also appear in the link slug before "Due-to".
+
+    Returns None when either side has no words.
+    """
+    slug = urllib.parse.unquote((r["url"] or "").split("?", 1)[0].rstrip("/").rsplit("/", 1)[-1]).replace("-", " ")
+    t_subj = re.split(r"\bDue\W{0,2}to\b", r["title"] or "", maxsplit=1, flags=re.I)[0]
+    u_subj = re.split(r"\bDue\W{0,2}to\b", slug, maxsplit=1, flags=re.I)[0]
+    tt, st = tokens(t_subj), tokens(u_subj)
+    return len(tt & st) / len(tt) if tt and st else None
+
+
 def due_to_phrase(title):
     m = re.search(r"\bDue to (.+)$", title or "", re.I)
     if not m:
@@ -344,7 +356,7 @@ def build_report():
         "product_descriptions": lambda r: " | ".join(p["description"] or "" for p in r["products"]),
         "description": lambda r: r["description"] or "",
     }
-    w("关键词取自 `plan.md` 2.2–2.4 和 `architecture.md` 3.6.2（见 `config/keywords-1a.json`），在标题、产品名、产品描述、召回描述四处做整词、不分大小写、可带复数的匹配。“任一处”是四处任一命中；“标题或产品名”更接近 1b 会用的强信号。")
+    w("关键词取自 `docs/plan.md` 2.2–2.4 和 `docs/architecture.md` 3.6.2（见 `config/keywords-1a.json`），在标题、产品名、产品描述、召回描述四处做整词、不分大小写、可带复数的匹配。“任一处”是四处任一命中；“标题或产品名”更接近 1b 会用的强信号。")
     w("")
     group_hits = {}
     J["keywords"] = {}
@@ -417,7 +429,10 @@ def build_report():
         for v, c in mc(other, 12):
             w(f"  - {c} × {v[:120]!r}")
     multi = sum(1 for r in rows if len(r["products"]) > 1)
-    w(f"- 一条召回有多个产品行的 {multi}/{n}（{pct(multi, n)}），Units 要按召回汇总（第 4 节口径），1b 处理。")
+    if multi:
+        w(f"- 一条召回有多个产品行的 {multi}/{n}（{pct(multi, n)}），这些召回的 Units 要按召回汇总，1b 处理。")
+    else:
+        w(f"- 一条召回有多个产品行的 0/{n}：每条召回只有一个产品行，Units 就是这一行的 NumberOfUnits，不用汇总。")
     J["units_kinds"] = dict(uk)
     J["multi_product_records"] = multi
     ro = Counter(o["option"] for r in rows for o in r["remedy_options"])
@@ -476,15 +491,9 @@ def build_report():
                        "recall_date": r["recall_date"], "url": r["url"], "detail": detail})
 
     for r in rows:
-        slug = urllib.parse.unquote((r["url"] or "").split("?", 1)[0].rstrip("/").rsplit("/", 1)[-1]).replace("-", " ")
-        # Compare the part before "Due to" (what was recalled, by whom) in the title and in the link.
-        t_subj = re.split(r"\bDue\W{0,2}to\b", r["title"] or "", maxsplit=1, flags=re.I)[0]
-        u_subj = re.split(r"\bDue\W{0,2}to\b", slug, maxsplit=1, flags=re.I)[0]
-        tt, st = tokens(t_subj), tokens(u_subj)
-        if tt and st:
-            overlap = len(tt & st) / len(tt)
-            if overlap < 0.34:
-                add("标题与链接不符（“Due to”前的部分词重合 < 34%）", r, f"重合 {overlap:.0%}；标题：{r['title']}")
+        overlap = subject_overlap(r)
+        if overlap is not None and overlap < 0.34:
+            add("标题与链接不符（“Due to”前的部分词重合 < 34%）", r, f"重合 {overlap:.0%}；标题：{r['title']}")
         if r["recall_number_prefix"] and r["recall_number_prefix"] != fy_two_digits(r["recall_date"]):
             add("编号前缀与日期推算财年不符", r, f"编号前缀 {r['recall_number_prefix']}，按日期推算 {fy_two_digits(r['recall_date'])}")
         if r["url_year"] and r["url_year"] % 100 != int(fy_two_digits(r["recall_date"])):
@@ -512,10 +521,20 @@ def build_report():
     for r in rows:
         if r["recall_number"] and numbers[r["recall_number"]] > 1:
             add("召回编号重复", r, f"编号 {r['recall_number']} 出现 {numbers[r['recall_number']]} 次")
-    urls = Counter(r["url"] for r in rows if r["url"])
+    by_url = defaultdict(list)
     for r in rows:
-        if r["url"] and urls[r["url"]] > 1:
-            add("链接重复", r, f"同一链接出现 {urls[r['url']]} 次")
+        if r["url"]:
+            by_url[r["url"]].append(r)
+    for url, group in sorted(by_url.items()):
+        if len(group) < 2:
+            continue
+        scores = {g["recall_id"]: subject_overlap(g) or 0.0 for g in group}
+        best = max(scores.values())
+        for r in group:
+            add("链接重复", r, f"同一链接出现 {len(group)} 次")
+            if scores[r["recall_id"]] < best:
+                add("链接指向另一条召回（按标题和链接的主体词判断）", r,
+                    f"标题：{r['title']}；链接的主体词和同链接的另一条召回更吻合")
     if log and log.get("segment_conflicts"):
         for rid in log["segment_conflicts"]:
             issues.append({"kind": "分段重叠且内容不同", "recall_id": rid, "recall_number": None, "recall_date": None, "url": None, "detail": ""})

@@ -1,5 +1,5 @@
 {
-  "_note": "Batch 1a diagnostic keyword lists, copied from plan.md 2.2-2.4 and architecture.md 3.6.2. Used only to describe the distribution of the full data. They are NOT the frozen filter vocabulary; batch 1b freezes that after reviewing this report. Matching: case-insensitive, whole word, optional plural s/es.",
+  "_note": "Batch 1a diagnostic keyword lists, copied from docs/plan.md 2.2-2.4 and docs/architecture.md 3.6.2. Used only to describe the distribution of the full data. They are NOT the frozen filter vocabulary; batch 1b freezes that after reviewing this report. Matching: case-insensitive, whole word, optional plural s/es.",
   "fields": ["title", "product_names", "product_descriptions", "description"],
   "groups": {
     "apparel": ["pajama", "pyjama", "sleepwear", "nightgown", "robe", "loungewear", "sleep sack", "wearable blanket", "hoodie", "sweatshirt", "jacket", "coat", "outerwear", "sweater", "cardigan", "shirt", "dress", "skirt", "pants", "leggings", "shorts", "swimsuit", "bodysuit", "onesie", "romper", "costume", "hat", "scarf", "gloves", "socks", "bib", "clothing", "garment", "apparel"],

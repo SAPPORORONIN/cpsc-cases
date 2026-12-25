@@ -2,7 +2,7 @@
 
   python3 scripts/check.py
 
-Checks (architecture.md 3.6, the parts that exist in batch 1a):
+Checks (docs/architecture.md 3.6, the parts that exist in batch 1a):
   raw-log        change log parses; every event has a valid type, an integer RecallID,
                  a fetch time; the stored sha256 matches the record; only in-scope records
   fetch-log      each run line has the required fields
