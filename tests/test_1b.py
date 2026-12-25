@@ -114,8 +114,9 @@ class ClassifyTests(unittest.TestCase):
         self.assertEqual(classify.parse_units("About 111,000 units have been sold in the United States and about 1,800 in Mexico"), (111000, "about"))
         self.assertEqual(classify.parse_units("4008"), (4008, "plain"))
         self.assertEqual(classify.parse_units("Several"), (None, "unparsed"))
-        self.assertEqual(classify.injury_flags("None reported"), {"injury_reported": False, "death_reported": False})
-        self.assertEqual(classify.injury_flags("The firm has received 3 reports. No injuries have been reported."), {"injury_reported": False, "death_reported": False})
+        none = {"injury_reported": False, "death_reported": False, "hazard_event_reported": False, "hazard_event_quote": ""}  # event flag: D-21
+        self.assertEqual(classify.injury_flags("None reported"), none)
+        self.assertEqual(classify.injury_flags("The firm has received 3 reports. No injuries have been reported."), none)
         self.assertTrue(classify.injury_flags("Two girls became entrapped and died due to asphyxia.")["death_reported"])
         self.assertTrue(classify.injury_flags("including 17 reports of burn injuries")["injury_reported"])
 

@@ -28,8 +28,12 @@ UNITS_ABOUT = re.compile(r"about\s+([\d][\d,]*(?:\.\d+)?)\s*(million|thousand)?"
 UNITS_PLAIN = re.compile(r"^\s*([\d][\d,]*)\s*(?:units?)?\s*(?:\(|$)", re.I)
 DEATH = re.compile(r"\b(died|deaths?|fatalit(?:y|ies)|fatal)\b", re.I)
 NO_DEATH = re.compile(r"\bno (?:reports? of )?(?:deaths?|fatalit)", re.I)
-INJURY = re.compile(r"\b(burns?|burned|injur(?:y|ies)|blisters?|hospital\w*|shock injuries|died|asphyxia|lacerat\w+)\b", re.I)
+INJURY = re.compile(r"\b(burns?|burned|injur(?:y|ies|ed)|blisters?|hospital\w*|shock injuries|died|asphyxia|lacerat\w+|scratch(?:es|ed)?|pinched)\b", re.I)
 NO_INJURY_SENT = re.compile(r"\bno (?:incidents (?:or|and) )?injur", re.I)
+# "No incidents of children putting snaps in their mouths or injuries have been reported." (22-709, 22-710):
+# a sentence that opens with "No", has no digit or number word, and ends in "... have/has been reported" is a
+# negative report as a whole (batch 2+3 fix).
+NO_SENT_REPORTED = re.compile(r"^\s*no\b(?!.*\b(?:\d|one|two|three|four|five|six|seven|eight|nine|ten)\b).*\b(?:have|has) been reported\.?\s*$", re.I)
 
 
 def load_vocab():
@@ -76,12 +80,62 @@ def parse_units(raw):
     return None, "unparsed"
 
 
+# Hazard event reported (D-21): the Injuries text says the hazard actually happened (a child choked or swallowed a
+# part, someone was entrapped or strangled, a product caught fire), with or without an injury. A child putting a
+# part in the mouth is NOT an event (D-22). Shown beside the
+# injury and death flags; NOT part of the risk-card threshold. Injury or death reported implies an event.
+EVENT = re.compile(r"\b(chok(?:ed|ing)|gagg(?:ed|ing)|swallow(?:ed|ing)|ingest(?:ed|ing|ion)|aspirat(?:ed|ion)|entrapped|"
+                   r"entrapment|became trapped|strangl\w+|caught (?:on )?fire|catching fire|fires?|flames?|charring|burning|smok(?:e|ing)|sparking)\b", re.I)
+HAS_NUMBER = re.compile(r"\b(?:\d+|one|two|three|four|five|six|seven|eight|nine|ten)\b", re.I)
+
+
+# D-22: a regulation label must rest on text that cites a rule (standard, ban, regulation, requirement, law, Act,
+# "violate", "mandatory", "substantial product hazard"), never on a substance or mechanism keyword alone
+# (27-028 "higher phthalate concentration levels" and 22-044 "lead that exceed the maximums allowed" cite none).
+REG_WORD = re.compile(r"\b(standards?|bans?|banned|regulations?|rules?|requirements?|laws?|Act|violat\w*|mandatory|substantial product hazard)\b")
+
+
+def sentence_at(text, pos):
+    a = max(text.rfind(". ", 0, pos), text.rfind("? ", 0, pos), text.rfind("! ", 0, pos))
+    b = min([i for i in (text.find(". ", pos), text.find("? ", pos), text.find("! ", pos)) if i >= 0] or [len(text)])
+    return text[a + 2 if a >= 0 else 0:b + 1]
+
+
+def regulation_cited(text, m):
+    return bool(REG_WORD.search(sentence_at(text, m.start())))
+
+
+def hazard_event(text):
+    """Return (reported, quoted sentence or ""). A sentence counts when an event word appears and no "no"
+    stands before it in a sentence without a number ("No reports of choking" does not count)."""
+    for s in re.split(r"(?<=[.!?])\s+", text or ""):
+        m = EVENT.search(s)
+        if not m:
+            continue
+        if re.search(r"\bno\b", s[:m.start()], re.I) and not HAS_NUMBER.search(s):
+            continue
+        if NO_SENT_REPORTED.search(s):
+            continue
+        return True, s.strip()
+    return False, ""
+
+
 def injury_flags(text):
     text = text or ""
     sentences = re.split(r"(?<=[.!?])\s+", text)
     death = any(DEATH.search(s) and not NO_DEATH.search(s) for s in sentences)
-    injury = any(INJURY.search(s) and not NO_INJURY_SENT.search(s) for s in sentences)
-    return {"injury_reported": injury or death, "death_reported": death}
+    injury = any(INJURY.search(s) and not NO_INJURY_SENT.search(s) and not NO_SENT_REPORTED.search(s) for s in sentences)
+    event, quote_ = hazard_event(text)
+    if not event and (injury or death):
+        hit = next((s for s in sentences if (INJURY.search(s) or DEATH.search(s)) and not NO_INJURY_SENT.search(s) and not NO_SENT_REPORTED.search(s)), "")
+        m = INJURY.search(hit) or DEATH.search(hit)
+        # quote the clause that reports the injury, not a neighbouring clause (21-181: "a pinched lip", not the
+        # child putting parts in the mouth, which is not an event, D-22)
+        cut = max(hit.rfind(", ", 0, m.start()), hit.rfind(" and ", 0, m.start())) if m else -1
+        clause = hit[cut + (2 if hit[cut:cut + 2] == ", " else 5):] if cut >= 0 else hit
+        event, quote_ = True, (("…" if cut >= 0 else "") + clause.strip())
+    return {"injury_reported": injury or death, "death_reported": death,
+            "hazard_event_reported": event, "hazard_event_quote": quote_}
 
 
 def classify(rec, scope_row, rules, vocab, overrides):
@@ -116,6 +170,8 @@ def classify(rec, scope_row, rules, vocab, overrides):
     regs = []
     for r in rules["regulations"]:
         m = r["_re"].search(hazard)
+        if m and not regulation_cited(hazard, m):
+            m = None  # D-22: a regulation label needs the recall text to cite a rule, not just name a substance
         if m and r["label"] not in {x["id"] for x in regs}:
             regs.append({"id": r["label"], "rule": r["id"], "source": "rule", "quote": quote(hazard, m, 40)})
     ov = overrides.get(rec["recall_number_display"])

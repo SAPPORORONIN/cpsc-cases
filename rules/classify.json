@@ -333,7 +333,7 @@
     {
       "id": "R-1303",
       "label": "16cfr1303",
-      "re": "lead paint ban|paint[^.]{0,60}lead[^.]{0,40}(?:exceed|maximum)"
+      "re": "lead paint ban"
     },
     {
       "id": "R-LEAD",
@@ -343,7 +343,7 @@
     {
       "id": "R-1307",
       "label": "16cfr1307",
-      "re": "phthalates? (?:content )?(?:standard|ban)|prohibited phthalate|phthalate concentration"
+      "re": "phthalates? (?:content )?(?:standard|ban)|prohibited phthalate"
     },
     {
       "id": "R-1309",

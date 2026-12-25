@@ -1,0 +1,553 @@
+{
+  "_note": "失效机理 → 预防环节对应表（architecture 3.4、3.7 第 5 条）。整张表是按机理归纳的一般性推断，不是对任何一次召回原因的说明；页面一律标“推断”。只做定性归组，不给百分比，不说能拦住多少。每个机理至少一个环节，每个环节附一句理由；环节 id 必须在 vocab/prevention_stages.json 里。",
+  "version": "2-2",
+  "status": "final",
+  "inferred": true,
+  "map": [
+    {
+      "mechanism": "flam-child-sleepwear",
+      "stages": [
+        {
+          "stage": "design-spec",
+          "why": "立项时先定是紧身款还是阻燃款，尺码和版型按所选路线走。"
+        },
+        {
+          "stage": "material-acceptance",
+          "why": "面料按燃烧性要求准入。"
+        },
+        {
+          "stage": "testing-certification",
+          "why": "成衣按法规送检并出证书。"
+        },
+        {
+          "stage": "labeling-traceability",
+          "why": "紧身款的标签和吊牌要写对。"
+        },
+        {
+          "stage": "change-control",
+          "why": "换面料或换供应商后重新送检。"
+        }
+      ]
+    },
+    {
+      "mechanism": "flam-clothing-textiles",
+      "stages": [
+        {
+          "stage": "material-acceptance",
+          "why": "轻薄、起绒或拉毛面料在准入时就要有燃烧性依据。"
+        },
+        {
+          "stage": "testing-certification",
+          "why": "按法规送检。"
+        },
+        {
+          "stage": "change-control",
+          "why": "换面料、换后整理工艺后重新确认。"
+        }
+      ]
+    },
+    {
+      "mechanism": "flam-carpet-rug",
+      "stages": [
+        {
+          "stage": "material-acceptance",
+          "why": "纤维和背衬在准入时确认燃烧性。"
+        },
+        {
+          "stage": "testing-certification",
+          "why": "按法规送检。"
+        },
+        {
+          "stage": "change-control",
+          "why": "换料后重新送检。"
+        }
+      ]
+    },
+    {
+      "mechanism": "flam-mattress-pad",
+      "stages": [
+        {
+          "stage": "material-acceptance",
+          "why": "填充物和面料准入时确认燃烧性。"
+        },
+        {
+          "stage": "testing-certification",
+          "why": "按法规送检。"
+        },
+        {
+          "stage": "change-control",
+          "why": "换料后重新送检。"
+        }
+      ]
+    },
+    {
+      "mechanism": "flam-industry-standard",
+      "stages": [
+        {
+          "stage": "design-spec",
+          "why": "设计阶段确认适用哪项行业燃烧性标准。"
+        },
+        {
+          "stage": "testing-certification",
+          "why": "按该标准送检。"
+        }
+      ]
+    },
+    {
+      "mechanism": "flam-fabric-char",
+      "stages": [
+        {
+          "stage": "design-spec",
+          "why": "靠近热源使用的产品，设计时确定耐热要求。"
+        },
+        {
+          "stage": "material-acceptance",
+          "why": "面料按耐热要求准入。"
+        }
+      ]
+    },
+    {
+      "mechanism": "heat-protection-insufficient",
+      "stages": [
+        {
+          "stage": "design-spec",
+          "why": "隔热层结构和厚度在设计时定下。"
+        },
+        {
+          "stage": "material-acceptance",
+          "why": "材料按隔热要求准入。"
+        },
+        {
+          "stage": "testing-certification",
+          "why": "成品做隔热性能测试。"
+        }
+      ]
+    },
+    {
+      "mechanism": "att-snap",
+      "stages": [
+        {
+          "stage": "design-spec",
+          "why": "扣件型号要和面料厚度匹配。"
+        },
+        {
+          "stage": "incoming-inspection",
+          "why": "扣件来料检验。"
+        },
+        {
+          "stage": "in-process",
+          "why": "打扣设备的压力和首件拉力确认。"
+        },
+        {
+          "stage": "final-inspection",
+          "why": "成品抽检拉力。"
+        },
+        {
+          "stage": "testing-certification",
+          "why": "低龄用品按适用标准送检扣件拉力和小零件。"
+        }
+      ]
+    },
+    {
+      "mechanism": "att-zipper",
+      "stages": [
+        {
+          "stage": "design-spec",
+          "why": "拉链和拉头选型、拉头固定方式在设计时定。"
+        },
+        {
+          "stage": "incoming-inspection",
+          "why": "拉链来料检验。"
+        },
+        {
+          "stage": "final-inspection",
+          "why": "成品抽检拉头拉力。"
+        }
+      ]
+    },
+    {
+      "mechanism": "att-eyes",
+      "stages": [
+        {
+          "stage": "design-spec",
+          "why": "低龄用品优先用绣眼或有背垫的安全眼。"
+        },
+        {
+          "stage": "in-process",
+          "why": "安装时做首件扭力和拉力确认。"
+        },
+        {
+          "stage": "final-inspection",
+          "why": "成品抽检。"
+        },
+        {
+          "stage": "testing-certification",
+          "why": "按玩具标准送检扭力、拉力和小零件。"
+        }
+      ]
+    },
+    {
+      "mechanism": "att-decoration",
+      "stages": [
+        {
+          "stage": "design-spec",
+          "why": "装饰件尽量减少或改为缝合、印花。"
+        },
+        {
+          "stage": "in-process",
+          "why": "钉缝和粘接工艺在生产中确认。"
+        },
+        {
+          "stage": "final-inspection",
+          "why": "成品抽检拉力。"
+        },
+        {
+          "stage": "testing-certification",
+          "why": "低龄用品按适用标准送检附件拉力和小零件。"
+        }
+      ]
+    },
+    {
+      "mechanism": "small-part-rigid-break",
+      "stages": [
+        {
+          "stage": "design-spec",
+          "why": "硬质部件的材料和结构在设计时考虑跌落和挤压。"
+        },
+        {
+          "stage": "material-acceptance",
+          "why": "材料准入。"
+        },
+        {
+          "stage": "testing-certification",
+          "why": "按玩具标准做使用与滥用测试。"
+        }
+      ]
+    },
+    {
+      "mechanism": "seam-open-fill",
+      "stages": [
+        {
+          "stage": "design-spec",
+          "why": "缝型、针距和缝份在设计时定。"
+        },
+        {
+          "stage": "in-process",
+          "why": "生产中检查针距和缝份。"
+        },
+        {
+          "stage": "final-inspection",
+          "why": "成品抽检接缝强度。"
+        }
+      ]
+    },
+    {
+      "mechanism": "hardware-break",
+      "stages": [
+        {
+          "stage": "design-spec",
+          "why": "扣具和承托件的强度要求在设计时定。"
+        },
+        {
+          "stage": "incoming-inspection",
+          "why": "扣具来料检验。"
+        },
+        {
+          "stage": "testing-certification",
+          "why": "成品按适用标准做强度或动态测试。"
+        }
+      ]
+    },
+    {
+      "mechanism": "cord-hood-neck",
+      "stages": [
+        {
+          "stage": "design-spec",
+          "why": "儿童上身外衣不设风帽和颈部拉绳，在款式评审时卡住。"
+        },
+        {
+          "stage": "final-inspection",
+          "why": "成品检验确认没有拉绳。"
+        },
+        {
+          "stage": "change-control",
+          "why": "改款时重新评审。"
+        }
+      ]
+    },
+    {
+      "mechanism": "cord-waist-bottom",
+      "stages": [
+        {
+          "stage": "design-spec",
+          "why": "腰部和下摆拉绳的长度、末端和固定方式在设计时定。"
+        },
+        {
+          "stage": "in-process",
+          "why": "生产中固定拉绳。"
+        },
+        {
+          "stage": "final-inspection",
+          "why": "成品量长度、查是否形成环套。"
+        }
+      ]
+    },
+    {
+      "mechanism": "loose-thread",
+      "stages": [
+        {
+          "stage": "in-process",
+          "why": "生产中剪净线头。"
+        },
+        {
+          "stage": "final-inspection",
+          "why": "成品检验时检查里外线头和松线。"
+        }
+      ]
+    },
+    {
+      "mechanism": "needle-metal-fragment",
+      "stages": [
+        {
+          "stage": "in-process",
+          "why": "生产中管控断针和利器。"
+        },
+        {
+          "stage": "final-inspection",
+          "why": "成品过验针。"
+        }
+      ]
+    },
+    {
+      "mechanism": "wire-exposed",
+      "stages": [
+        {
+          "stage": "design-spec",
+          "why": "内部铁丝的包覆和末端处理在设计时定。"
+        },
+        {
+          "stage": "in-process",
+          "why": "生产中按要求包覆。"
+        },
+        {
+          "stage": "final-inspection",
+          "why": "成品检查有无外露。"
+        }
+      ]
+    },
+    {
+      "mechanism": "sharp-edge",
+      "stages": [
+        {
+          "stage": "design-spec",
+          "why": "设计时避免尖角和尖刺。"
+        },
+        {
+          "stage": "final-inspection",
+          "why": "成品检验时检查边角。"
+        }
+      ]
+    },
+    {
+      "mechanism": "fiber-shed",
+      "stages": [
+        {
+          "stage": "design-spec",
+          "why": "设计时选用不易掉纤维的材料或做包覆。"
+        },
+        {
+          "stage": "material-acceptance",
+          "why": "材料准入时确认。"
+        }
+      ]
+    },
+    {
+      "mechanism": "lead-paint",
+      "stages": [
+        {
+          "stage": "material-acceptance",
+          "why": "印花油墨、涂层在准入时要有含铅检测依据。"
+        },
+        {
+          "stage": "testing-certification",
+          "why": "成品按法规送检。"
+        },
+        {
+          "stage": "change-control",
+          "why": "换油墨或涂层供应商后重新送检。"
+        }
+      ]
+    },
+    {
+      "mechanism": "lead-content",
+      "stages": [
+        {
+          "stage": "material-acceptance",
+          "why": "金属辅料和饰品在准入时要有含铅检测依据。"
+        },
+        {
+          "stage": "incoming-inspection",
+          "why": "来料抽查。"
+        },
+        {
+          "stage": "testing-certification",
+          "why": "按法规送检。"
+        },
+        {
+          "stage": "change-control",
+          "why": "换辅料供应商后重新送检。"
+        }
+      ]
+    },
+    {
+      "mechanism": "phthalates",
+      "stages": [
+        {
+          "stage": "material-acceptance",
+          "why": "塑料和涂层部件在准入时要有邻苯检测依据。"
+        },
+        {
+          "stage": "testing-certification",
+          "why": "按法规送检。"
+        },
+        {
+          "stage": "change-control",
+          "why": "换料后重新送检。"
+        }
+      ]
+    },
+    {
+      "mechanism": "crib-bumper-ban",
+      "stages": [
+        {
+          "stage": "design-spec",
+          "why": "禁售品类在立项和款式评审时就不应开发。"
+        }
+      ]
+    },
+    {
+      "mechanism": "infant-suffocation-design",
+      "stages": [
+        {
+          "stage": "design-spec",
+          "why": "婴儿睡眠、哺乳和趴玩用品在设计时对照适用的婴儿产品标准。"
+        },
+        {
+          "stage": "testing-certification",
+          "why": "按标准送检。"
+        }
+      ]
+    },
+    {
+      "mechanism": "entrapment-enclosure",
+      "stages": [
+        {
+          "stage": "design-spec",
+          "why": "拉链、开口等可钻入结构在设计时评估儿童接触。"
+        },
+        {
+          "stage": "labeling-traceability",
+          "why": "必要时加警示。"
+        }
+      ]
+    },
+    {
+      "mechanism": "elastic-too-tight",
+      "stages": [
+        {
+          "stage": "design-spec",
+          "why": "松紧带的规格和成品尺寸在设计时定。"
+        },
+        {
+          "stage": "in-process",
+          "why": "生产中控制松紧带张力和长度。"
+        }
+      ]
+    },
+    {
+      "mechanism": "elec-overheat",
+      "stages": [
+        {
+          "stage": "design-spec",
+          "why": "发热元件、控制器和过热保护在设计时定。"
+        },
+        {
+          "stage": "incoming-inspection",
+          "why": "电子组件来料检验。"
+        },
+        {
+          "stage": "testing-certification",
+          "why": "做电气安全测试。"
+        },
+        {
+          "stage": "change-control",
+          "why": "换电子组件供应商后重新测试。"
+        },
+        {
+          "stage": "labeling-traceability",
+          "why": "使用说明、警示和批次追溯标识写清楚，便于出问题时定位批次。"
+        }
+      ]
+    },
+    {
+      "mechanism": "battery-accessible",
+      "stages": [
+        {
+          "stage": "design-spec",
+          "why": "电池仓要需要工具才能打开，在设计时定。"
+        },
+        {
+          "stage": "testing-certification",
+          "why": "按适用标准送检。"
+        },
+        {
+          "stage": "labeling-traceability",
+          "why": "按要求加警示。"
+        }
+      ]
+    },
+    {
+      "mechanism": "heated-garment-burn",
+      "stages": [
+        {
+          "stage": "design-spec",
+          "why": "加热档位和最高温度在设计时定。"
+        },
+        {
+          "stage": "testing-certification",
+          "why": "做温度测试。"
+        },
+        {
+          "stage": "labeling-traceability",
+          "why": "使用说明和警示写清楚。"
+        }
+      ]
+    },
+    {
+      "mechanism": "mold",
+      "stages": [
+        {
+          "stage": "in-process",
+          "why": "生产和包装前控制含潮和环境湿度。"
+        },
+        {
+          "stage": "final-inspection",
+          "why": "成品检验时检查潮湿和霉点。"
+        }
+      ]
+    },
+    {
+      "mechanism": "labeling",
+      "stages": [
+        {
+          "stage": "labeling-traceability",
+          "why": "追踪标签、警示和燃烧性标签在标签评审时确认。"
+        },
+        {
+          "stage": "final-inspection",
+          "why": "成品检验时核对。"
+        }
+      ]
+    }
+  ]
+}

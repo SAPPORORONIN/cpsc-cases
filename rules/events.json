@@ -1,0 +1,15 @@
+{
+  "_note": "执法 / 政策事件标注（architecture 3.7 第 3 条）。只收在 sources.md 里有官方来源登记、且登记的原句写明日期的事件；quote 必须逐字出现在该来源行里。没有来源的事件不标。日期按事件生效或发布日；趋势图按日历年或财年落到对应年份。",
+  "version": "2-1",
+  "events": [
+    {
+      "id": "EV-01",
+      "date": "2022-11-12",
+      "label_zh": "床围禁令生效（16 CFR 1309）",
+      "source": "SR-07",
+      "quote": "The ban is effective November 12, 2022",
+      "rows": ["row-home-textile"],
+      "families": ["fam-design"]
+    }
+  ]
+}

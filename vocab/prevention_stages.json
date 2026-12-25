@@ -1,5 +1,5 @@
 {
-  "_note": "预防环节（architecture 3.4，固定 8 个）。机理到环节的对应属于推断，第 2 批做，页面标“推断”。",
+  "_note": "预防环节（architecture 3.4，固定 8 个）。机理到环节的对应属于推断，见 rules/prevention_map.json（第 2 批），页面标“推断”。",
   "version": "1b-1",
   "frozen": "2026-12-25",
   "entries": [

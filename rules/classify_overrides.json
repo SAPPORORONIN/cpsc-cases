@@ -24,20 +24,6 @@
       }
     },
     {
-      "id": "CO-002",
-      "recall_number": "26-300",
-      "reason": "危害原文另写了圣诞树部件不符合电池玩具的机械和电气要求；电池玩具要求属玩具标准（SR-08 写明玩具的电池可触及和标签要求在 16 CFR part 1250）。",
-      "add": {
-        "regulations": [
-          {
-            "id": "16cfr1250",
-            "quote": "Additionally, the Christmas tree component fails to comply with various mechanical and electrical requirements for battery-operated toys.",
-            "reason": "电池玩具要求属玩具标准"
-          }
-        ]
-      }
-    },
-    {
       "id": "CO-003",
       "recall_number": "25-473",
       "reason": "跨类召回（OV-002）：只按范围内的床围归类。躺椅违反婴儿睡眠产品标准、侧边太低、开口太宽等属于范围外的躺椅，相关机理、法规和危害后果去掉。",

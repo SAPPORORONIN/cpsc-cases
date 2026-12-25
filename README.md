@@ -2,7 +2,7 @@
 
 美国 CPSC（消费品安全委员会）召回里的**纺织相关消费品**（服装、纺织类玩具、家纺）召回看板的数据仓库。目标是按缺陷类型统计召回，每条都能点回 CPSC 官方公告。
 
-> 当前进度：**第 1b 批（筛选、四维分类、校验、定时更新和第一版看板页面）**。2020 年起收录 232 条（服装 163、家纺 43、纺织玩具 26）。所有数字都是召回次数，不是发生率或风险率。
+> 当前进度：**第 2、3 批（预防环节对应表、趋势图、风险卡）上线**。2020 年起收录 232 条（服装 163、家纺 43、纺织玩具 26）。所有数字都是召回次数，不是发生率或风险率。
 
 ## 数据来源
 
@@ -22,9 +22,12 @@ reports/distribution-1a.json        同一份报告的机器可读版，给 1b �
 config/keywords-1a.json             分布报告用的诊断关键词（不是 1b 冻结的筛选词表）
 integrations/textile-quality-cases.json   将来联动的映射文件，构建阶段为空
 docs/architecture.md、docs/plan.md  定稿方案（架构为准）
-docs/decisions.md                   决策日志和评审来源的唯一正本（D-01 至 D-18，R-01 至 R-02）
+docs/decisions.md                   决策日志和评审来源的唯一正本（D-01 至 D-22，R-01 至 R-02）
 rules/filter.json、rules/overrides.json             收录筛选规则和人工覆盖表
 rules/classify.json、rules/classify_overrides.json 四维分类规则和人工标签
+rules/prevention_map.json           失效机理 → 预防环节对应表（推断，第 2 批）
+rules/events.json                   趋势图的执法 / 政策事件标注，每条要有官方来源登记（第 2 批）
+cards/                              风险卡（第 3 批）：每张卡只写法规和测试方法、常见根因，数字由 scripts/cards.py 生成
 vocab/                              品类、危害、机理、法规、预防环节词表；vocab/published/ids.json 是已发布 id 清单
 data/recalls/scope.jsonl            每条召回（2020 年起全接口）收不收、归哪类、依据原文
 data/recalls/classified.jsonl       收录召回的四维分类，每个标签附规则编号和原文依据
@@ -33,7 +36,7 @@ audit/2026-12-25.json               第一次漏检审计（抽样和逐条判�
 reports/findings-1b.md              1b 结果和需要知道的事
 .github/workflows/update.yml        定时更新、隔离、校验、自动提交和 Pages 部署
 sources.md                          来源登记
-scripts/                            拉取、标准化、报告、校验（只用 Python 标准库）
+scripts/                            拉取、标准化、报告、校验、看板（只用 Python 标准库）
 tests/                              测试（合成数据，不是 CPSC 记录）
 ```
 
@@ -106,6 +109,10 @@ python3 -m unittest discover -s tests         # 测试
 1. Settings → Pages → Build and deployment → Source 选 **GitHub Actions**。
 2. Settings → Actions → General → Workflow permissions 选 **Read and write permissions**（工作流要把数据提交回 main、开 issue、建 Release）。
 
+## 看板页面
+
+总览、趋势（三年滚动合计，“原文写明违反强制标准 / 原文未写明（缺陷召回）”和日历年 / 财年切换，执法和政策事件标注）、按机理（类目族 × 机理族矩阵，儿童睡衣单独一行）、预防环节（推断）、风险卡、召回列表、口径与数据质量。
+
 ## 后续批次
 
-第 2 批：矩阵热力图、趋势图（三年滚动合计和事件标注位）、预防环节视图（定性归组，标“推断”）。第 3 批：第一轮风险卡（门槛：格子 ≥5 条或有死亡、重伤报告）。每一批都走：新分支 → 全部检查 → 独立只读复核 → 决策人确认 → 一次提交合并到 main。
+第 2、3 批已合成一批完成（D-19 至 D-22）：预防环节对应表和视图、趋势图、10 张风险卡（门槛：格子 ≥5 条，或报告死亡或报告伤害；5 张完整版、5 张简版）、接近门槛观察清单。以后：观察清单里的格子达到门槛时补写卡；2010–2019 年历史参照；2020 年前的数据回补（D-01）。每一批都走：新分支 → 全部检查 → 独立只读复核 → 决策人确认 → 一次提交合并到 main。

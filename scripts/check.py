@@ -29,6 +29,25 @@ Batch 1b adds (docs/architecture.md 3.6, section 4):
   audit          every missed-recall audit item is judged; the random-layer estimate is under the limit
   snapshots      every manifest entry has uploaded=true (D-14; the Release hash itself is checked by
                  scripts/snapshot_release.py verify, which needs the network)
+Batch 2 adds (docs/architecture.md 3.6, 3.7 items 3 and 5):
+  prevention     rules/prevention_map.json: marked inferred; every live mechanism maps to >= 1 known stage
+                 with a reason; no percentages
+  events         rules/events.json: every event has a registered https source whose sources.md row holds the
+                 event's quote word for word; known rows and families
+  trends         trend series recomputed: category years = subset size; rolling = sum of its three years;
+                 mandatory + defect = all
+  pages          the built prevention page says "推断", has no percentage and names no company from the records
+  regulation-basis  every regulation label quotes text that cites a rule (standard, ban, regulation, requirement,
+                 law, Act, violate, mandatory, substantial product hazard), never a bare substance keyword (D-22)
+Batch 3 adds (docs/architecture.md 3.4; D-19, D-20):
+  cards          at most one card per cell; tiers per D-20; a cell meeting the threshold (>= 5 recalls, or a death or
+                 injury reported) without a card, or a card whose cell fell below it, is a WARNING (daily data
+                 updates can cross the threshold; cards are written in a batch); every fact item quotes a registered cpsc.gov source
+                 word for word and adds no number the source row lacks; notes carry no numbers
+  card-facts     every generated card number (count, years, rolling, mechanisms, subcategories, death and injury
+                 lists, typical recalls) is recounted straight from the records; listed recalls link to cpsc.gov
+  card-pages     each built card has the fact area before the inference area; the inference area says 推断,
+                 opens with the fixed sentence, has no percentage and names no company from the records
 Data problems found by the report are warnings, not failures.
 """
 from __future__ import annotations
@@ -47,6 +66,9 @@ import normalize  # noqa: E402
 import report  # noqa: E402
 import scope  # noqa: E402
 import stats  # noqa: E402
+import prevention  # noqa: E402
+import trends  # noqa: E402
+import cards  # noqa: E402
 
 DROP_RATIO = 0.99
 URL_RE = re.compile(r"^https://www\.cpsc\.gov/Recalls/\d{4}/\S+$")
@@ -244,7 +266,8 @@ def check_sources(res):
         res.fail("sources", "sources.md is missing")
         return
     text = SOURCES.read_text(encoding="utf-8")
-    for sid in ("SR-01", "SR-02", "SR-03", "SR-04", "SR-05", "SR-06", "SR-07", "SR-08", "SR-09", "SR-10", "SR-11", "SR-12"):
+    for sid in ("SR-01", "SR-02", "SR-03", "SR-04", "SR-05", "SR-06", "SR-07", "SR-08", "SR-09", "SR-10", "SR-11", "SR-12",
+                "SR-13", "SR-14", "SR-15", "SR-16"):
         row = next((ln for ln in text.splitlines() if ln.startswith(f"| {sid} ")), None)
         if row is None:
             res.fail("sources", f"{sid} is not registered")
@@ -253,7 +276,7 @@ def check_sources(res):
     for rid in ("R-01", "R-02"):
         if not any(ln.startswith(f"| {rid} ") for ln in text.splitlines()):
             res.fail("sources", f"{rid} is not registered")
-    res.ok("sources", "SR-01 to SR-12, R-01, R-02")
+    res.ok("sources", "SR-01 to SR-16, R-01, R-02")
 
 
 DECISIONS = C.ROOT / "docs" / "decisions.md"
@@ -426,6 +449,86 @@ def check_audit(res):
     res.ok("audit", f"{len(files)} audit file(s)")
 
 
+def check_regulation_basis(res, rows):
+    """D-22: every regulation label (rule or override) quotes recall text that cites a rule, not a substance or
+    mechanism keyword alone."""
+    n = 0
+    for r in rows:
+        for x in r["regulations"]:
+            if x["id"] == "none":
+                continue
+            n += 1
+            q = (x.get("quote") or "").strip("…")
+            pos = (r.get("hazard_text") or "").find(q) if q else -1
+            basis = (classify.sentence_at(r["hazard_text"], pos) + " " + classify.sentence_at(r["hazard_text"], pos + len(q) - 1)) if pos >= 0 else q
+            if not classify.REG_WORD.search(basis):
+                res.fail("regulation-basis", f"{r['recall_number']}: {x['id']} quote cites no rule: {(x.get('quote') or '')[:60]}")
+    res.ok("regulation-basis", f"{n} regulation labels each quote text that cites a rule")
+
+
+def check_batch2(res, rows, vocab):
+    for b in prevention.problems(prevention.load(), vocab):
+        res.fail("prevention", b)
+    res.ok("prevention", f"{len(prevention.load()['map'])} mechanisms mapped (inference)")
+    for b in trends.event_problems(trends.load_events(), vocab):
+        res.fail("events", b)
+    res.ok("events", f"{len(trends.load_events())} event(s), each with a registered official source")
+    fl = C.read_jsonl(C.FETCH_LOG)
+    tr = trends.compute(rows, vocab, fl[-1]["fetched_at"] if fl else "")
+    for b in trends.check_trends(tr, rows):
+        res.fail("trends", b)
+    res.ok("trends", f"{len(tr)} series recomputed")
+    import build_site
+    pages, _ = build_site.build()
+    names = prevention.company_names(rows)
+    page_html = (build_site.OUT / "prevention.html").read_text(encoding="utf-8")
+    text = prevention.visible_text(page_html.split("<main>", 1)[1])
+    if "推断" not in text:
+        res.fail("pages", "prevention page does not say 推断")
+    if re.search(r"\d\s*[%％]", text):
+        res.fail("pages", "prevention page shows a percentage")
+    hits = prevention.names_in(text, names)
+    if hits:
+        res.fail("pages", f"prevention page names companies: {hits[:5]}")
+    lat = prevention.latin_words(text.split("对应表：rules/prevention_map.json")[-1].split("数据：CPSC 官方召回接口")[0])
+    if lat:
+        res.fail("pages", f"prevention page has Latin-script words (possible brand names): {lat[:5]}")
+    res.ok("pages", f"{len(pages)} pages built; prevention page marked 推断, no %, no company names")
+    cs = cards.load()
+    for b in cards.problems(cs, rows, vocab):
+        res.fail("cards", b)
+    for kind, key, n in cards.threshold_warnings(cs, rows):
+        res.warn("cards", (f"cell {key[0]} x {key[1]} meets the threshold ({n} recalls) but has no card yet" if kind == "missing"
+                           else f"card for {key[0]} x {key[1]} is below the threshold now ({n} recalls)"))
+    res.ok("cards", f"{len(cs)} cards: {sum(c['tier'] == 'full' for c in cs)} full, {sum(c['tier'] == 'brief' for c in cs)} brief")
+    for b in cards.recompute_problems(cs, rows, vocab, fl[-1]["fetched_at"] if fl else ""):
+        res.fail("card-facts", b)
+    res.ok("card-facts", "card numbers recounted from the records")
+    for c in cs:
+        path = build_site.OUT / f"card-{c['id']}.html"
+        if not path.exists():
+            res.fail("card-pages", f"{c['id']}: page not built")
+            continue
+        main = path.read_text(encoding="utf-8").split("<main>", 1)[1]
+        fi, ii = main.find('<div class="fact">'), main.find('<div class="infer">')
+        if fi < 0 or ii < 0 or fi > ii:
+            res.fail("card-pages", f"{c['id']}: fact area must come before a separate inference area")
+            continue
+        infer = prevention.visible_text(main[ii:].split("</main>")[0])
+        if "推断" not in infer or cards.INFER_LEAD not in infer:
+            res.fail("card-pages", f"{c['id']}: inference area lacks 推断 or the fixed opening sentence")
+        if re.search(r"\d\s*[%％]", infer):
+            res.fail("card-pages", f"{c['id']}: inference area shows a percentage")
+        body = infer.split("数据：CPSC 官方召回接口")[0]
+        hits = prevention.names_in(body, names)
+        if hits:
+            res.fail("card-pages", f"{c['id']}: inference area names companies {hits[:5]}")
+        lat = prevention.latin_words(body.replace("rules/prevention_map.json", ""))
+        if lat:
+            res.fail("card-pages", f"{c['id']}: inference area has Latin-script words (possible brand names): {lat[:5]}")
+    res.ok("card-pages", f"{len(cs)} card pages: fact area first, inference area marked and free of company names")
+
+
 def main(argv=None):
     import argparse
     ap = argparse.ArgumentParser()
@@ -458,6 +561,8 @@ def main(argv=None):
     check_gold(res, scope_rows, rows)
     check_counting(res, rows, vocab)
     check_audit(res)
+    check_regulation_basis(res, rows)
+    check_batch2(res, rows, vocab)
     return finish(res)
 
 
