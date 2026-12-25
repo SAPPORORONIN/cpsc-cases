@@ -1,0 +1,186 @@
+# Scheduled data update, checks, auto-commit and Pages deploy (docs/architecture.md 3.6.3, 3.8; plan.md 6).
+# - daily incremental fetch, weekly full fetch (with the unfiltered cross-check)
+# - pipeline: fetch -> normalize -> report -> scope -> classify
+# - quarantine (5 conditions): any trigger = no commit, no deploy, one issue per condition (deduplicated)
+# - all checks + gold set + tests; commit data to main; update the single pending-classification issue
+# - monthly snapshot goes to a GitHub Release and is verified (D-14)
+# - every push to main (a merged batch) only runs checks and deploys
+name: update
+
+on:
+  schedule:
+    - cron: "17 10 * * 1-6"   # incremental, Mon-Sat 10:17 UTC
+    - cron: "17 10 * * 0"     # full, Sunday 10:17 UTC
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "incremental, full, or deploy (checks and deploy only)"
+        required: true
+        default: incremental
+      accept:
+        description: "after a person checked a quarantine issue: conditions to let through this one run, e.g. Q4 or Q2,Q4 (README)"
+        required: false
+        default: ""
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+  issues: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    outputs:
+      deploy: ${{ steps.decide.outputs.deploy }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Choose mode
+        id: mode
+        run: |
+          if [ "${{ github.event_name }}" = "push" ]; then m=deploy
+          elif [ "${{ github.event_name }}" = "workflow_dispatch" ]; then m="${{ inputs.mode }}"
+          elif [ "${{ github.event.schedule }}" = "17 10 * * 0" ]; then m=full
+          else m=incremental; fi
+          echo "mode=$m" >> "$GITHUB_OUTPUT"
+          echo "mode: $m"
+
+      - name: Keep the published classification for the quarantine check
+        run: mkdir -p build/prev && cp data/recalls/classified.jsonl build/prev/classified.jsonl
+
+      - name: Fetch
+        id: fetch
+        if: steps.mode.outputs.mode != 'deploy'
+        env:
+          ACCEPT: ${{ inputs.accept }}
+        run: |
+          set +e
+          force=""
+          case ",${ACCEPT^^}," in *,Q1,*) force="--force";; esac
+          if [ "${{ steps.mode.outputs.mode }}" = "full" ]; then
+            python3 scripts/fetch.py --mode full --verify-unfiltered $force
+          else
+            python3 scripts/fetch.py --mode incremental
+          fi
+          code=$?
+          echo "code=$code" >> "$GITHUB_OUTPUT"
+          # 3 = the drop check stopped the full fetch (Q1); handled by the next step
+          if [ $code -ne 0 ] && [ $code -ne 3 ]; then exit $code; fi
+          exit 0
+
+      - name: Full fetch dropped (Q1) - open or update the issue and stop
+        if: steps.fetch.outputs.code == '3'
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python3 scripts/quarantine.py --drop-only --out build/quarantine.json || true
+          python3 scripts/issues.py --quarantine build/quarantine.json
+          echo "Quarantined (Q1): nothing written, committed or deployed (architecture 3.6.3)."
+          exit 1
+
+      - name: Rebuild derived data
+        if: steps.mode.outputs.mode != 'deploy'
+        run: |
+          python3 scripts/normalize.py
+          python3 scripts/report.py
+          python3 scripts/scope.py
+          python3 scripts/classify.py
+
+      - name: Quarantine check
+        id: quarantine
+        if: steps.mode.outputs.mode != 'deploy'
+        run: |
+          set +e
+          python3 scripts/quarantine.py --prev build/prev/classified.jsonl --out build/quarantine.json --accept "${{ inputs.accept }}"
+          code=$?
+          echo "code=$code" >> "$GITHUB_OUTPUT"
+          if [ $code -ne 0 ] && [ $code -ne 2 ]; then exit $code; fi
+          exit 0
+
+      - name: Open or update quarantine issues and stop
+        if: steps.quarantine.outputs.code == '2'
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python3 scripts/issues.py --quarantine build/quarantine.json
+          echo "Quarantined: nothing committed, nothing deployed (architecture 3.6.3)."
+          exit 1
+
+      - name: Upload a new monthly snapshot to its Release
+        if: steps.mode.outputs.mode == 'full'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python3 - <<'PY' > build/new_snapshot.txt
+          import json
+          m = json.load(open("data/raw/snapshots.json"))
+          for s in m["snapshots"]:
+              if not s["uploaded"]:
+                  print(s["release_tag"], s["file"])
+          PY
+          while read -r tag file; do
+            [ -z "$tag" ] && continue
+            gh release create "$tag" "build/snapshots/$file" --title "$tag" --notes "Monthly full snapshot of the CPSC Recalls API (all years). sha256 is in data/raw/snapshots.json." --target "$GITHUB_SHA" \
+              || gh release upload "$tag" "build/snapshots/$file" --clobber
+            python3 scripts/snapshot_release.py mark "$file"
+          done < build/new_snapshot.txt
+
+      - name: Checks
+        run: |
+          python3 scripts/check.py
+          python3 scripts/gold.py
+          python3 scripts/snapshot_release.py verify
+          python3 -m unittest discover -s tests
+
+      - name: Commit data
+        if: steps.mode.outputs.mode != 'deploy'
+        run: |
+          git config user.name "cpsc-cases-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data reports
+          if git diff --cached --quiet; then
+            echo "no data changes"
+          else
+            git commit -m "Data: ${{ steps.mode.outputs.mode }} update $(date -u +%Y-%m-%dT%H:%MZ)"
+            git push origin HEAD:main
+          fi
+
+      - name: Update the pending-classification issue
+        if: steps.mode.outputs.mode != 'deploy'
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 scripts/issues.py --pending build/quarantine.json
+
+      - name: Build site
+        run: python3 scripts/build_site.py
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: build/site
+
+      - id: decide
+        run: echo "deploy=true" >> "$GITHUB_OUTPUT"
+
+  deploy:
+    needs: update
+    if: needs.update.outputs.deploy == 'true'
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

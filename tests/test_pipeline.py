@@ -71,6 +71,14 @@ class Repo:
     def fetch(self):
         return self.run("scripts/fetch.py", "--mode", "full", "--from-dir", str(self.feed))
 
+    def mark_uploaded(self):
+        """Simulate the workflow's Release upload (D-14: a snapshot that is not uploaded fails the check)."""
+        path = self.dir / "data" / "raw" / "snapshots.json"
+        man = json.loads(path.read_text())
+        for s in man["snapshots"]:
+            s["uploaded"] = True
+        path.write_text(json.dumps(man))
+
     def log(self):
         lines = (self.dir / "data" / "raw" / "fetch-log.jsonl").read_text().splitlines()
         return [json.loads(x) for x in lines]
@@ -114,6 +122,8 @@ class EndToEnd(unittest.TestCase):
         p = r.fetch()
         self.assertEqual(p.returncode, 3, p.stdout)
         self.assertEqual(len(r.log()), 3, "a failed drop check must not write the log")
+        drop = json.loads((r.dir / "build" / "drop.json").read_text())
+        self.assertEqual((drop["total_records"], drop["previous_full_total"]), (3, 4))
 
         # Forced (manual) run records B as missing.
         p = r.run("scripts/fetch.py", "--mode", "full", "--from-dir", str(r.feed), "--force")
@@ -127,7 +137,8 @@ class EndToEnd(unittest.TestCase):
         rows = [json.loads(x) for x in (r.dir / "data/recalls/recalls.jsonl").read_text().splitlines()]
         self.assertEqual([x["recall_id"] for x in rows], [1, 4])
         self.assertEqual(rows[0]["description"], "SYNTHETIC TEST RECORD (edited)")
-        p = r.run("scripts/check.py")
+        r.mark_uploaded()
+        p = r.run("scripts/check.py", "--data-layer-only")
         # The forced drop makes count-drop fail; everything else passes.
         self.assertEqual(p.returncode, 1)
         fails = [ln for ln in p.stdout.splitlines() if ln.startswith("FAIL")]
@@ -139,12 +150,13 @@ class EndToEnd(unittest.TestCase):
         self.assertEqual(r.fetch().returncode, 0)
         r.run("scripts/normalize.py")
         r.run("scripts/report.py")
-        self.assertEqual(r.run("scripts/check.py").returncode, 0)
+        r.mark_uploaded()
+        self.assertEqual(r.run("scripts/check.py", "--data-layer-only").returncode, 0)
         path = r.dir / "integrations" / "textile-quality-cases.json"
         data = json.loads(path.read_text())
         data["mappings"] = [{"cpsc_cases_id": "flammability-sleepwear", "external_id": "flammability"}]
         path.write_text(json.dumps(data))
-        p = r.run("scripts/check.py")
+        p = r.run("scripts/check.py", "--data-layer-only")
         self.assertEqual(p.returncode, 1)
         self.assertIn("[integrations]", p.stdout)
 

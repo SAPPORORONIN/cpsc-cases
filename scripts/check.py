@@ -1,4 +1,4 @@
-"""All batch 1a checks. Exit code 0 = pass, 1 = at least one check failed.
+"""All checks (batch 1a + 1b). Exit code 0 = pass, 1 = at least one check failed.
 
   python3 scripts/check.py
 
@@ -16,6 +16,19 @@ Checks (docs/architecture.md 3.6, the parts that exist in batch 1a):
   integrations   integrations/textile-quality-cases.json is valid; if it is not empty,
                  every left-hand id must exist in vocab/ (there is no vocab/ in 1a)
   sources        sources.md registers SR-01 to SR-04 with official links, and R-01
+Batch 1b adds (docs/architecture.md 3.6, section 4):
+  decisions      docs/decisions.md is the only decision log: D-xx and R-xx numbers unique and contiguous;
+                 architecture.md section 8 holds no copy and names the current range (R-02)
+  vocab          vocabulary files parse; ids unique; every published id still exists (deprecated ids keep
+                 replaced_by pointing to a live id)
+  references     every category, mechanism, hazard and regulation id used in scope/classified is in vocab/;
+                 every regulation's source id is registered in sources.md with an https link
+  rules          filter and classification rules parse; override entries are unique and carry reason + quote
+  gold           the gold set is reproduced exactly (scripts/gold.py)
+  counting       the section 4 relations hold (category sums = total; any-label views >= total; Units)
+  audit          every missed-recall audit item is judged; the random-layer estimate is under the limit
+  snapshots      every manifest entry has uploaded=true (D-14; the Release hash itself is checked by
+                 scripts/snapshot_release.py verify, which needs the network)
 Data problems found by the report are warnings, not failures.
 """
 from __future__ import annotations
@@ -27,8 +40,13 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import common as C  # noqa: E402
+import audit  # noqa: E402
+import classify  # noqa: E402
+import gold  # noqa: E402
 import normalize  # noqa: E402
 import report  # noqa: E402
+import scope  # noqa: E402
+import stats  # noqa: E402
 
 DROP_RATIO = 0.99
 URL_RE = re.compile(r"^https://www\.cpsc\.gov/Recalls/\d{4}/\S+$")
@@ -188,7 +206,7 @@ def check_snapshots(res):
         if local.is_file() and C.file_sha256(local) != s.get("sha256"):
             res.fail("snapshots", f"{s['file']}: sha256 differs from the manifest")
         if not s.get("uploaded"):
-            res.warn("snapshots", f"{s.get('file')} is not uploaded to Release {s.get('release_tag')} yet")
+            res.fail("snapshots", f"{s.get('file')} is not uploaded to Release {s.get('release_tag')} (D-14)")
     res.ok("snapshots", f"{len(months)} monthly snapshot(s) in the manifest")
 
 
@@ -226,18 +244,194 @@ def check_sources(res):
         res.fail("sources", "sources.md is missing")
         return
     text = SOURCES.read_text(encoding="utf-8")
-    for sid in ("SR-01", "SR-02", "SR-03", "SR-04"):
+    for sid in ("SR-01", "SR-02", "SR-03", "SR-04", "SR-05", "SR-06", "SR-07", "SR-08", "SR-09", "SR-10", "SR-11", "SR-12"):
         row = next((ln for ln in text.splitlines() if ln.startswith(f"| {sid} ")), None)
         if row is None:
             res.fail("sources", f"{sid} is not registered")
         elif "https://" not in row:
             res.fail("sources", f"{sid} has no official https link")
-    if not any(ln.startswith("| R-01 ") for ln in text.splitlines()):
-        res.fail("sources", "R-01 is not registered")
-    res.ok("sources", "SR-01 to SR-04 and R-01")
+    for rid in ("R-01", "R-02"):
+        if not any(ln.startswith(f"| {rid} ") for ln in text.splitlines()):
+            res.fail("sources", f"{rid} is not registered")
+    res.ok("sources", "SR-01 to SR-12, R-01, R-02")
 
 
-def main():
+DECISIONS = C.ROOT / "docs" / "decisions.md"
+ARCH = C.ROOT / "docs" / "architecture.md"
+ROW_ID = re.compile(r"^\| ([DR])-(\d{2}) \|")
+
+
+def decision_numbers(text):
+    out = {"D": [], "R": []}
+    for ln in text.splitlines():
+        m = ROW_ID.match(ln)
+        if m:
+            out[m.group(1)].append(int(m.group(2)))
+    return out
+
+
+def numbering_problems(nums):
+    bad = []
+    for kind, seq in nums.items():
+        if not seq:
+            bad.append(f"no {kind}-xx entries")
+            continue
+        dup = sorted({n for n in seq if seq.count(n) > 1})
+        if dup:
+            bad.append(f"{kind} numbers repeated: {', '.join(f'{kind}-{n:02d}' for n in dup)}")
+        missing = sorted(set(range(1, max(seq) + 1)) - set(seq))
+        if missing:
+            bad.append(f"{kind} numbers missing: {', '.join(f'{kind}-{n:02d}' for n in missing)}")
+    return bad
+
+
+def check_decisions(res):
+    nums = decision_numbers(DECISIONS.read_text(encoding="utf-8"))
+    for p in numbering_problems(nums):
+        res.fail("decisions", p)
+    arch = ARCH.read_text(encoding="utf-8")
+    sec8 = arch[arch.find("## 8."):] if "## 8." in arch else ""
+    if decision_numbers(sec8)["D"] or decision_numbers(sec8)["R"]:
+        res.fail("decisions", "architecture.md section 8 still holds a copy of the decision table (R-02: link only)")
+    if nums["D"] and f"D-{max(nums['D']):02d}" not in sec8:
+        res.fail("decisions", f"architecture.md section 8 does not name the current range up to D-{max(nums['D']):02d}")
+    if nums["R"] and f"R-{max(nums['R']):02d}" not in sec8:
+        res.fail("decisions", f"architecture.md section 8 does not name the current range up to R-{max(nums['R']):02d}")
+    res.ok("decisions", f"D-01..D-{max(nums['D'] or [0]):02d}, R-01..R-{max(nums['R'] or [0]):02d}")
+
+
+def check_vocab(res):
+    vocab = {}
+    for path in sorted((C.ROOT / "vocab").glob("*.json")):
+        try:
+            entries = json.loads(path.read_text(encoding="utf-8"))["entries"]
+        except Exception as exc:  # noqa: BLE001
+            res.fail("vocab", f"{path.name}: {exc}")
+            continue
+        ids = [e.get("id") for e in entries]
+        dup = sorted({i for i in ids if ids.count(i) > 1})
+        if dup:
+            res.fail("vocab", f"{path.name}: duplicate ids {dup}")
+        vocab[path.stem] = {e["id"]: e for e in entries}
+    pub = json.loads((C.ROOT / "vocab" / "published" / "ids.json").read_text(encoding="utf-8"))["published"]
+    for name, ids in pub.items():
+        live = vocab.get(name, {})
+        for i in ids:
+            if i not in live:
+                res.fail("vocab", f"{name}: published id {i!r} was deleted or renamed (mark it deprecated instead)")
+            elif live[i].get("status") == "deprecated" and live[i].get("replaced_by") not in live:
+                res.fail("vocab", f"{name}: deprecated id {i!r} must point to a live replaced_by id")
+    res.ok("vocab", f"{sum(len(v) for v in vocab.values())} ids in {len(vocab)} files; published ids intact")
+    return vocab
+
+
+def check_rules(res):
+    for path in ("rules/filter.json", "rules/classify.json"):
+        try:
+            d = json.loads((C.ROOT / path).read_text(encoding="utf-8"))
+            for key in ("include", "exclude", "mechanisms", "hazards", "regulations"):
+                for r in d.get(key, []):
+                    re.compile(r["re"])
+        except Exception as exc:  # noqa: BLE001
+            res.fail("rules", f"{path}: {exc}")
+    for path in ("rules/overrides.json", "rules/classify_overrides.json"):
+        d = json.loads((C.ROOT / path).read_text(encoding="utf-8"))["overrides"]
+        nums = [o["recall_number"] for o in d]
+        ids = [o["id"] for o in d]
+        if len(set(nums)) != len(nums) or len(set(ids)) != len(ids):
+            res.fail("rules", f"{path}: duplicate recall number or id")
+        for o in d:
+            if not o.get("reason"):
+                res.fail("rules", f"{path} {o['id']}: no reason")
+            if path.endswith("/overrides.json") and not o.get("evidence"):
+                res.fail("rules", f"{path} {o['id']}: no quoted evidence")
+            for items in o.get("add", {}).values():
+                for it in items:
+                    if not it.get("quote"):
+                        res.fail("rules", f"{path} {o['id']}: added label {it['id']} has no quote")
+    res.ok("rules", "filter, classification and both override files")
+
+
+def check_references(res, vocab, scope_rows, rows):
+    cats = vocab.get("categories", {})
+    for s in scope_rows:
+        if s["in_scope"] and (s["category"] not in cats or s["subcategory"] not in cats):
+            res.fail("references", f"{s['recall_number']}: category {s['category']}/{s['subcategory']} not in vocab")
+    for r in rows:
+        if r["display_row"] not in cats:
+            res.fail("references", f"{r['recall_number']}: display row {r['display_row']} not in vocab")
+        for m in r["mechanisms"]:
+            if m["id"] != "unclassified" and m["id"] not in vocab["mechanisms"]:
+                res.fail("references", f"{r['recall_number']}: mechanism {m['id']} not in vocab")
+        for h in r["hazards"]:
+            if h["id"] not in vocab["hazards"]:
+                res.fail("references", f"{r['recall_number']}: hazard {h['id']} not in vocab")
+        for x in r["regulations"]:
+            if x["id"] not in vocab["regulations"]:
+                res.fail("references", f"{r['recall_number']}: regulation {x['id']} not in vocab")
+        for m in r["mechanisms"] + r["hazards"] + r["regulations"]:
+            if m["id"] not in ("unclassified", "none") and not m.get("quote"):
+                res.fail("references", f"{r['recall_number']}: label {m['id']} has no quoted official text")
+    text = SOURCES.read_text(encoding="utf-8")
+    for rid, e in vocab["regulations"].items():
+        src = e.get("source")
+        if src is None:
+            continue
+        row = next((ln for ln in text.splitlines() if ln.startswith(f"| {src} ")), None)
+        if row is None or "https://" not in row:
+            res.fail("references", f"regulation {rid}: source {src} is not registered with an https link")
+    res.ok("references", "all ids in vocab/; every label quotes the official text; regulation sources registered")
+
+
+def check_reproducible_1b(res, scope_rows, rows):
+    for path, built in ((scope.OUT, scope_rows), (classify.OUT, rows)):
+        current = path.read_text(encoding="utf-8") if path.exists() else ""
+        if current != "".join(C.canonical(r) + "\n" for r in built):
+            res.fail("reproducible", f"{path.relative_to(C.ROOT)} differs from a rebuild (run scripts/scope.py and scripts/classify.py)")
+    res.ok("reproducible", "scope and classification")
+
+
+def check_gold(res, scope_rows, rows):
+    diffs = gold.compare(scope_rows=scope_rows, classified=rows)
+    for n, d in diffs:
+        res.fail("gold", f"{n}: {d}")
+    if not diffs:
+        res.ok("gold", f"{len(C.read_jsonl(gold.GOLD))} records reproduced")
+
+
+def check_counting(res, rows, vocab):
+    st = stats.compute(rows, vocab)
+    for b in stats.check_counting(st, rows):
+        res.fail("counting", b)
+    res.ok("counting", f"total {st['total']} = categories {sum(st['by_category'].values())}")
+    return st
+
+
+def check_audit(res):
+    files = sorted(audit.AUDIT_DIR.glob("*.json"))
+    if not files:
+        res.fail("audit", "no missed-recall audit in audit/")
+        return
+    scope_rows = C.read_jsonl(scope.OUT)
+    for path in files:
+        data = json.loads(path.read_text(encoding="utf-8"))
+        for b in audit.consistency(data, scope_rows):
+            res.fail("audit", f"{path.name}: {b}")
+        s = audit.summarize(data, scope_rows)
+        for layer in ("random", "risk"):
+            if s[layer]["judged"] != s[layer]["n"]:
+                res.fail("audit", f"{path.name}: {s[layer]['n'] - s[layer]['judged']} {layer} items not judged")
+        if s["estimate"]["over_limit"]:
+            res.fail("audit", f"{path.name}: miss rate {s['estimate']['rate']:.1%} is over {audit.MAX_RATE:.0%}; fix the filter rules first")
+    res.ok("audit", f"{len(files)} audit file(s)")
+
+
+def main(argv=None):
+    import argparse
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--data-layer-only", action="store_true",
+                    help="run only the batch 1a data-layer checks (used by the synthetic end-to-end tests)")
+    a = ap.parse_args(argv)
     res = Result()
     check_raw_log(res)
     rows = check_fetch_log(res)
@@ -247,6 +441,27 @@ def main():
     check_snapshots(res)
     check_integrations(res)
     check_sources(res)
+    if a.data_layer_only:
+        return finish(res)
+    check_decisions(res)
+    vocab = check_vocab(res)
+    check_rules(res)
+    try:
+        scope_rows = scope.build()
+        rows = classify.build(scope_rows=scope_rows)
+    except Exception as exc:  # noqa: BLE001  (e.g. a rule or override names an id that is not in vocab/)
+        res.fail("vocab", f"rebuilding scope/classification failed: {type(exc).__name__}: {exc}")
+        check_audit(res)
+        return finish(res)
+    check_references(res, vocab, scope_rows, rows)
+    check_reproducible_1b(res, scope_rows, rows)
+    check_gold(res, scope_rows, rows)
+    check_counting(res, rows, vocab)
+    check_audit(res)
+    return finish(res)
+
+
+def finish(res):
     for line in res.passed:
         print("PASS", line)
     for line in res.warns:

@@ -1,0 +1,134 @@
+{
+  "_note": "Manual scope decisions (docs/architecture.md 3.3: rules + manual overrides). One entry per recall number. Each entry gives the decision, the category if included, the reason, and a quote copied from the official recall text. Boundary principles used here: B-1 a mixed toy set is in scope only if it is mainly textile or the recall names a textile item as a hazard source; B-2 a recall with an in-scope product and an out-of-scope product is counted once, by the in-scope product (architecture section 4, cross-scope recalls); B-3 a product is judged by what it is, not by words in its brand or design (BIBS, Body Glove).",
+  "version": "1b-overrides-3",
+  "overrides": [
+    {
+      "id": "OV-001",
+      "recall_number": "26-456",
+      "decision": "include",
+      "category": "textile_toy",
+      "subcategory": "plush",
+      "reason": "主体是小毛绒动物，附一个可冷藏的塑料水盒；危害来自塑料盒，按产品收、缺陷照实归类（方案 2.1 第 1、2 条）。规则因 water-filled 字样排除，这里改判。",
+      "evidence": "The recalled toys consist of a small plush animal with a removable, water-filled plastic cube that can be chilled for comfort."
+    },
+    {
+      "id": "OV-002",
+      "recall_number": "25-473",
+      "decision": "include",
+      "category": "home_textile",
+      "subcategory": "infant_bedding",
+      "cross_scope": true,
+      "reason": "B-2：躺椅不收（D-04），但同一召回附带的床围违反床围禁令，按床围归家纺·婴儿床品；Units 不拆分。",
+      "evidence": "In addition, the recalled baby loungers come with crib bumpers, which are banned by the Federal Safe Sleep for Babies Act",
+      "evidence_field": "hazards"
+    },
+    {
+      "id": "OV-003",
+      "recall_number": "26-561",
+      "decision": "include",
+      "category": "textile_toy",
+      "subcategory": "plush",
+      "cross_scope": true,
+      "reason": "B-1：娃娃推车玩具套装，召回原文点名其中毛绒熊眼睛会脱落，按毛绒熊收；套装其余塑料部件不计。",
+      "evidence": "In addition, the eyes on the plush bear can detach, also posing a choking hazard.",
+      "evidence_field": "hazards"
+    },
+    {
+      "id": "OV-004",
+      "recall_number": "24-006",
+      "decision": "include",
+      "reason": "CPSC 标题和描述都称其为儿童游戏帐篷（children's play tent），按 D-17“游戏帐篷收纺织玩具”和 D-18（JAX 确认收）收进纺织玩具·布艺早教玩具及游戏帐篷；结构是聚氨酯泡沫块外包合成革面料，危害是磁铁，照实归类（非纺织材料机理）。",
+      "evidence": "This recall involves The FORT children's play tent. The children's play tent consists of 12 cushions made of polyurethane foam in various shapes (squares, rectangles, half-moons, triangles and arches) that are covered with a durable synthetic leather fabric.",
+      "category": "textile_toy",
+      "subcategory": "soft_activity"
+    },
+    {
+      "id": "OV-005",
+      "recall_number": "26-164",
+      "decision": "exclude",
+      "reason": "B-1：过家家手袋套装主体是塑料玩具，危害来自玩具手机和平板的电池，手袋不是危害来源。",
+      "evidence": "The Play Purse Sets come in pink and contain a bag with toy sunglasses, toy camera, toy money"
+    },
+    {
+      "id": "OV-006",
+      "recall_number": "24-737",
+      "decision": "include",
+      "category": "apparel",
+      "subcategory": "child_daywear",
+      "cross_scope": true,
+      "reason": "B-2：儿童角色扮演服装套装（含医生服）邻苯超标，按服装（演出服）收；同召回的史莱姆蛋不计。规则按 purse 归了配饰，这里改为儿童日装。",
+      "evidence": "The Litti City premier doctor playset (Amazon ASIN B07WMX25SV) consists of a white doctor outfit and accessories"
+    },
+    {
+      "id": "OV-007",
+      "recall_number": "22-133",
+      "decision": "exclude",
+      "reason": "B-3：BIBS 是奶瓶品牌名，不是围嘴。",
+      "evidence": "This recall involves the BIBS Baby Glass Bottle Complete Set"
+    },
+    {
+      "id": "OV-008",
+      "recall_number": "25-115",
+      "decision": "include",
+      "category": "textile_toy",
+      "subcategory": "soft_activity",
+      "reason": "B-1：婴儿早教套装 8 件里多为布艺件（爬行牛、纸响羊、布书、毛绒方块），按纺织玩具收；危害来自木蛋摇铃，照实归类。",
+      "evidence": "The eight-piece Learning Sets include a cow stroller toy, crinkle sheep toy, black and white tummy time book with flashcards, plush activity cube and a wooden egg shaker rattle"
+    },
+    {
+      "id": "OV-009",
+      "recall_number": "24-368",
+      "decision": "include",
+      "category": "textile_toy",
+      "subcategory": "soft_activity",
+      "reason": "B-1：婴儿趴玩展示板主体是黑白布料三折面板，按纺织玩具收；邻苯超标的是透明塑料插袋，照实归类。",
+      "evidence": "The Tummy Time Gallery is a trifold panel made of black and white fabric and has clear plastic pockets that can hold art cards."
+    },
+    {
+      "id": "OV-010",
+      "recall_number": "24-184",
+      "decision": "exclude",
+      "reason": "婴儿窝（baby nest）是布套加泡沫垫和围边的婴儿睡眠用品，和婴儿躺椅同类，按 D-04 不收。（D-17 确认：婴儿窝不收）",
+      "evidence": "This recall involves baby nests made of a cloth cover with a foam sleeping pad and padded bumper."
+    },
+    {
+      "id": "OV-011",
+      "recall_number": "26-408",
+      "decision": "exclude",
+      "reason": "B-1：兽医过家家套装 25 件以塑料件为主，危害来自电池；套装里的毛绒狗不是危害来源。",
+      "evidence": "The parts include: a plush dog, pet cage, vet coat, vet hat, eyeglasses, pen, ID badge, bandage"
+    },
+    {
+      "id": "OV-012",
+      "recall_number": "22-709",
+      "decision": "include",
+      "category": "apparel",
+      "subcategory": "child_daywear",
+      "reason": "婴儿长袖上衣加长裤套装，规则词表没有覆盖 wiggle set 这种叫法。",
+      "evidence": "It's a 100% cotton long-sleeve top and pant set sold in Petal Pink"
+    },
+    {
+      "id": "OV-013",
+      "recall_number": "26-300",
+      "decision": "include",
+      "category": "textile_toy",
+      "subcategory": "soft_activity",
+      "reason": "毛毡圣诞树过家家套装（毛毡树和毛毡挂饰），按纺织玩具收；规则因 ornaments 字样排除，这里改判。危害是音乐盒拉链头含铅，照实归类。",
+      "evidence": "The recalled felt play sets consist of a two-sided Christmas tree that measures about 40 inches high and 28 inches wide, holiday-themed felt ornaments"
+    },
+    {
+      "id": "OV-014",
+      "recall_number": "23-057",
+      "decision": "exclude",
+      "reason": "无绳百叶窗用的外置锂电池包，本身不是窗饰，也不是纺织品；不计入“卷帘和百叶窗饰”排除清单的条数。",
+      "evidence": "This recall involves external lithium-ion battery packs used to power cordless window blinds."
+    },
+    {
+      "id": "OV-015",
+      "recall_number": "25-256",
+      "decision": "exclude",
+      "reason": "带可折叠框架和铰链的背架式儿童背负架，不是 D-17 说的婴儿软背带、背巾。",
+      "evidence": "The child carriers have a backpack style with a foldable frame with hinges."
+    }
+  ]
+}

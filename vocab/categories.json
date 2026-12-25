@@ -1,0 +1,176 @@
+{
+  "_note": "品类维度（architecture 3.3）。category = 类目（每条召回只进一个，第 4 节）；subcategory = 主品类；display_row = 矩阵行（D-16：儿童睡衣单独一行）。id 发布后只能停用，不能删除或改名。",
+  "version": "1b-1",
+  "frozen": "2026-12-25",
+  "entries": [
+    {
+      "id": "apparel",
+      "level": "category",
+      "zh": "服装",
+      "en": "Apparel"
+    },
+    {
+      "id": "textile_toy",
+      "level": "category",
+      "zh": "纺织玩具",
+      "en": "Textile-based toys"
+    },
+    {
+      "id": "home_textile",
+      "level": "category",
+      "zh": "家纺",
+      "en": "Home textiles"
+    },
+    {
+      "id": "child_sleepwear",
+      "level": "subcategory",
+      "parent": "apparel",
+      "zh": "儿童睡衣（含睡袍、睡袋式睡衣）",
+      "en": "Children's sleepwear"
+    },
+    {
+      "id": "child_daywear",
+      "level": "subcategory",
+      "parent": "apparel",
+      "zh": "儿童日装（含上身外衣、演出服）",
+      "en": "Children's daywear"
+    },
+    {
+      "id": "infant",
+      "level": "subcategory",
+      "parent": "apparel",
+      "zh": "婴儿服饰（连体衣等）",
+      "en": "Infant garments"
+    },
+    {
+      "id": "adult_apparel",
+      "level": "subcategory",
+      "parent": "apparel",
+      "zh": "成人服装",
+      "en": "Adult apparel"
+    },
+    {
+      "id": "accessory",
+      "level": "subcategory",
+      "parent": "apparel",
+      "zh": "服装配饰（帽、袜、手套、围嘴、包、婴儿软背带和背巾）",
+      "en": "Apparel accessories"
+    },
+    {
+      "id": "plush",
+      "level": "subcategory",
+      "parent": "textile_toy",
+      "zh": "毛绒玩具（含安抚巾、毛绒包）",
+      "en": "Plush toys"
+    },
+    {
+      "id": "doll",
+      "level": "subcategory",
+      "parent": "textile_toy",
+      "zh": "布娃娃及娃娃衣",
+      "en": "Cloth dolls"
+    },
+    {
+      "id": "soft_activity",
+      "level": "subcategory",
+      "parent": "textile_toy",
+      "zh": "布书、布艺早教玩具、游戏帐篷",
+      "en": "Soft books, activity toys, play tents"
+    },
+    {
+      "id": "infant_bedding",
+      "level": "subcategory",
+      "parent": "home_textile",
+      "zh": "婴儿床品（床围、婴儿毯、哺乳枕等）",
+      "en": "Infant bedding"
+    },
+    {
+      "id": "bedding",
+      "level": "subcategory",
+      "parent": "home_textile",
+      "zh": "成人床品与毯（含加重毯、床垫保护垫、枕头）",
+      "en": "Bedding and blankets"
+    },
+    {
+      "id": "bath",
+      "level": "subcategory",
+      "parent": "home_textile",
+      "zh": "毛巾浴品",
+      "en": "Bath textiles"
+    },
+    {
+      "id": "floor_window",
+      "level": "subcategory",
+      "parent": "home_textile",
+      "zh": "地毯和布艺窗帘",
+      "en": "Rugs and curtains"
+    },
+    {
+      "id": "sleeping_bag",
+      "level": "subcategory",
+      "parent": "home_textile",
+      "zh": "睡袋",
+      "en": "Sleeping bags"
+    },
+    {
+      "id": "pet_bed",
+      "level": "subcategory",
+      "parent": "home_textile",
+      "zh": "宠物床",
+      "en": "Pet beds"
+    },
+    {
+      "id": "electric",
+      "level": "subcategory",
+      "parent": "home_textile",
+      "zh": "电热家纺（电热毯、加热垫、桑拿毯）",
+      "en": "Electric home textiles"
+    },
+    {
+      "id": "other",
+      "level": "subcategory",
+      "parent": "home_textile",
+      "zh": "其他家纺（隔热手套、微波碗垫等）",
+      "en": "Other home textiles"
+    },
+    {
+      "id": "row-child-sleepwear",
+      "level": "display_row",
+      "members": [
+        "apparel:child_sleepwear"
+      ],
+      "zh": "服装·儿童睡衣",
+      "en": "Children's sleepwear"
+    },
+    {
+      "id": "row-apparel-other",
+      "level": "display_row",
+      "members": [
+        "apparel:child_daywear",
+        "apparel:infant",
+        "apparel:adult_apparel",
+        "apparel:accessory"
+      ],
+      "zh": "其他服装",
+      "en": "Other apparel"
+    },
+    {
+      "id": "row-textile-toy",
+      "level": "display_row",
+      "members": [
+        "textile_toy:*"
+      ],
+      "zh": "纺织玩具",
+      "en": "Textile toys"
+    },
+    {
+      "id": "row-home-textile",
+      "level": "display_row",
+      "members": [
+        "home_textile:*"
+      ],
+      "zh": "家纺",
+      "en": "Home textiles"
+    }
+  ]
+}

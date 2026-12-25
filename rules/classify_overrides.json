@@ -1,0 +1,111 @@
+{
+  "_note": "Manual classification labels (architecture 3.3). 'add' puts a label that the rules cannot read from the text; 'remove' takes a rule label off. Each added label carries a quote from the official recall text and a reason.",
+  "version": "1b-classify-overrides-2",
+  "overrides": [
+    {
+      "id": "CO-001",
+      "recall_number": "24-299",
+      "reason": "危害原文只写“联邦燃烧性要求”，没写标准名；帽子是服装，按服装纺织品燃烧性归类（SR-05：16 CFR 1610 适用于服装纺织品）。",
+      "add": {
+        "mechanisms": [
+          {
+            "id": "flam-clothing-textiles",
+            "quote": "The hats violate federal flammability requirements, posing a risk of burn injuries to consumers.",
+            "reason": "帽子属服装，原文未写标准名"
+          }
+        ],
+        "regulations": [
+          {
+            "id": "16cfr1610",
+            "quote": "The hats violate federal flammability requirements",
+            "reason": "服装纺织品燃烧性标准（SR-05）；原文未写标准名，按产品类型归"
+          }
+        ]
+      }
+    },
+    {
+      "id": "CO-002",
+      "recall_number": "26-300",
+      "reason": "危害原文另写了圣诞树部件不符合电池玩具的机械和电气要求；电池玩具要求属玩具标准（SR-08 写明玩具的电池可触及和标签要求在 16 CFR part 1250）。",
+      "add": {
+        "regulations": [
+          {
+            "id": "16cfr1250",
+            "quote": "Additionally, the Christmas tree component fails to comply with various mechanical and electrical requirements for battery-operated toys.",
+            "reason": "电池玩具要求属玩具标准"
+          }
+        ]
+      }
+    },
+    {
+      "id": "CO-003",
+      "recall_number": "25-473",
+      "reason": "跨类召回（OV-002）：只按范围内的床围归类。躺椅违反婴儿睡眠产品标准、侧边太低、开口太宽等属于范围外的躺椅，相关机理、法规和危害后果去掉。",
+      "remove": {
+        "mechanisms": [
+          "infant-suffocation-design"
+        ],
+        "regulations": [
+          "16cfr1236"
+        ],
+        "hazards": [
+          "entrapment",
+          "fall"
+        ]
+      }
+    },
+    {
+      "id": "CO-004",
+      "recall_number": "26-561",
+      "reason": "跨类召回（OV-003）：只按范围内的毛绒熊归类。小奶嘴违反小零件禁令属于套装里的塑料件，相关机理和法规去掉。",
+      "remove": {
+        "mechanisms": [
+          "small-part-rigid-break"
+        ],
+        "regulations": [
+          "16cfr1501"
+        ]
+      }
+    },
+    {
+      "id": "CO-005",
+      "recall_number": "26-226",
+      "reason": "毛绒玩具的腿和身体分开、漏出腿里的小珠子，属于接缝开裂、填充物外露，不是装饰件脱落（1b 复核意见）。",
+      "remove": {
+        "mechanisms": [
+          "att-decoration"
+        ]
+      },
+      "add": {
+        "mechanisms": [
+          {
+            "id": "seam-open-fill",
+            "quote": "The legs of the plush toy can detach from the body allowing the release of small beads that are on the legs, posing a choking hazard to young children.",
+            "reason": "腿与身体分开、填充珠外露"
+          }
+        ]
+      }
+    },
+    {
+      "id": "CO-006",
+      "recall_number": "23-122",
+      "reason": "召回数量原文是睡衣约 7,640 件加发箍约 300 个，规则只取第一个数；两项都在美国销售，合计 7,940（1b 复核意见）。",
+      "units_us": 7940,
+      "units_quote": "About 7,640 pajamas and about 300 headbands"
+    },
+    {
+      "id": "CO-007",
+      "recall_number": "24-006",
+      "reason": "连接各块的磁铁会从布袋里掉出来，属于硬质小部件（磁铁）脱出，规则没有覆盖磁铁说法。",
+      "add": {
+        "mechanisms": [
+          {
+            "id": "small-part-rigid-break",
+            "quote": "The magnets used to connect the various pieces of The FORT can become dislodged from their pouches, posing choking and laceration hazards to young children.",
+            "reason": "磁铁脱出"
+          }
+        ]
+      }
+    }
+  ]
+}

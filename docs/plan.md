@@ -2,12 +2,12 @@
 
 - 日期：2026-12-25（第 4 版。第 2 版：D-01 至 D-07 和 API 说明页；第 3 版：D-08 至 D-13，cpsc-cases 独立开发；第 4 版：按评审意见 R-01 修订）
 - 状态：定稿；和 `architecture.md` 冲突时以 `architecture.md` 为准（含 D-14 对原始数据存放范围的修订）
-- 配套文件：`architecture.md`。两份冲突时以 `architecture.md` 为准。**决策日志（D-01 至 D-13，附 JAX 原话）和评审来源（R-01，MUSE）只记在 `architecture.md` 第 8 节**，本文件用编号引用。
+- 配套文件：`architecture.md`。两份冲突时以 `architecture.md` 为准。**决策日志和评审来源只记在 `docs/decisions.md`（唯一正本，D-15）**，本文件用编号引用。
 - 第 4 版的变化：计数口径以 `architecture.md` 第 4 节为准；收录口径写明为“纺织相关消费品”（2.1）；第 1 批拆成 1a/1b（`architecture.md` 第 5 节）；第 6 节的校验、隔离条件、快照存储、issue 去重改为引用 `architecture.md` 3.2、3.6；正文的“JAX 定”改为决策编号。
 
-### 已定事项速查（完整决策日志和 JAX 原话见 `architecture.md` 8.1）
+### 已定事项速查（完整决策日志和 JAX 原话见 `docs/decisions.md`）
 
-| # | 问题 | 决定（编号见 `architecture.md` 8.1） |
+| # | 问题 | 决定（编号见 `docs/decisions.md`） |
 |---|---|---|
 | 1 | 起始年份 | 2020 年起（以后有余力再往前补） |
 | 2 | 仓库 | 新开公开仓库 `cpsc-cases`，站点标题 “CPSC CASES”，Pages 地址会是 `https://sappororonin.github.io/cpsc-cases/` |
@@ -308,7 +308,7 @@ D-06 定这些缺口由我们继续补。第 3 版起，cpsc-cases 在自己的�
 | SR-01 | A-指引 | CPSC Recalls Retrieval Web Services Programmers Guide, Version 1.4（2018-09-17） | https://www.cpsc.gov/s3fs-public/RecallRetrievalWebServicesProgrammersGuide20180917.pdf | 2026-12-25 | 经网页抓取工具读到 2026-12-24 取回的存档副本 |
 | SR-02 | A-指引 | CPSC Recalls Application Program Interface (API) Information | https://www.cpsc.gov/Recalls/CPSC-Recalls-Application-Program-Interface-API-Information | 2026-12-25 | JAX 打印的 PDF（09:39）；未写更新频率和使用条款 |
 | SR-03 | B | data.gov：Recalls API 数据集登记 | https://catalog-beta.data.gov/dataset/recalls-api | 2026-12-25 | 许可：公有领域标记；时间覆盖和更新频率未填 |
-| R-01 | 评审 | MUSE 对本方案的修订意见（JAX 2026-12-25 02:01Z 转来） | — | 2026-12-25 | 评审意见，不是决定；处理情况见 `architecture.md` 8.2 |
+| R-01 | 评审 | MUSE 对本方案的修订意见（JAX 2026-12-25 02:01Z 转来） | — | 2026-12-25 | 评审意见，不是决定；处理情况见 `docs/decisions.md` |
 | SR-04 | A-指引 | CPSC 召回接口（数据本身） | https://www.saferproducts.gov/RestWebServices/Recall | 每次拉取的日期 | 每条召回的出处是它自己的 cpsc.gov 公告链接 |
 
 ## 9. 本方案依据的官方页面（访问日期 2026-12-25）

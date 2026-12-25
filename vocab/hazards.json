@@ -1,0 +1,79 @@
+{
+  "_note": "危害后果（architecture 3.3）。按召回危害描述的原文词归类，一条召回可有多个。",
+  "version": "1b-1",
+  "frozen": "2026-12-25",
+  "entries": [
+    {
+      "id": "burn",
+      "zh": "烧伤、烫伤"
+    },
+    {
+      "id": "fire",
+      "zh": "起火"
+    },
+    {
+      "id": "choking",
+      "zh": "窒息（异物卡喉）"
+    },
+    {
+      "id": "aspiration",
+      "zh": "误吸"
+    },
+    {
+      "id": "ingestion",
+      "zh": "误吞"
+    },
+    {
+      "id": "strangulation",
+      "zh": "勒颈"
+    },
+    {
+      "id": "entanglement",
+      "zh": "缠绕"
+    },
+    {
+      "id": "entrapment",
+      "zh": "卡困"
+    },
+    {
+      "id": "suffocation",
+      "zh": "闷堵窒息"
+    },
+    {
+      "id": "laceration",
+      "zh": "割伤"
+    },
+    {
+      "id": "puncture",
+      "zh": "刺伤"
+    },
+    {
+      "id": "pinching",
+      "zh": "夹伤"
+    },
+    {
+      "id": "fall",
+      "zh": "跌落、绊倒"
+    },
+    {
+      "id": "chemical",
+      "zh": "化学暴露（铅、邻苯）"
+    },
+    {
+      "id": "shock",
+      "zh": "触电"
+    },
+    {
+      "id": "irritation",
+      "zh": "皮肤、眼睛刺激"
+    },
+    {
+      "id": "circulation",
+      "zh": "血液循环受阻"
+    },
+    {
+      "id": "other-injury",
+      "zh": "其他伤害"
+    }
+  ]
+}

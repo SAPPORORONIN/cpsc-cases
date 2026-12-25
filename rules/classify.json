@@ -1,0 +1,394 @@
+{
+  "_note": "Batch 1b classification rules, version 1 (frozen 2026-12-25). Each rule names a vocabulary id, the text it reads and a case-insensitive regex. 'hazard' = the recall's hazard description (Hazards.Name); 'title' = the title; 'description' = the full description. A rule fires when its regex matches; 'and' (optional) must also match the same text; 'not' (optional) must not match. Every label keeps the rule id and the quoted official text (architecture 3.3). Manual labels: rules/classify_overrides.json. No model is used in the pipeline.",
+  "version": "1b-classify-1",
+  "mechanisms": [
+    {
+      "id": "M-FLAM-SW",
+      "label": "flam-child-sleepwear",
+      "field": "hazard",
+      "re": "children['’]s sleepwear",
+      "and": "flammab|burn"
+    },
+    {
+      "id": "M-FLAM-CT",
+      "label": "flam-clothing-textiles",
+      "field": "hazard",
+      "re": "clothing textiles|flammability standard for clothing"
+    },
+    {
+      "id": "M-FLAM-RUG",
+      "label": "flam-carpet-rug",
+      "field": "hazard",
+      "re": "carpets and rugs"
+    },
+    {
+      "id": "M-FLAM-MP",
+      "label": "flam-mattress-pad",
+      "field": "hazard",
+      "re": "flammability (?:standard|regulation)s? for mattress pads"
+    },
+    {
+      "id": "M-FLAM-IND",
+      "label": "flam-industry-standard",
+      "field": "hazard",
+      "re": "industry flammability standard"
+    },
+    {
+      "id": "M-FLAM-CHAR",
+      "label": "flam-fabric-char",
+      "field": "hazard",
+      "re": "fabric can char"
+    },
+    {
+      "id": "M-HEATPROT",
+      "label": "heat-protection-insufficient",
+      "field": "hazard",
+      "re": "protection from heat"
+    },
+    {
+      "id": "M-SNAP",
+      "label": "att-snap",
+      "field": "hazard",
+      "re": "snaps?\\b[^.]{0,60}(?:detach|break)|(?:detach|broken)[^.]{0,20}snaps?"
+    },
+    {
+      "id": "M-ZIP",
+      "label": "att-zipper",
+      "field": "hazard",
+      "re": "zipper(?: pull| slider| head)?s?\\b[^.]{0,60}(?:detach|come off)"
+    },
+    {
+      "id": "M-EYES",
+      "label": "att-eyes",
+      "field": "hazard",
+      "re": "eyes?\\b[^.]{0,40}(?:detach|break off|come off)"
+    },
+    {
+      "id": "M-DECOR",
+      "label": "att-decoration",
+      "field": "hazard",
+      "re": "(?:pom[- ]?poms?|bells|graphics|care instruction label|felt parts|raindrops|swirls sewn|tires|legs of the plush toy|plastic caps|plastic pieces on the end)[^.]{0,60}(?:detach|peel|separate|come loose|swallowed|fall off)"
+    },
+    {
+      "id": "M-RIGID",
+      "label": "small-part-rigid-break",
+      "field": "hazard",
+      "re": "break into small parts|release the small beads|lodged in a child's throat|small pacifier"
+    },
+    {
+      "id": "M-SEAM",
+      "label": "seam-open-fill",
+      "field": "hazard",
+      "re": "seams?\\b[^.]{0,40}(?:open|tear|split|rip)"
+    },
+    {
+      "id": "M-HARDWARE",
+      "label": "hardware-break",
+      "field": "hazard",
+      "re": "buckles?[^.]{0,30}break|structural integrity"
+    },
+    {
+      "id": "M-CORD-HOOD",
+      "label": "cord-hood-neck",
+      "field": "hazard",
+      "re": "drawstrings? in the hood|hood[^.]{0,40}drawstring|neck drawstring|upper outerwear"
+    },
+    {
+      "id": "M-CORD-WAIST",
+      "label": "cord-waist-bottom",
+      "field": "hazard",
+      "re": "drawstrings?[^.]{0,40}(?:waist|bottom|hem)|drawstring hem|extended loop"
+    },
+    {
+      "id": "M-CORD-DESC",
+      "label": "cord-waist-bottom",
+      "field": "description",
+      "re": "waist drawstrings?",
+      "requires_hazard": "drawstring",
+      "not_label": [
+        "cord-hood-neck"
+      ]
+    },
+    {
+      "id": "M-THREAD",
+      "label": "loose-thread",
+      "field": "hazard",
+      "re": "threads?\\b[^.]{0,60}(?:come loose|detach)"
+    },
+    {
+      "id": "M-NEEDLE",
+      "label": "needle-metal-fragment",
+      "field": "hazard",
+      "re": "broken needles|metal wire pieces|needle"
+    },
+    {
+      "id": "M-WIRE",
+      "label": "wire-exposed",
+      "field": "hazard",
+      "re": "wire[^.]{0,40}exposed"
+    },
+    {
+      "id": "M-SHARP",
+      "label": "sharp-edge",
+      "field": "hazard",
+      "re": "sharp prongs|sharp edges|sharp screw"
+    },
+    {
+      "id": "M-FIBER",
+      "label": "fiber-shed",
+      "field": "hazard",
+      "re": "shed fibers"
+    },
+    {
+      "id": "M-LEADPAINT",
+      "label": "lead-paint",
+      "field": "hazard",
+      "re": "lead paint|paint[^.]{0,60}lead|textile ink[^.]{0,60}lead"
+    },
+    {
+      "id": "M-LEADCONT",
+      "label": "lead-content",
+      "field": "hazard",
+      "re": "lead content|levels of lead that exceed the federal lead content"
+    },
+    {
+      "id": "M-PHTH",
+      "label": "phthalates",
+      "field": "hazard",
+      "re": "phthalate"
+    },
+    {
+      "id": "M-BUMPER",
+      "label": "crib-bumper-ban",
+      "field": "hazard",
+      "re": "crib bumpers?"
+    },
+    {
+      "id": "M-INFSUFF",
+      "label": "infant-suffocation-design",
+      "field": "hazard",
+      "re": "infant sleep products|nursing pillows|infant support cushions|neck opening is too large|aspiration of milk|sling carriers pose a suffocation"
+    },
+    {
+      "id": "M-ENTRAP",
+      "label": "entrapment-enclosure",
+      "field": "hazard",
+      "re": "unzipping and entering"
+    },
+    {
+      "id": "M-ELASTIC",
+      "label": "elastic-too-tight",
+      "field": "hazard",
+      "re": "too tight[^.]{0,40}circulation"
+    },
+    {
+      "id": "M-OVERHEAT",
+      "label": "elec-overheat",
+      "field": "hazard",
+      "re": "overheat|controller[^.]{0,60}malfunction|electrical cord[^.]{0,60}ignite|heating elements"
+    },
+    {
+      "id": "M-BATTERY",
+      "label": "battery-accessible",
+      "field": "hazard",
+      "re": "button cell|coin batter"
+    },
+    {
+      "id": "M-HEATSOCK",
+      "label": "heated-garment-burn",
+      "field": "hazard",
+      "re": "high-intensity activities"
+    },
+    {
+      "id": "M-MOLD",
+      "label": "mold",
+      "field": "hazard",
+      "re": "\\bmold\\b"
+    },
+    {
+      "id": "M-LABEL",
+      "label": "labeling",
+      "field": "hazard",
+      "re": "tracking label|lack(?:s)? (?:the )?required (?:label|warning)"
+    }
+  ],
+  "hazards": [
+    {
+      "id": "H-BURN",
+      "label": "burn",
+      "re": "burn"
+    },
+    {
+      "id": "H-FIRE",
+      "label": "fire",
+      "re": "fire hazard|risk of fire|from fire|fire and burn|fire, burn|ignite|catch(?:ing)? fire"
+    },
+    {
+      "id": "H-CHOKE",
+      "label": "choking",
+      "re": "chok"
+    },
+    {
+      "id": "H-ASPIR",
+      "label": "aspiration",
+      "re": "aspirat"
+    },
+    {
+      "id": "H-INGEST",
+      "label": "ingestion",
+      "re": "ingest|swallow"
+    },
+    {
+      "id": "H-STRANG",
+      "label": "strangulation",
+      "re": "strangulat"
+    },
+    {
+      "id": "H-ENTANG",
+      "label": "entanglement",
+      "re": "entangle"
+    },
+    {
+      "id": "H-ENTRAP",
+      "label": "entrapment",
+      "re": "entrap"
+    },
+    {
+      "id": "H-SUFF",
+      "label": "suffocation",
+      "re": "suffocat|asphyxia|obstruct(?:s)? (?:an infant's )?breathing"
+    },
+    {
+      "id": "H-LAC",
+      "label": "laceration",
+      "re": "lacerat"
+    },
+    {
+      "id": "H-PUNCT",
+      "label": "puncture",
+      "re": "punctur"
+    },
+    {
+      "id": "H-PINCH",
+      "label": "pinching",
+      "re": "pinch"
+    },
+    {
+      "id": "H-FALL",
+      "label": "fall",
+      "re": "fall hazard|trip and fall|fall and"
+    },
+    {
+      "id": "H-CHEM",
+      "label": "chemical",
+      "re": "lead|phthalate"
+    },
+    {
+      "id": "H-SHOCK",
+      "label": "shock",
+      "re": "shock"
+    },
+    {
+      "id": "H-IRRIT",
+      "label": "irritation",
+      "re": "irritation"
+    },
+    {
+      "id": "H-CIRC",
+      "label": "circulation",
+      "re": "circulation"
+    }
+  ],
+  "regulations": [
+    {
+      "id": "R-1615",
+      "label": "16cfr1615-1616",
+      "re": "children['’]s sleepwear"
+    },
+    {
+      "id": "R-1610",
+      "label": "16cfr1610",
+      "re": "clothing textiles|flammability standard for clothing"
+    },
+    {
+      "id": "R-1630",
+      "label": "16cfr1630-1631",
+      "re": "carpets and rugs"
+    },
+    {
+      "id": "R-1632",
+      "label": "16cfr1632",
+      "re": "flammability (?:standard|regulation)s? for mattress pads"
+    },
+    {
+      "id": "R-1120",
+      "label": "16cfr1120",
+      "re": "upper outerwear|substantial product hazard"
+    },
+    {
+      "id": "R-1501",
+      "label": "16cfr1501",
+      "re": "small parts ban"
+    },
+    {
+      "id": "R-1303",
+      "label": "16cfr1303",
+      "re": "lead paint ban|paint[^.]{0,60}lead[^.]{0,40}(?:exceed|maximum)"
+    },
+    {
+      "id": "R-LEAD",
+      "label": "cpsia-lead-content",
+      "re": "lead content"
+    },
+    {
+      "id": "R-1307",
+      "label": "16cfr1307",
+      "re": "phthalates? (?:content )?(?:standard|ban)|prohibited phthalate|phthalate concentration"
+    },
+    {
+      "id": "R-1309",
+      "label": "16cfr1309",
+      "re": "crib bumper ban|ban on crib bumpers|crib bumpers are banned|Safe Sleep for Babies Act"
+    },
+    {
+      "id": "R-1236",
+      "label": "16cfr1236",
+      "re": "Infant Sleep Products"
+    },
+    {
+      "id": "R-1242",
+      "label": "16cfr1242",
+      "re": "standards? for nursing pillows"
+    },
+    {
+      "id": "R-1243",
+      "label": "16cfr1243",
+      "re": "infant support cushions"
+    },
+    {
+      "id": "R-1228",
+      "label": "16cfr1228",
+      "re": "sling carriers"
+    },
+    {
+      "id": "R-1263",
+      "label": "16cfr1263",
+      "re": "consumer products (?:with|containing) button cell"
+    },
+    {
+      "id": "R-1250",
+      "label": "16cfr1250",
+      "re": "mandatory (?:safety )?standard for toys"
+    },
+    {
+      "id": "R-1510",
+      "label": "16cfr1510",
+      "re": "regulations for infant rattles"
+    },
+    {
+      "id": "R-IND",
+      "label": "industry-standard",
+      "re": "industry flammability standard"
+    }
+  ]
+}

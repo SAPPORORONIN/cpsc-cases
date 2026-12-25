@@ -1,0 +1,151 @@
+{
+  "_note": "Batch 1b scope filter, version 1. Regexes are matched case-insensitively. Field order (R-02, findings-1a item 1): product name first; if it has no include hit, the first two sentences of the description; then the link slug. The title is secondary: a title-only hit never includes a recall, it only puts it on the title-only review list. Exclusion terms are checked in the product name and in the field that produced the include hit; an exclusion beats an include. Category priority when several groups hit: apparel > textile_toy > home_textile (docs/architecture.md section 4). Manual decisions are in rules/overrides.json. Rules marked desc=false (generic garment and accessory words) are not used on the description: there they mostly name something else (a mug's design, a cap on a bottle).",
+  "version": "1b-filter-2",
+  "frozen": "2026-12-25",
+  "child_hint": "\\b(child(?:ren)?['’]?s?|kids?['’]?|kid['’]s|youth|toddlers?['’]?|infants?['’]?|bab(?:y|ies)['’]?s?|girls?['’]?|boys?['’]?|juniors?|newborns?|jr\\.?|little)\\b|\\b\\d{1,2}T\\b|sizes? (?:newborn|0|2T|3T|4T)",
+  "include": [
+    {
+      "id": "APP-SLEEP-1",
+      "group": "apparel",
+      "sub": "sleepwear",
+      "re": "\\b(pajamas?|pyjamas?|jammies|sleepwear|sleepsuits?|slumber suits?|sleep garments?|one-piece footed sleepwear|nightgowns?|nightdress(?:es)?|night ?shirts?|sleep ?shirts?|bath ?robes?|robes?|bath wraps?|loungewear|lounge (?:pants|sets?|dresses|shorts)|sleep sacks?|sleep bags?|wearable blankets?|blanket sleepers?|footed sleepers?|(?:fleece|cotton|one-piece|zip(?:-up)?) sleepers?|sleepers? and (?:robes|pajamas))\\b"
+    },
+    {
+      "id": "APP-INFANT-1",
+      "group": "apparel",
+      "sub": "infant",
+      "re": "\\b(rompers?|bodysuits?|onesies?|jumpsuits?|snap suits?|coveralls?|one-piece (?:outfits?|garments?))\\b"
+    },
+    {
+      "id": "APP-UPPER-1",
+      "group": "apparel",
+      "sub": "daywear",
+      "re": "\\b(hoodies?|hooded (?:sweatshirts?|clothing|jackets?)|sweatshirts?|jackets?|coats?|outerwear|sweaters?|cardigans?|pullovers?|vests?|shirts?|t-shirts?|tops and|blouses?|dress(?:es)?|skirts?|tutus?|pants|jeans|denim|(?:long|short)[- ]sleeve (?:tops?|shirts?|sets?)|top and pants? sets?|trousers|leggings|shorts|joggers|overalls|swimsuits?|swimwear|rash ?guards?|costumes?|clothing(?! storage| steamer)|garments?|apparel|outfits?|daywear|clothing sets?)\\b",
+      "desc": false
+    },
+    {
+      "id": "APP-ACC-1",
+      "group": "apparel",
+      "sub": "accessory",
+      "re": "\\b(hats?|caps?(?= with| for kids|,)|beanies?|scarf|scarves|(?<!oven )gloves?|mittens?|socks|bibs?|bandanas?|handbags?|purses?|backpacks?(?! blower| sprayer)|tote bags?|diaper bags?|stroller bags?|crossbody bags?|(?:soft |baby |infant |newborn |toddler )+carriers?|sling carriers?|baby slings?|ring slings?|baby wraps?)\\b",
+      "desc": false,
+      "note": "婴儿软背带、背巾按 D-17 归服装·配饰"
+    },
+    {
+      "id": "TOY-PLUSH-1",
+      "group": "textile_toy",
+      "sub": "plush",
+      "re": "\\b(plush(?!\\s+(?:fabric|fleece|robes?|short sets?|material))(?:ies)?|stuffed (?:animals?|toys?|plush|dolls?)|soft toys?|teddy bears?|loveys?|security blankets?|cuddle toys?|beanbag toys?|plush rattles?|knitted (?:toys?|vehicles?|animals?))\\b"
+    },
+    {
+      "id": "TOY-DOLL-1",
+      "group": "textile_toy",
+      "sub": "doll",
+      "re": "\\b((?:cloth|fabric|rag|soft|plush) dolls?|doll cloth(?:es|ing)|puppets?)\\b"
+    },
+    {
+      "id": "TOY-SOFT-1",
+      "group": "textile_toy",
+      "sub": "soft_activity",
+      "re": "\\b(cloth books?|fabric books?|soft books?|crinkle books?|sensory (?:blankets?|toys?)|felt play sets?|crochet(?:ed)? balls?|play tents?|playhouses?|fabric (?:activity toys?|house)|made with multicolored fabric)\\b"
+    },
+    {
+      "id": "HT-INFANT-1",
+      "group": "home_textile",
+      "sub": "infant_bedding",
+      "re": "\\b(crib bumpers?|bumper pads?|crib (?:sheets?|bedding)|bassinet sheets?|baby blankets?|receiving blankets?|swaddles?|swaddling blankets?|nursing pillows?|self-feeding pillows?|feeding pillows?|tummy[- ]time (?:pillows?|mats?)|infant support cushions?)\\b"
+    },
+    {
+      "id": "HT-ELEC-1",
+      "group": "home_textile",
+      "sub": "electric",
+      "re": "\\b(electric (?:blankets?|throws?)|heated (?:blankets?|throws?)|heating (?:blankets?|pads?)|electric heating pads?|electric(?:al)? thr?ows?|sauna blankets?|warming blankets?)\\b"
+    },
+    {
+      "id": "HT-BED-1",
+      "group": "home_textile",
+      "sub": "bedding",
+      "re": "\\b(blankets?|throws? and blankets?|comforters?|duvets?|quilts?|quilted shams?|shams?|bed ?sheets?|sheet sets?|fitted sheets?|pillows?|pillowcases?|mattress (?:pads?|protectors?|toppers?|covers?)|bedding sets?|weighted blankets?)\\b"
+    },
+    {
+      "id": "HT-BATH-1",
+      "group": "home_textile",
+      "sub": "bath",
+      "re": "\\b(towels?(?! (?:grab )?bars?)|washcloths?|bath mats?|hooded towels?)\\b"
+    },
+    {
+      "id": "HT-FLOOR-1",
+      "group": "home_textile",
+      "sub": "floor_window",
+      "re": "\\b(area rugs?|rugs?|carpets?|curtains?|drapes?|draperies)\\b"
+    },
+    {
+      "id": "HT-SLEEPBAG-1",
+      "group": "home_textile",
+      "sub": "sleeping_bag",
+      "re": "\\b(sleeping bags?)\\b"
+    },
+    {
+      "id": "HT-PET-1",
+      "group": "home_textile",
+      "sub": "pet_bed",
+      "re": "\\b(pet beds?|dog beds?|cat beds?)\\b"
+    },
+    {
+      "id": "HT-OTHER-1",
+      "group": "home_textile",
+      "sub": "other",
+      "re": "\\b(oven (?:gloves?|mitts?)|pot holders?|aprons?|bowl holders?|bowl cozies|tablecloths?|kitchen towels?)\\b"
+    }
+  ],
+  "exclude": [
+    {
+      "id": "EX-FURN-1",
+      "re": "\\b(dressers?|chests? of drawers|clothing storage|storage (?:units?|chests?|trunks?)|wardrobes?|sofas?|couch(?:es)?|recliners?|ottomans?|bean ?bag chairs?|chairs?|futons?|bed frames?)\\b",
+      "reason": "家具（D-04 原则：软体家具和收纳家具不收）"
+    },
+    {
+      "id": "EX-APPL-1",
+      "re": "\\b(steamers?|fabric conditioners?|detergents?|laundry|washers?|washing machines?|dryers?|irons?)\\b",
+      "reason": "家电、洗护用品，不是纺织品本身"
+    },
+    {
+      "id": "EX-INFANTSLEEP-1",
+      "re": "\\b(loungers?|incline(?:d)? sleepers?|rocking sleepers?|rock 'n play|bedside sleepers?|by your bed sleepers?|bassinets?|play ?yards?|playards?|pack 'n play|pack n play|playpens?|portable nappers?|infant swings?|baby swings?|hammock swings?|swings?|bouncers?|high chairs?|walkers?|car seats?|strollers?(?! (?:bags?|toys?))|child carriers?|bicycle child carriers?|sling loungers?)\\b",
+      "reason": "婴儿躺椅等带框架的婴儿睡眠、看护用品，以及带框架的背架式儿童背负架（D-04 躺椅不收；婴儿窝按 D-17 不收）"
+    },
+    {
+      "id": "EX-MATTRESS-1",
+      "re": "\\bmattress(?:es)?\\b(?! (?:pads?|protectors?|toppers?|covers?))",
+      "reason": "床垫本体（方案 2.4 排除）"
+    },
+    {
+      "id": "EX-FOOT-1",
+      "re": "\\b(footwear|shoes?|boots?|sandals?|sneakers?|slippers?|cleats)\\b",
+      "reason": "鞋类（D-04）"
+    },
+    {
+      "id": "EX-GEAR-1",
+      "re": "\\b(helmets?|ride-on|rockers?|backpack (?:blowers?|sprayers?)|dry bags?|(?<!play )tents?|hammocks?|saunas?(?! blankets?)|sauna heaters?|plate carriers?)\\b",
+      "reason": "护具、骑乘玩具、户外装备和器械（方案 2.2、2.3 排除）"
+    },
+    {
+      "id": "EX-WINDOW-1",
+      "re": "\\b(window shades?|roller shades?|roll(?:er|-up| up) (?:window )?(?:shades?|blinds?)|blinds?|bamboo shades?)\\b",
+      "reason": "卷帘和百叶窗饰（D-17 不收；口径页“已排除”清单单列条数和理由）"
+    },
+    {
+      "id": "EX-LIQUID-1",
+      "re": "\\b(squeez(?:e|able)|squishy|squishies|water-filled)\\b",
+      "reason": "带液体或软胶的挤压玩具（方案 2.3 排除）"
+    },
+    {
+      "id": "EX-OTHER-1",
+      "re": "\\b(soother clips?|pacifier clips?|grab bars?|towel bars?|monitors?|power banks?|chargers?|headlamps?|earmuffs?|bottles?|mugs?|cups?|candles?|ornaments?|paddle boards?|bunk beds?|coolers?)\\b",
+      "reason": "不是纺织品的日用品、电子产品；只是描述里提到了衣物或毛绒字样"
+    }
+  ],
+  "title_secondary_note": "Title hits are reported on the title-only list for manual review; they never include a recall by themselves (findings-1a item 1: 26-227, 26-554).",
+  "adult_hint": "\\b(men['’]?s|women['’]?s|adults?|nursing|maternity|workwear|unisex adult)\\b",
+  "child_hint_note": "Sleepwear and daywear are split into children's and adult by child_hint in the product name, the whole description or the hazard text; adult_hint in the product name wins."
+}

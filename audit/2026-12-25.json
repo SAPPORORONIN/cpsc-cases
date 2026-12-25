@@ -1,0 +1,2427 @@
+{
+ "date": "2026-12-25",
+ "seed": "2026-12-25",
+ "out_of_scope_records": 2165,
+ "risk_pool": 133,
+ "random_n": 200,
+ "risk_n": 100,
+ "items": [
+  {
+   "layer": "random",
+   "recall_id": 8723,
+   "recall_number": "20-050",
+   "product_name": "Holiday Travel Mugs",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 8731,
+   "recall_number": "20-059",
+   "product_name": "SwaddleMe By Your Bed Sleeper inclined sleeper",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 8741,
+   "recall_number": "20-067",
+   "product_name": "CHMACH-SR Senior Catchers helmets",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 8770,
+   "recall_number": "20-094",
+   "product_name": "100% Sodium Hydroxide Drain Cleaner",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 8778,
+   "recall_number": "20-099",
+   "product_name": "Miles Glass Pitchers with Wood Lid",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 8785,
+   "recall_number": "20-102",
+   "product_name": "Musical Lili Llama",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 8786,
+   "recall_number": "20-103",
+   "product_name": "Wireless Power Reclining Furniture",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 8799,
+   "recall_number": "20-735",
+   "product_name": "Model Year 2019 Polaris PRO XD and model year 2020 Ranger Utility vehicles (UTVs)",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 8817,
+   "recall_number": "20-123",
+   "product_name": "Hampton Bay, Patriot Lighting and Paradise light kits with Sterno Home LED power supplies",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 8856,
+   "recall_number": "20-763",
+   "product_name": "All Field and Prism RGBA light fixtures",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 8857,
+   "recall_number": "20-148",
+   "product_name": "Simplers Botanicals Organic Wintergreen (Gaultheria Fragrantissiam) Essential Oil",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 8864,
+   "recall_number": "20-155",
+   "product_name": "Mattress on the Go folding mattresses",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 8869,
+   "recall_number": "20-767",
+   "product_name": "Bio Source Naturals Wintergreen and Birch Sweet Essential Oils",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 8875,
+   "recall_number": "20-162",
+   "product_name": "B-Air, BlueDri, BlueDri Pro and Soleaire Blowers",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 8899,
+   "recall_number": "20-778",
+   "product_name": "Organic Aromas Wintergreen Essential Oil",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 8917,
+   "recall_number": "21-005",
+   "product_name": "Kingsbury 70 inch ceiling fans",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 8929,
+   "recall_number": "21-705",
+   "product_name": "Heavy Duty Oven Liners",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 8946,
+   "recall_number": "21-710",
+   "product_name": "Bicycle Helmets",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 9001,
+   "recall_number": "21-082",
+   "product_name": "5-Pack Nose Piercings and Body Bars",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 9003,
+   "recall_number": "21-085",
+   "product_name": "Potter Electric Addressable Pull Stations Single/Dual Action",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 9068,
+   "recall_number": "21-136",
+   "product_name": "IKEA Recalls Bowls, Plates, and Mugs Due to Burn Hazard",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 9075,
+   "recall_number": "21-141",
+   "product_name": "Room Essentials Shower Stools",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 9087,
+   "recall_number": "21-756",
+   "product_name": "Brushed Gold Tea Kettles",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 9099,
+   "recall_number": "21-163",
+   "product_name": "Ozone 500® Girls' and Boys' Elevate 24-Inch Bicycles",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 9106,
+   "recall_number": "21-765",
+   "product_name": "Model Year 2021 GENERAL 1000, GENERAL 4 1000, GENERAL XP 1000 and GENERAL XP 4 1000 ROVs",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 9112,
+   "recall_number": "21-173",
+   "product_name": "Generac® and DR® 6500 Watt and 8000 Watt portable generators",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 9123,
+   "recall_number": "21-179",
+   "product_name": "Zen Magnets and Neoballs Magnets",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 9126,
+   "recall_number": "21-183",
+   "product_name": "Mountain Bicycles",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 9129,
+   "recall_number": "21-186",
+   "product_name": "Ravin® white arrow nocks",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 9169,
+   "recall_number": "22-706",
+   "product_name": "Turbo Racer, Cloud Racer, Captain's Fort and Fort Highlander Outdoor Playsets",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 9184,
+   "recall_number": "22-028",
+   "product_name": "Free-Standing and Slide-In Electric and Gas Ranges",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 9188,
+   "recall_number": "22-033",
+   "product_name": "Harbor Breeze Belleisle Bay and Honeywell Rio Ceiling Fans",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 9227,
+   "recall_number": "22-075",
+   "product_name": "Pittsburgh Automotive Pneumatic Roller Seats",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 9244,
+   "recall_number": "22-727",
+   "product_name": "Husqvarna Automower 435X and 535 All-Wheel Drive Robotic Lawnmowers",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 9246,
+   "recall_number": "22-729",
+   "product_name": "Model Year 2022 MATRYX RMK, INDY, SWITCHBACK, VOYAGEUR, and NORDIC PRO snowmobiles",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 9252,
+   "recall_number": "22-090",
+   "product_name": "Bee Happy 12 Days of Craft Advent Calendars",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 9256,
+   "recall_number": "22-094",
+   "product_name": "M2R Pro and Warrior Mini Flashlights",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 9262,
+   "recall_number": "22-103",
+   "product_name": "B. toys Wooden Activity Walker - Walk 'n' Learn",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 9263,
+   "recall_number": "22-104",
+   "product_name": "Shop Pro RV & Marine Antifreeze",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 9269,
+   "recall_number": "22-108",
+   "product_name": "EGL and ACE-branded Youth All-Terrain Vehicles (ATVs)",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 9272,
+   "recall_number": "22-109",
+   "product_name": "Helix Metal Lockable Drug Chests",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 9276,
+   "recall_number": "22-113",
+   "product_name": "Clikk high chairs",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 9296,
+   "recall_number": "22-744",
+   "product_name": "Model Year 2022 RZR Pro R 4 Premium and RZR Pro R 4 Ultimate Recreational Off-Road Vehicles",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 9297,
+   "recall_number": "22-745",
+   "product_name": "Best Naturals Organic Wintergreen Essential Oil",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 9303,
+   "recall_number": "22-132",
+   "product_name": "Santa Cruz Bicycles 2022 Heckler 9 Electric Bicycles",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 9319,
+   "recall_number": "22-152",
+   "product_name": "Intimidator and Mahindra branded utility vehicles (UTVs)",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 9322,
+   "recall_number": "22-155",
+   "product_name": "Brompton Electric Folding Bicycles",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 9334,
+   "recall_number": "22-168",
+   "product_name": "WarmWave and Hunter Oscillating Ceramic Tower Heaters",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 9376,
+   "recall_number": "22-206",
+   "product_name": "Steel rolling chassis for utility vehicles",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 9387,
+   "recall_number": "22-769",
+   "product_name": "Otter MOMO Children's Sandals",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 9391,
+   "recall_number": "22-771",
+   "product_name": "Ivy Bronx, Orren Ellis, Stellar Home Furniture, and Wade Logan branded Murphy Beds",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 9397,
+   "recall_number": "22-228",
+   "product_name": "Ceramic Mugs with Cork Bottoms",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 9413,
+   "recall_number": "23-002",
+   "product_name": "Hearth & Hand™ with Magnolia Tea Kettles",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 9418,
+   "recall_number": "23-007",
+   "product_name": "Ancheer E-bikes",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 9425,
+   "recall_number": "23-702",
+   "product_name": "Ski-Doo snowmobiles",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 9431,
+   "recall_number": "23-022",
+   "product_name": "Pine-Sol® Scented Multi-Surface Cleaners in Lavender Clean®, Sparkling Wave®, and Lemon Fresh scents, CloroxPro® Pine-Sol® All Purpose Cleaners, in Lavender Clean®, Sparkling Wave®, Lemon Fresh, and Orange Energy® scents, and Clorox® Professional™ Pine-Sol® Lemon Fresh Cleaners. Original Pine-Sol® (Pine scent) is not included in this recall.",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 9446,
+   "recall_number": "23-707",
+   "product_name": "Stashables Finger Skateboard Ramp Sets",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 9456,
+   "recall_number": "23-053",
+   "product_name": "Indigo branded Papa Bear and Mama Bear Mugs",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 9475,
+   "recall_number": "23-070",
+   "product_name": "Samnyte Tattoo Numbing Creams",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 9481,
+   "recall_number": "23-718",
+   "product_name": "Waterproof Foam Mattresses",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 9482,
+   "recall_number": "23-075",
+   "product_name": "GASGAS Off-Road Motorcycles",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 9483,
+   "recall_number": "23-076",
+   "product_name": "Nomad Battery-Powered Tankless Diving Systems",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 9486,
+   "recall_number": "23-080",
+   "product_name": "Samsung Top-Load Washing Machines",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 9500,
+   "recall_number": "23-093",
+   "product_name": "Vanessa 42-inch Fire Tables",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 9521,
+   "recall_number": "23-116",
+   "product_name": "Equestrian helmets",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 9524,
+   "recall_number": "23-723",
+   "product_name": "Model Year 2023 Can-Am side-by-side vehicles",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 9540,
+   "recall_number": "23-133",
+   "product_name": "1st stage scuba regulators",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 9563,
+   "recall_number": "23-736",
+   "product_name": "Pure Outdoor Cooking Systems",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 9576,
+   "recall_number": "23-165",
+   "product_name": "42-volt Jetson Rogue self-balancing scooters/hoverboards",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 9603,
+   "recall_number": "23-189",
+   "product_name": "Steamfast Home & Away Travel Steam Irons and Brookstone Steam Bug Travel Steam Irons",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 9604,
+   "recall_number": "23-190",
+   "product_name": "Recon LT Avalanche Transceivers",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 9623,
+   "recall_number": "23-756",
+   "product_name": "Advent 4F, Advent 4FL, Advent 6 and Advent 6L golf carts",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 9625,
+   "recall_number": "23-204",
+   "product_name": "Threshold Glass Jar Candles",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 9631,
+   "recall_number": "23-759",
+   "product_name": "Ventura Adult Bike Helmets",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 9633,
+   "recall_number": "23-210",
+   "product_name": "Janod Sweet Cocoon Activity Tables",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 9656,
+   "recall_number": "23-231",
+   "product_name": "Steam Humidifiers",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 9684,
+   "recall_number": "23-258",
+   "product_name": "Polaris Off-Road Vehicles, Bobcat and Gravely Utility Vehicles, Fuel Pump Kits and Fuel Tank Assemblies",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 9690,
+   "recall_number": "23-263",
+   "product_name": "Zipadee Kids Convertible House Bed Frames and Montessori Floor Beds",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 9699,
+   "recall_number": "23-272",
+   "product_name": "Boon Flair & Flair Elite highchairs",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 9713,
+   "recall_number": "23-288",
+   "product_name": "Generac Portable Generators",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 9718,
+   "recall_number": "23-293",
+   "product_name": "Men's clasp beaded bracelets",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 9725,
+   "recall_number": "23-794",
+   "product_name": "Secura Air Fryers",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 9745,
+   "recall_number": "24-016",
+   "product_name": "Grizzly Industrial and Shop Fox Wood Lathes",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 9754,
+   "recall_number": "24-024",
+   "product_name": "IKEA LETTAN Mirrors",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 9770,
+   "recall_number": "24-033",
+   "product_name": "Knob-control electric radiant cooktops, model GE JP3030",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 9777,
+   "recall_number": "24-723",
+   "product_name": "DODO Baby House Pack and Play Mattresses",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 9783,
+   "recall_number": "24-041",
+   "product_name": "Nap Queen 12-inch Maxima Hybrid Mattress",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 9786,
+   "recall_number": "24-047",
+   "product_name": "Windsor Queen Xtrabed Mobile Murphy Beds",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 9798,
+   "recall_number": "24-056",
+   "product_name": "Model Year 2021-2024 RZR 200 Youth ROVs",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 9812,
+   "recall_number": "24-069",
+   "product_name": "BlendJet 2 Portable Blenders",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 9817,
+   "recall_number": "24-075",
+   "product_name": "Class 2 Sinch.2 Folding E-Bicycles",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 9822,
+   "recall_number": "24-081",
+   "product_name": "Scout Kid's Bike Helmets",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 9835,
+   "recall_number": "24-098",
+   "product_name": "Slide & Seek Ball Runs with Wooden Knobs",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 9842,
+   "recall_number": "24-105",
+   "product_name": "BMX Race Box One Bicycle Stems",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 9856,
+   "recall_number": "24-121",
+   "product_name": "Calipso \"Combi\" and Tiller & Rowe \"Growing Table-Mini Greenhouse and Raised Garden Bed\"",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 9874,
+   "recall_number": "24-137",
+   "product_name": "Camplux portable tankless water heaters",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 9881,
+   "recall_number": "24-146",
+   "product_name": "EverFrost Battery Powered Coolers",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 9884,
+   "recall_number": "24-149",
+   "product_name": "Yamaha PA-10 AC Power Adaptors",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 9892,
+   "recall_number": "24-159",
+   "product_name": "Air Fryers and Air Fryer Ovens",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 9897,
+   "recall_number": "24-168",
+   "product_name": "Crown Aruba IV (AWR Series) gas-fired hot water boilers",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 9905,
+   "recall_number": "24-741",
+   "product_name": "Model Year 2022-2023 Snowmobiles equipped with PATRIOT BOOST Engines",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 9933,
+   "recall_number": "24-210",
+   "product_name": "Mario Kart™ 24V Ride-On Racer Cars",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 9948,
+   "recall_number": "24-228",
+   "product_name": "Arctic Cat Model Year 2024 Catalyst 600 snowmobiles",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 9967,
+   "recall_number": "24-259",
+   "product_name": "Wild Country Ropeman 1 ascenders",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 9968,
+   "recall_number": "24-260",
+   "product_name": "Amana, Daikin, and Goodman branded air conditioning and heat pump packaged units",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 9985,
+   "recall_number": "24-279",
+   "product_name": "Cedona Natural View six-drawer dressers",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 9998,
+   "recall_number": "24-297",
+   "product_name": "Metal-framed Armchairs",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 10036,
+   "recall_number": "24-745",
+   "product_name": "Berkley Jensen Gazebos",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 10043,
+   "recall_number": "24-354",
+   "product_name": "Ceiling Hoists with Straps",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 10045,
+   "recall_number": "24-358",
+   "product_name": "Petzl GYM, PANDION and PANJI climbing harnesses",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 10054,
+   "recall_number": "24-370",
+   "product_name": "Ceither Adult Portable Bed Rails",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 10055,
+   "recall_number": "24-371",
+   "product_name": "Cabinet Heaters",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 10059,
+   "recall_number": "24-377",
+   "product_name": "John Deere 1023E, 1025R, and 2025R Compact Utility Tractors",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 10087,
+   "recall_number": "25-038",
+   "product_name": "Tala Muse Portable Lamps",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 10108,
+   "recall_number": "25-064",
+   "product_name": "Wall Teester Bed Crowns",
+   "should_include": false,
+   "reason": "床头装饰顶冠，危害是金属焊片，原文没写纺织部件"
+  },
+  {
+   "layer": "random",
+   "recall_id": 10109,
+   "recall_number": "25-065",
+   "product_name": "Yoto Mini speakers",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 10113,
+   "recall_number": "25-070",
+   "product_name": "Silicone spoons for babies",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 10130,
+   "recall_number": "25-095",
+   "product_name": "Samurai Mini Smoke Alarms",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 10137,
+   "recall_number": "25-106",
+   "product_name": "Teckwe Hair Dryer Brushes",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 10153,
+   "recall_number": "25-127",
+   "product_name": "RYOBI 40-Volt Brushless 21\" Cordless Walk-Behind Mowers",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 10154,
+   "recall_number": "25-128",
+   "product_name": "Roll Up Window Blinds",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 10163,
+   "recall_number": "25-137",
+   "product_name": "Electra E-bikes",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 10184,
+   "recall_number": "25-162",
+   "product_name": "Ellerbeck Wall Sconces",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 10207,
+   "recall_number": "25-189",
+   "product_name": "Woolite Delicates detergent in 50-fluid-ounce bottles",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 10268,
+   "recall_number": "25-278",
+   "product_name": "Boyro Baby Convertible High Chairs",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 10269,
+   "recall_number": "25-279",
+   "product_name": "NICREW 15\" Submersible RGB LED Lights with remote controls",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 10290,
+   "recall_number": "25-308",
+   "product_name": "My First Snowman Toys",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 10291,
+   "recall_number": "25-311",
+   "product_name": "BowFlex 552, 52.5 LB Adjustable Dumbbells and BowFlex 1090, 90 LB Adjustable Dumbbells",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 10293,
+   "recall_number": "25-313",
+   "product_name": "Rinnai i-Series Plus gas boilers",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 10364,
+   "recall_number": "25-412",
+   "product_name": "Cosco 2-Step Kitchen Stepper",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 10372,
+   "recall_number": "25-421",
+   "product_name": "Pet Zone Laser Pointer & LED Ball Pet Toys",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 10377,
+   "recall_number": "25-426",
+   "product_name": "Séfralls Minoxidil Hair Generation Serum",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 10395,
+   "recall_number": "25-452",
+   "product_name": "RYOBI Electric Pressure Washers",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 10404,
+   "recall_number": "25-468",
+   "product_name": "IcyBreeze Buddy Portable Misting Fans",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 10416,
+   "recall_number": "26-001",
+   "product_name": "Evermore Surprise Eggs",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 10420,
+   "recall_number": "26-005",
+   "product_name": "Dissolved Oxygen Test Kits",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 10434,
+   "recall_number": "26-024",
+   "product_name": "AOWOS Dressers",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 10435,
+   "recall_number": "26-025",
+   "product_name": "NordicTrack Model NTRW19147 Rowing Machine",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 10443,
+   "recall_number": "26-037",
+   "product_name": "LEACHOI Bed Rail",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 10451,
+   "recall_number": "26-050",
+   "product_name": "Scotch™ brand TL909-50 thermal laminator",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 10468,
+   "recall_number": "26-068",
+   "product_name": "Kirkland Signature Valdobbiadene Prosecco DOCG bottles",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 10469,
+   "recall_number": "26-069",
+   "product_name": "Criblike aftermarket play yard and non-full sized crib mattresses",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 10482,
+   "recall_number": "26-088",
+   "product_name": "Trek and Electra-branded Bicycles with Coaster Brakes and Replacement Rear Wheels with Coaster Brakes",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 10488,
+   "recall_number": "26-095",
+   "product_name": "Bearlala Baby Loungers",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 10499,
+   "recall_number": "26-113",
+   "product_name": "Macardac Baby Loungers",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 10509,
+   "recall_number": "26-127",
+   "product_name": "Casaottima 13-Drawer Dressers",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 10510,
+   "recall_number": "26-128",
+   "product_name": "CreateOn Crayola-branded pip-Cubes",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 10514,
+   "recall_number": "26-133",
+   "product_name": "Cubimana Treehouse Building Toy Sets",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 10529,
+   "recall_number": "26-154",
+   "product_name": "TopHomer Pool Drain Covers",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 10534,
+   "recall_number": "26-159",
+   "product_name": "KKL Fabric 9-Drawer Dressers",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 10535,
+   "recall_number": "26-160",
+   "product_name": "JOKOSIS Portable Bed Rails",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 10541,
+   "recall_number": "26-166",
+   "product_name": "Walk-Behind Leaf Vacuums and Tow-Behind Leaf Vacuums",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 10547,
+   "recall_number": "26-173",
+   "product_name": "Sangohe Bed Rails",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 10566,
+   "recall_number": "26-199",
+   "product_name": "Frigidaire-brand Minifridges, model EFMIS121, with limited serial numbers",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 10605,
+   "recall_number": "26-254",
+   "product_name": "Cobelae Busy Book for Toddlers",
+   "should_include": false,
+   "reason": "边界：幼儿 busy book，原文没写材质（只写了封面长颈鹿和一串珠子），不能按原文证实是布书，判不收；如以后有材质说明再改"
+  },
+  {
+   "layer": "random",
+   "recall_id": 10614,
+   "recall_number": "26-266",
+   "product_name": "CheerKid Baby Bath Seats",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 10620,
+   "recall_number": "26-274",
+   "product_name": "JJGoo LED Balloon Lights",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 10623,
+   "recall_number": "26-277",
+   "product_name": "SAMIT Youth Multi-Purpose Helmets",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 10629,
+   "recall_number": "26-286",
+   "product_name": "Tubby Tots Fizzy Flask Bath Magic bath foam set",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 10636,
+   "recall_number": "26-293",
+   "product_name": "TheKiddoSpace Print and Cursive Handwriting Kits",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 10637,
+   "recall_number": "26-294",
+   "product_name": "TheKiddoSpace Fingerpainting Kits",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 10638,
+   "recall_number": "26-295",
+   "product_name": "TheKiddoSpace Reusable Water Balloons",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 10664,
+   "recall_number": "26-331",
+   "product_name": "BUILT LUUM Tumblers",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 10667,
+   "recall_number": "26-334",
+   "product_name": "Amazon Basics Camping Folding Pocket Knives",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 10672,
+   "recall_number": "26-342",
+   "product_name": "AirClub Convertible Bassinets",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 10678,
+   "recall_number": "26-348",
+   "product_name": "FUNTOK 24V 2-Seater Ride-On Trucks",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 10724,
+   "recall_number": "26-423",
+   "product_name": "Sweetcrispy Electric Pressure Washers",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 10738,
+   "recall_number": "26-437",
+   "product_name": "Sweetie Baby and Style Life Eleven Baby Loungers",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 10744,
+   "recall_number": "26-447",
+   "product_name": "Malker Bicycle Light Sets",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 10745,
+   "recall_number": "26-448",
+   "product_name": "UHOMEPRO 5-Drawer Dressers",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 10758,
+   "recall_number": "26-467",
+   "product_name": "Favoto Bike Helmets",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 10789,
+   "recall_number": "26-509",
+   "product_name": "Zen Fidget Magnetic Ball Sets",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 10801,
+   "recall_number": "26-528",
+   "product_name": "Gudook Adult Bike Helmets",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 10804,
+   "recall_number": "26-531",
+   "product_name": "SUNS SS6291 Solenoid Interlock Switches",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 10821,
+   "recall_number": "26-557",
+   "product_name": "Kidisle Coffeemakers",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 10827,
+   "recall_number": "26-566",
+   "product_name": "Pyro Diablo \"Diablo Rising\" 9 Shots",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 10840,
+   "recall_number": "26-582",
+   "product_name": "Treatlife Smoke and Carbon Monoxide (CO) Detectors",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 10844,
+   "recall_number": "26-594",
+   "product_name": "POPOOO Jungle Safari LED Finger Lights",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 10845,
+   "recall_number": "26-595",
+   "product_name": "Rowenta Cordless Vacuum Cleaners with lithium-ion battery",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 10849,
+   "recall_number": "26-600",
+   "product_name": "Junpower CR2032 Batteries",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 10860,
+   "recall_number": "26-617",
+   "product_name": "Oitnlaughter LED Finger Lights",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 10866,
+   "recall_number": "26-623",
+   "product_name": "Space King No Girls Allowed Relic Lunch Boxes (Cups only)",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 10869,
+   "recall_number": "26-626",
+   "product_name": "Jobon butane torch lighters",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 10912,
+   "recall_number": "26-677",
+   "product_name": "Apeks Second Stage Scuba Regulators",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 10926,
+   "recall_number": "26-698",
+   "product_name": "CuberShop Magnetic Stickerless Speed Cubes, model YJ MGC 5×5",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 10970,
+   "recall_number": "26-766",
+   "product_name": "Light-Up Children’s Toys",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 10992,
+   "recall_number": "26-789",
+   "product_name": "5Color Children’s Bike Helmet and Pads Sets",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 10998,
+   "recall_number": "26-794",
+   "product_name": "Aitjunz 8-Drawer Dressers",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 11005,
+   "recall_number": "27-007",
+   "product_name": "Designs Direct Cupcakes and Cashmere Brand Three-Light Floor Lamps",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 11013,
+   "recall_number": "27-003",
+   "product_name": "Squishy Dumpling Toys, Crazy Squib Ball Toys",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 11015,
+   "recall_number": "27-019",
+   "product_name": "PACEARTH Swing Seats",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 11019,
+   "recall_number": "27-022",
+   "product_name": "Avengers Infinity Gauntlet Medals",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 11041,
+   "recall_number": "27-055",
+   "product_name": "Bodum French Press coffee makers with 8-cup and 12-cup replaceable glass carafes (Bistro, Brazil, Caffettiera, Chambord, Crema, Java, Jesper, and Kenya models)",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 11043,
+   "recall_number": "27-050",
+   "product_name": "Whatever Works Microwave Grillers",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 11053,
+   "recall_number": "27-070",
+   "product_name": "X-Dream, X-Dream Total Dry, X-All Mountain Hammer and X-All Mountain Adze",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 11058,
+   "recall_number": "27-086",
+   "product_name": "Buzz Bicycles Cerana T2 E-Trike",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 11070,
+   "recall_number": "27-091",
+   "product_name": "Model Year 2024-2026 Vanderhall Brawley GTS electric recreational off highway vehicles",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 11093,
+   "recall_number": "27-135",
+   "product_name": "StreamerBrightz Lighted Tassels, models I2731 and I2731-AM",
+   "should_include": false,
+   "reason": "自行车灯带流苏（塑料端头、纽扣电池），不是服装配饰"
+  },
+  {
+   "layer": "random",
+   "recall_id": 11112,
+   "recall_number": "27-139",
+   "product_name": "Bayue Roll-up Bamboo Blinds",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "random",
+   "recall_id": 11114,
+   "recall_number": "27-149",
+   "product_name": "OuMuaMua Luau Tiki Bar Banners with LED Light Strips",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "risk",
+   "recall_id": 8745,
+   "recall_number": "20-071",
+   "product_name": "Go Forward 4-in-1 Evolved Ergonomic, Flip Front2back and Up Close Newborn infant carriers",
+   "should_include": true,
+   "reason": "D-17（03:03Z）后应收：婴儿软背带归服装·配饰。抽样时（规则 1b-filter-1）判不收，已按 D-17 补进 APP-ACC-1",
+   "rejudged": "2026-12-25 1b 复核后按 D-17、D-18 重判"
+  },
+  {
+   "layer": "risk",
+   "recall_id": 8758,
+   "recall_number": "20-719",
+   "product_name": "Bayside Furnishings Lawler-9-PC-Dining Sets",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "risk",
+   "recall_id": 8826,
+   "recall_number": "20-127",
+   "product_name": "Wide Fit Kitten Heel Court Pumps",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "risk",
+   "recall_id": 8832,
+   "recall_number": "20-135",
+   "product_name": "Miniware Teething Spoons",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "risk",
+   "recall_id": 8906,
+   "recall_number": "20-189",
+   "product_name": "Caravan Sports Armed/Padded Arm Bagged Chairs",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "risk",
+   "recall_id": 8913,
+   "recall_number": "20-194",
+   "product_name": "Low-Stretch Kernmantle Ropes",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "risk",
+   "recall_id": 8924,
+   "recall_number": "21-012",
+   "product_name": "SALT™ Lounge Chairs",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "risk",
+   "recall_id": 9117,
+   "recall_number": "21-176",
+   "product_name": "True Living Sling Loungers",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "risk",
+   "recall_id": 9139,
+   "recall_number": "21-194",
+   "product_name": "Janod Children's Shaving Kits",
+   "should_include": false,
+   "reason": "儿童剃须过家家玩具套装，布拉链包只是收纳，危害不在纺织件"
+  },
+  {
+   "layer": "risk",
+   "recall_id": 9149,
+   "recall_number": "21-201",
+   "product_name": "SONOMA Goods For Life Branded Ultimate Oversized Antigravity Chairs",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "risk",
+   "recall_id": 9216,
+   "recall_number": "22-061",
+   "product_name": "Beach Loungers",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "risk",
+   "recall_id": 9233,
+   "recall_number": "22-722",
+   "product_name": "Serta® Perfect Sleeper® Mattresses",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "risk",
+   "recall_id": 9308,
+   "recall_number": "22-138",
+   "product_name": "Wonder & Wise Activity Tables",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "risk",
+   "recall_id": 9341,
+   "recall_number": "22-175",
+   "product_name": "RIO-branded Swinging Hammock Chairs",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "risk",
+   "recall_id": 9352,
+   "recall_number": "22-758",
+   "product_name": "Outfitter and Big Horn tents",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "risk",
+   "recall_id": 9358,
+   "recall_number": "22-761",
+   "product_name": "Crye Precision LRB Leg Loops",
+   "should_include": false,
+   "reason": "战术装备腿环"
+  },
+  {
+   "layer": "risk",
+   "recall_id": 9460,
+   "recall_number": "23-058",
+   "product_name": "The Laundress laundry and household cleaning products",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "risk",
+   "recall_id": 9487,
+   "recall_number": "23-081",
+   "product_name": "Home Bed Rails",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "risk",
+   "recall_id": 9543,
+   "recall_number": "23-136",
+   "product_name": "LumaRail Bed Assist Rails",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "risk",
+   "recall_id": 9561,
+   "recall_number": "23-151",
+   "product_name": "Vaunn Medical Bed Assist Rail adult bed rails",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "risk",
+   "recall_id": 9733,
+   "recall_number": "24-006",
+   "product_name": "The FORT Children's Play Tents",
+   "should_include": true,
+   "reason": "D-18（03:29Z）后应收：CPSC 称其为儿童游戏帐篷，按 D-17、D-18 收进纺织玩具（OV-004 改判）",
+   "rejudged": "2026-12-25 1b 复核后按 D-17、D-18 重判"
+  },
+  {
+   "layer": "risk",
+   "recall_id": 9746,
+   "recall_number": "24-017",
+   "product_name": "Yoocaa baby loungers",
+   "should_include": false,
+   "reason": "婴儿躺椅（D-04 不收）"
+  },
+  {
+   "layer": "risk",
+   "recall_id": 9760,
+   "recall_number": "24-026",
+   "product_name": "Red Shed® Hammock Swing Chairs",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "risk",
+   "recall_id": 9761,
+   "recall_number": "24-027",
+   "product_name": "Women's high heeled sandals (Spring Summer 2024 collection, Louisa, Linden and Seigel Heel Sandals)",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "risk",
+   "recall_id": 9815,
+   "recall_number": "24-072",
+   "product_name": "Redeemer Men's Work Boot Model DH 5379",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "risk",
+   "recall_id": 9880,
+   "recall_number": "24-145",
+   "product_name": "Jool Baby Nova Baby Infant Swings",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "risk",
+   "recall_id": 9913,
+   "recall_number": "24-184",
+   "product_name": "Grão de Gente Baby Nests",
+   "should_include": false,
+   "reason": "婴儿窝，按躺椅同类不收（OV-010）"
+  },
+  {
+   "layer": "risk",
+   "recall_id": 9947,
+   "recall_number": "24-227",
+   "product_name": "Toy Pinwheels",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "risk",
+   "recall_id": 9960,
+   "recall_number": "24-248",
+   "product_name": "Medline Bed Assist Bar adult bed rails",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "risk",
+   "recall_id": 9966,
+   "recall_number": "24-258",
+   "product_name": "Sling Carriers",
+   "should_include": true,
+   "reason": "D-17 后应收：婴儿背巾归服装·配饰，已按 D-17 补进 APP-ACC-1",
+   "rejudged": "2026-12-25 1b 复核后按 D-17、D-18 重判"
+  },
+  {
+   "layer": "risk",
+   "recall_id": 9971,
+   "recall_number": "24-263",
+   "product_name": "Nap Queen Sleep Victoria Hybrid Mattresses",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "risk",
+   "recall_id": 9988,
+   "recall_number": "24-284",
+   "product_name": "Tie Dye Fur Toy Trunk Storage Chests",
+   "should_include": false,
+   "reason": "仿毛皮面玩具收纳箱（家具）"
+  },
+  {
+   "layer": "risk",
+   "recall_id": 10014,
+   "recall_number": "24-316",
+   "product_name": "Besrey Twins Strollers",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "risk",
+   "recall_id": 10019,
+   "recall_number": "24-324",
+   "product_name": "Beberoad New Moon Travel Bassinets",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "risk",
+   "recall_id": 10031,
+   "recall_number": "24-340",
+   "product_name": "Mamibaby and Cosy Nation Baby Loungers",
+   "should_include": false,
+   "reason": "婴儿躺椅（D-04 不收）"
+  },
+  {
+   "layer": "risk",
+   "recall_id": 10064,
+   "recall_number": "25-008",
+   "product_name": "Gimars Playpen with Mat",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "risk",
+   "recall_id": 10065,
+   "recall_number": "25-009",
+   "product_name": "All Models of Fisher-Price Snuga Swings",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "risk",
+   "recall_id": 10094,
+   "recall_number": "25-046",
+   "product_name": "Medical King Bed Assist Rail adult bed rails",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "risk",
+   "recall_id": 10173,
+   "recall_number": "25-147",
+   "product_name": "Homebox Blackout Roller Window Shades",
+   "should_include": false,
+   "reason": "边界：卷帘窗饰（拉绳），按 EX-WINDOW-1 不收（口径待决策人确认）"
+  },
+  {
+   "layer": "risk",
+   "recall_id": 10210,
+   "recall_number": "25-192",
+   "product_name": "GIKPAL 10 Drawer Dressers",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "risk",
+   "recall_id": 10223,
+   "recall_number": "25-206",
+   "product_name": "HONEYJOY Convertible and Foldable High Chairs",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "risk",
+   "recall_id": 10278,
+   "recall_number": "25-290",
+   "product_name": "Nezmdi Baby Swings",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "risk",
+   "recall_id": 10284,
+   "recall_number": "25-302",
+   "product_name": "WeHwupe Adult Portable Bed Rails",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "risk",
+   "recall_id": 10292,
+   "recall_number": "25-312",
+   "product_name": "ZRWD Infant Swings",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "risk",
+   "recall_id": 10296,
+   "recall_number": "25-316",
+   "product_name": "Portable Hook-On Chairs",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "risk",
+   "recall_id": 10316,
+   "recall_number": "25-344",
+   "product_name": "Crayan Mattresses",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "risk",
+   "recall_id": 10319,
+   "recall_number": "25-353",
+   "product_name": "Converta camping cots and Converta camping suspension stretchers",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "risk",
+   "recall_id": 10338,
+   "recall_number": "25-380",
+   "product_name": "WLIVE Fabric 15-Drawer Dressers",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "risk",
+   "recall_id": 10349,
+   "recall_number": "25-392",
+   "product_name": "Babyletto Kiwi Electronic Recliner and Swivel Gliders with USB port",
+   "should_include": false,
+   "reason": "布面电动摇椅（家具）"
+  },
+  {
+   "layer": "risk",
+   "recall_id": 10391,
+   "recall_number": "25-447",
+   "product_name": "Lulive 12-Drawer Dressers",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "risk",
+   "recall_id": 10405,
+   "recall_number": "25-469",
+   "product_name": "Ambiano Cotton Candy Makers",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "risk",
+   "recall_id": 10410,
+   "recall_number": "25-474",
+   "product_name": "EnHomee 13-Drawer Dressers",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "risk",
+   "recall_id": 10419,
+   "recall_number": "26-004",
+   "product_name": "Gunaito 10-Drawer Dressers",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "risk",
+   "recall_id": 10432,
+   "recall_number": "26-022",
+   "product_name": "WLIVE Fabric 12-Drawer Dressers",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "risk",
+   "recall_id": 10453,
+   "recall_number": "26-052",
+   "product_name": "Organic Cotton Pack N Play Mattress Dual-Sided Portable Baby Crib Pad",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "risk",
+   "recall_id": 10462,
+   "recall_number": "26-062",
+   "product_name": "Avenco and Novilla Mattresses",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "risk",
+   "recall_id": 10479,
+   "recall_number": "26-081",
+   "product_name": "Children's WYBITNY Bed Rails",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "risk",
+   "recall_id": 10490,
+   "recall_number": "26-099",
+   "product_name": "Play Yards",
+   "should_include": false,
+   "reason": "游戏围栏（带框架的婴儿看护用品）"
+  },
+  {
+   "layer": "risk",
+   "recall_id": 10494,
+   "recall_number": "26-104",
+   "product_name": "Anzmtosn Magnet Fidget Spinner Sets",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "risk",
+   "recall_id": 10496,
+   "recall_number": "26-107",
+   "product_name": "Ebern Designs Ojaswi 12-Drawer Dressers",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "risk",
+   "recall_id": 10528,
+   "recall_number": "26-153",
+   "product_name": "Furnulem 8-Drawer Dressers",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "risk",
+   "recall_id": 10540,
+   "recall_number": "26-165",
+   "product_name": "Agrish Adult Portable Bed Rails",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "risk",
+   "recall_id": 10542,
+   "recall_number": "26-168",
+   "product_name": "BabyBond Retractable Safety Gates",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "risk",
+   "recall_id": 10548,
+   "recall_number": "26-174",
+   "product_name": "Vasicar 18-Drawer Dressers",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "risk",
+   "recall_id": 10558,
+   "recall_number": "26-185",
+   "product_name": "BBWOO Baby Loungers",
+   "should_include": false,
+   "reason": "婴儿躺椅（D-04 不收）"
+  },
+  {
+   "layer": "risk",
+   "recall_id": 10560,
+   "recall_number": "26-191",
+   "product_name": "KEAWIS Crib Mattress",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "risk",
+   "recall_id": 10568,
+   "recall_number": "26-202",
+   "product_name": "Magellan Odyssey Rocker Chairs",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "risk",
+   "recall_id": 10575,
+   "recall_number": "26-209",
+   "product_name": "Cumbor Retractable Safety Gates",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "risk",
+   "recall_id": 10599,
+   "recall_number": "26-248",
+   "product_name": "Fixwal 7-Drawer Dressers",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "risk",
+   "recall_id": 10606,
+   "recall_number": "26-255",
+   "product_name": "EnHomee 10-Drawer Dressers",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "risk",
+   "recall_id": 10611,
+   "recall_number": "26-261",
+   "product_name": "SOOWERY 6-Drawer Dressers",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "risk",
+   "recall_id": 10612,
+   "recall_number": "26-263",
+   "product_name": "Fortemotus Adult Portable Bed Rails",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "risk",
+   "recall_id": 10615,
+   "recall_number": "26-267",
+   "product_name": "Beloems Adult Portable Bed Rails",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "risk",
+   "recall_id": 10644,
+   "recall_number": "26-301",
+   "product_name": "TheKiddoSpace Children's Sensory Swing",
+   "should_include": false,
+   "reason": "儿童感统秋千（布料吊袋），按秋千类不收"
+  },
+  {
+   "layer": "risk",
+   "recall_id": 10658,
+   "recall_number": "26-321",
+   "product_name": "LIVEHOM 11-Drawer Dressers",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "risk",
+   "recall_id": 10665,
+   "recall_number": "26-332",
+   "product_name": "Goregent Infant Walkers",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "risk",
+   "recall_id": 10694,
+   "recall_number": "26-385",
+   "product_name": "Steam Shot OmniReach and Steam Shot Omni Steam Cleaners with attachments",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "risk",
+   "recall_id": 10700,
+   "recall_number": "26-393",
+   "product_name": "SCUBAPRO Monorail Weight Pockets for BCDs",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "risk",
+   "recall_id": 10765,
+   "recall_number": "26-478",
+   "product_name": "EVLWZL and Gunugu Mattresses",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "risk",
+   "recall_id": 10772,
+   "recall_number": "26-485",
+   "product_name": "Agio Menlo Woven Patio Swings",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "risk",
+   "recall_id": 10815,
+   "recall_number": "26-551",
+   "product_name": "Nimood Adult Portable Bed Rails",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "risk",
+   "recall_id": 10817,
+   "recall_number": "26-553",
+   "product_name": "Arctic Zone Titan Pro Coolers",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "risk",
+   "recall_id": 10865,
+   "recall_number": "26-622",
+   "product_name": "Wade Logan Annyka 9-Drawer Fabric Dressers",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "risk",
+   "recall_id": 10873,
+   "recall_number": "26-630",
+   "product_name": "MNIENT Adult Portable Bed Rails",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "risk",
+   "recall_id": 10875,
+   "recall_number": "26-634",
+   "product_name": "Romorgniz 12-Drawer Fabric Dressers",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "risk",
+   "recall_id": 10916,
+   "recall_number": "26-688",
+   "product_name": "G Taleco Gear Baby Jumpers, Baby Swings and 2-in-1 Baby Jumper & Swings",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "risk",
+   "recall_id": 10918,
+   "recall_number": "26-690",
+   "product_name": "DUMOS Nine-Drawer Dressers",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "risk",
+   "recall_id": 10935,
+   "recall_number": "26-714",
+   "product_name": "Koorlian Mattresses",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "risk",
+   "recall_id": 10943,
+   "recall_number": "26-739",
+   "product_name": "Baby Sesame Street Elmo Silicone Teethers",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "risk",
+   "recall_id": 10957,
+   "recall_number": "26-726",
+   "product_name": "Mainstays 9-Drawer Fabric Dressers",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "risk",
+   "recall_id": 10959,
+   "recall_number": "26-721",
+   "product_name": "Kmaier Infant Walkers",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "risk",
+   "recall_id": 10991,
+   "recall_number": "26-788",
+   "product_name": "Kesyup-branded Mattresses",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "risk",
+   "recall_id": 10993,
+   "recall_number": "26-796",
+   "product_name": "Emerspring Mattresses",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "risk",
+   "recall_id": 10994,
+   "recall_number": "26-793",
+   "product_name": "WinxMatrs Mattresses",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "risk",
+   "recall_id": 11033,
+   "recall_number": "27-060",
+   "product_name": "Harkla Sensory Swings",
+   "should_include": false,
+   "reason": "儿童感统压力秋千，按秋千类不收"
+  },
+  {
+   "layer": "risk",
+   "recall_id": 11036,
+   "recall_number": "27-061",
+   "product_name": "Pamag Pieeoo Mattresses",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "risk",
+   "recall_id": 11067,
+   "recall_number": "27-092",
+   "product_name": "Kidsview Infant Bouncer",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "risk",
+   "recall_id": 11069,
+   "recall_number": "27-099",
+   "product_name": "Xentrawave XT016 and XT026 Adult Portable Bed Rails",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "risk",
+   "recall_id": 11078,
+   "recall_number": "27-104",
+   "product_name": "HOMEAL Adult Portable Bed Rails",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  },
+  {
+   "layer": "risk",
+   "recall_id": 11103,
+   "recall_number": "27-140",
+   "product_name": "Bashert’s Greaton, Treaton and Nutan Mattresses",
+   "should_include": false,
+   "reason": "按产品名和描述，不是纺织相关消费品"
+  }
+ ],
+ "judged_by": "写作会话（Claude）逐条判定 300 条；1b 复核会话看了风险层 100 条和随机层里带纺织词的 35 条，没有逐条复看随机层其余记录",
+ "pre_audit_scan": {
+  "note": "正式抽样前，对全部未收录记录里含宽泛纺织词或纺织玩具同义词的记录（165 条，含 stuffed animal、lovey、security blanket、plush、teddy、cuddle 等，并搜描述字段）逐条看过一遍，发现 6 条漏收，已在抽样前补进规则或覆盖表：",
+  "found": [
+   "22-709",
+   "23-257",
+   "22-144",
+   "23-742",
+   "26-300",
+   "24-368"
+  ]
+ },
+ "scope_version_at_draw": "1b-filter-1 / 1b-overrides-1（收录 228 条）",
+ "note": "out_of_scope_records 是抽样时（收录 228 条）的未收录总数 2165。之后 D-17 把背带背巾收进来（231 条），D-18 把 24-006 收进来（232 条），现在的未收录总数由 scripts/audit.py report 按当前数据重算。随机层 200 条里没有一条后来被收录；风险层有 3 条按 D-17、D-18 改判为应收，都已收录。"
+}

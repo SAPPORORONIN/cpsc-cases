@@ -2,7 +2,7 @@
 
 美国 CPSC（消费品安全委员会）召回里的**纺织相关消费品**（服装、纺织类玩具、家纺）召回看板的数据仓库。目标是按缺陷类型统计召回，每条都能点回 CPSC 官方公告。
 
-> 当前进度：**第 1a 批（数据层和全量分布报告）**。还没有筛选、分类和看板页面，那是 1b。所有数字都是召回记录条数，不是发生率或风险率。
+> 当前进度：**第 1b 批（筛选、四维分类、校验、定时更新和第一版看板页面）**。2020 年起收录 232 条（服装 163、家纺 43、纺织玩具 26）。所有数字都是召回次数，不是发生率或风险率。
 
 ## 数据来源
 
@@ -22,7 +22,16 @@ reports/distribution-1a.json        同一份报告的机器可读版，给 1b �
 config/keywords-1a.json             分布报告用的诊断关键词（不是 1b 冻结的筛选词表）
 integrations/textile-quality-cases.json   将来联动的映射文件，构建阶段为空
 docs/architecture.md、docs/plan.md  定稿方案（架构为准）
-docs/decisions.md                   决策日志（D-01 至 D-14）和评审来源（R-01）
+docs/decisions.md                   决策日志和评审来源的唯一正本（D-01 至 D-18，R-01 至 R-02）
+rules/filter.json、rules/overrides.json             收录筛选规则和人工覆盖表
+rules/classify.json、rules/classify_overrides.json 四维分类规则和人工标签
+vocab/                              品类、危害、机理、法规、预防环节词表；vocab/published/ids.json 是已发布 id 清单
+data/recalls/scope.jsonl            每条召回（2020 年起全接口）收不收、归哪类、依据原文
+data/recalls/classified.jsonl       收录召回的四维分类，每个标签附规则编号和原文依据
+golden/gold-1b.jsonl                金标准集 120 条
+audit/2026-12-25.json               第一次漏检审计（抽样和逐条判定）
+reports/findings-1b.md              1b 结果和需要知道的事
+.github/workflows/update.yml        定时更新、隔离、校验、自动提交和 Pages 部署
 sources.md                          来源登记
 scripts/                            拉取、标准化、报告、校验（只用 Python 标准库）
 tests/                              测试（合成数据，不是 CPSC 记录）
@@ -41,7 +50,13 @@ python3 scripts/fetch.py --mode full --verify-unfiltered   # 全量：1973 年�
 python3 scripts/fetch.py --mode incremental   # 增量：LastPublishDate 在最近 14 天内的记录
 python3 scripts/normalize.py                  # 生成标准化记录
 python3 scripts/report.py                     # 生成分布报告
+python3 scripts/scope.py                      # 收录筛选
+python3 scripts/classify.py                   # 四维分类
 python3 scripts/check.py                      # 全部校验
+python3 scripts/gold.py                       # 金标准集复现
+python3 scripts/audit.py report               # 漏检审计结果
+python3 scripts/build_site.py                 # 生成看板到 build/site/
+python3 scripts/snapshot_release.py verify    # 核对 Release 快照哈希（要联网）
 python3 -m unittest discover -s tests         # 测试
 ```
 
@@ -58,15 +73,39 @@ python3 -m unittest discover -s tests         # 测试
 | count-drop | 最近一次全量的记录数（全部年份、2020 年起分别算）不少于上一次全量的 99% | 不合并 |
 | structure | 标准化记录必填字段、日期格式、链接是 cpsc.gov 召回公告地址、RecallID 不重复、日期在 2020-01-01 之后 | 不合并 |
 | reproducible | 标准化记录和分布报告与从原始数据重新生成的结果逐字节相同 | 不合并 |
-| snapshots | 快照清单字段齐全，本地有文件时哈希一致；未上传到 Release 的给警告（1b 起按 D-14 改为失败） | 不合并 |
+| snapshots | 快照清单字段齐全，本地有文件时哈希一致；未上传到 Release 的算失败（D-14）；Release 附件哈希由 `snapshot_release.py verify` 核对 | 不合并 |
 | integrations | 映射文件合法；不为空时左边的 id 必须在 `vocab/`（1a 没有词表，所以必须为空） | 不合并 |
 | sources | `sources.md` 登记了 SR-01 至 SR-04（带官方链接）和 R-01 | 不合并 |
+| decisions | `docs/decisions.md` 的 D、R 编号唯一且连续；方案第 8 节只留链接（R-02） | 不合并 |
+| vocab | 词表 id 唯一；已发布 id 不能删除或改名 | 不合并 |
+| rules | 规则能解析；覆盖表每条有理由和原文依据 | 不合并 |
+| references | 用到的 id 都在词表里；每个标签有原文依据；法规出处已登记 | 不合并 |
+| reproducible | scope 和 classified 与重新生成的结果相同 | 不合并 |
+| gold | 金标准集全部复现 | 不合并 |
+| counting | 第 4 节计数口径的加总关系 | 不合并 |
+| audit | 漏检审计逐条判定完，估计值没超上限 | 不合并 |
 | 数据问题 | 标题与链接不符、链接写法、日期顺序等（见分布报告第 12 节） | 只警告 |
 
 ## 标准化做了什么
 
 只统一格式，不改原文：日期统一成 YYYY-MM-DD；链接统一成 `https://www.cpsc.gov/...`（`http`、缺 `www`、`hhttps://` 之类的明显笔误、空格、`utm_` 跟踪参数），原始写法留在 `url_raw`，每项改动记在 `url_fixes`；召回编号另存公告写法（如 `26-625`）。字符串去掉首尾空白，空串记为 null。
 
+## 定时更新（`.github/workflows/update.yml`）
+
+周一到周六 10:17 UTC 增量（最近 14 天），周日 10:17 UTC 全量。顺序：取数 → 标准化 → 分布报告 → 筛选 → 分类 → 隔离检查（5 个条件，任一触发就不提交、不部署，按条件开 issue，同一条件未解决前只追加评论）→ 新的月度快照上传 Release 并核对哈希 → 全部校验、金标准集、测试 → 数据提交到 main → 更新唯一的“待归类”issue → 生成并部署看板。合并到 main 时只跑校验和部署。
+
+### 隔离以后怎么放行
+
+1. 打开隔离开出的 issue（标签 `quarantine:Q1` 到 `quarantine:Q5`），看列出的召回编号和数字，到 cpsc.gov 公告原文核对：是 CPSC 真的改了原文或集中发布，还是取数、规则出了问题。
+2. 如果是规则或数据问题，走分批流程修，不放行。
+3. 如果核对后数据没问题：Actions → update → Run workflow，mode 选 incremental（Q1 选 full），accept 填要放行的条件（如 `Q4`，多个用逗号 `Q2,Q4`）。所填条件只对这一次跳过，其他条件照常隔离；accept=Q1 时全量取数带 `--force` 写入。
+4. 运行通过后在 issue 里写明核对结论和运行记录链接，再关闭 issue。
+
+### 上线时要做的设置（只有仓库管理员能做）
+
+1. Settings → Pages → Build and deployment → Source 选 **GitHub Actions**。
+2. Settings → Actions → General → Workflow permissions 选 **Read and write permissions**（工作流要把数据提交回 main、开 issue、建 Release）。
+
 ## 后续批次
 
-1b：按本报告校准并冻结词表、筛选规则和人工覆盖表、四维分类、金标准集、漏检审计、隔离条件、定时工作流、简单统计页和召回列表。每一批都走：新分支 → 全部检查 → 独立只读复核 → 决策人确认 → 一次提交合并到 main。
+第 2 批：矩阵热力图、趋势图（三年滚动合计和事件标注位）、预防环节视图（定性归组，标“推断”）。第 3 批：第一轮风险卡（门槛：格子 ≥5 条或有死亡、重伤报告）。每一批都走：新分支 → 全部检查 → 独立只读复核 → 决策人确认 → 一次提交合并到 main。

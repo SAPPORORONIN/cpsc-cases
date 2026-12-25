@@ -1,0 +1,283 @@
+{
+  "_note": "失效机理：机理族 → 机理（architecture 3.3，D-11 机理级 id）。textile_material=false 表示非纺织材料机理（方案 2.1 第 2 条，看板上可筛掉）。一条召回可有多个机理（第 4 节任一标签计数）。",
+  "version": "1b-1",
+  "frozen": "2026-12-25",
+  "entries": [
+    {
+      "id": "fam-flam",
+      "level": "family",
+      "zh": "燃烧性与热防护"
+    },
+    {
+      "id": "fam-att",
+      "level": "family",
+      "zh": "附件脱落与小零件"
+    },
+    {
+      "id": "fam-struct",
+      "level": "family",
+      "zh": "结构破裂（接缝、扣具、承托）"
+    },
+    {
+      "id": "fam-cord",
+      "level": "family",
+      "zh": "绳带与线缠绕"
+    },
+    {
+      "id": "fam-foreign",
+      "level": "family",
+      "zh": "异物、利器与纤维"
+    },
+    {
+      "id": "fam-chem",
+      "level": "family",
+      "zh": "限用物质"
+    },
+    {
+      "id": "fam-design",
+      "level": "family",
+      "zh": "设计危害（闷堵、卡困、禁售、勒紧）"
+    },
+    {
+      "id": "fam-elec",
+      "level": "family",
+      "zh": "电热与电池"
+    },
+    {
+      "id": "fam-other",
+      "level": "family",
+      "zh": "其他（霉菌、标识）"
+    },
+    {
+      "id": "flam-child-sleepwear",
+      "level": "mechanism",
+      "family": "fam-flam",
+      "zh": "儿童睡衣燃烧性不合格（16 CFR 1615/1616）",
+      "textile_material": true
+    },
+    {
+      "id": "flam-clothing-textiles",
+      "level": "mechanism",
+      "family": "fam-flam",
+      "zh": "服装纺织品燃烧性不合格（16 CFR 1610）",
+      "textile_material": true
+    },
+    {
+      "id": "flam-carpet-rug",
+      "level": "mechanism",
+      "family": "fam-flam",
+      "zh": "地毯燃烧性不合格（16 CFR 1630/1631）",
+      "textile_material": true
+    },
+    {
+      "id": "flam-mattress-pad",
+      "level": "mechanism",
+      "family": "fam-flam",
+      "zh": "床垫保护垫燃烧性不合格（16 CFR 1632）",
+      "textile_material": true
+    },
+    {
+      "id": "flam-industry-standard",
+      "level": "mechanism",
+      "family": "fam-flam",
+      "zh": "不符合行业燃烧性标准（无强制标准）",
+      "textile_material": true
+    },
+    {
+      "id": "flam-fabric-char",
+      "level": "mechanism",
+      "family": "fam-flam",
+      "zh": "面料受热焦化起火",
+      "textile_material": true
+    },
+    {
+      "id": "heat-protection-insufficient",
+      "level": "mechanism",
+      "family": "fam-flam",
+      "zh": "隔热防护不足导致烫伤",
+      "textile_material": true
+    },
+    {
+      "id": "att-snap",
+      "level": "mechanism",
+      "family": "fam-att",
+      "zh": "按扣脱落或断裂",
+      "textile_material": true
+    },
+    {
+      "id": "att-zipper",
+      "level": "mechanism",
+      "family": "fam-att",
+      "zh": "拉链头、拉链脱落",
+      "textile_material": true
+    },
+    {
+      "id": "att-eyes",
+      "level": "mechanism",
+      "family": "fam-att",
+      "zh": "眼睛等五官部件脱落",
+      "textile_material": true
+    },
+    {
+      "id": "att-decoration",
+      "level": "mechanism",
+      "family": "fam-att",
+      "zh": "其他附件脱落（绒球、铃铛、贴花、标签、毛毡件、绳端塑料头、玩具轮胎等）",
+      "textile_material": true
+    },
+    {
+      "id": "small-part-rigid-break",
+      "level": "mechanism",
+      "family": "fam-att",
+      "zh": "硬质部件（木、塑料、磁铁）碎成或脱出小零件",
+      "textile_material": false
+    },
+    {
+      "id": "seam-open-fill",
+      "level": "mechanism",
+      "family": "fam-struct",
+      "zh": "接缝开裂、填充物外露",
+      "textile_material": true
+    },
+    {
+      "id": "hardware-break",
+      "level": "mechanism",
+      "family": "fam-struct",
+      "zh": "扣具断裂、承托或结构完整性不合格",
+      "textile_material": false
+    },
+    {
+      "id": "cord-hood-neck",
+      "level": "mechanism",
+      "family": "fam-cord",
+      "zh": "上身外衣风帽、颈部拉绳",
+      "textile_material": true
+    },
+    {
+      "id": "cord-waist-bottom",
+      "level": "mechanism",
+      "family": "fam-cord",
+      "zh": "腰部、下摆、裤脚拉绳（含形成环套）",
+      "textile_material": true
+    },
+    {
+      "id": "loose-thread",
+      "level": "mechanism",
+      "family": "fam-cord",
+      "zh": "线、织线松脱造成缠绕勒颈",
+      "textile_material": true
+    },
+    {
+      "id": "needle-metal-fragment",
+      "level": "mechanism",
+      "family": "fam-foreign",
+      "zh": "断针、金属碎片混入",
+      "textile_material": true
+    },
+    {
+      "id": "wire-exposed",
+      "level": "mechanism",
+      "family": "fam-foreign",
+      "zh": "内部铁丝外露",
+      "textile_material": true
+    },
+    {
+      "id": "sharp-edge",
+      "level": "mechanism",
+      "family": "fam-foreign",
+      "zh": "尖锐边角、尖刺外露",
+      "textile_material": false
+    },
+    {
+      "id": "fiber-shed",
+      "level": "mechanism",
+      "family": "fam-foreign",
+      "zh": "纤维脱落刺激皮肤眼睛（玻璃纤维杆等）",
+      "textile_material": false
+    },
+    {
+      "id": "lead-paint",
+      "level": "mechanism",
+      "family": "fam-chem",
+      "zh": "涂层、印花油墨含铅（16 CFR 1303）",
+      "textile_material": true
+    },
+    {
+      "id": "lead-content",
+      "level": "mechanism",
+      "family": "fam-chem",
+      "zh": "基材含铅超标",
+      "textile_material": true
+    },
+    {
+      "id": "phthalates",
+      "level": "mechanism",
+      "family": "fam-chem",
+      "zh": "邻苯二甲酸酯超标（16 CFR 1307）",
+      "textile_material": true
+    },
+    {
+      "id": "crib-bumper-ban",
+      "level": "mechanism",
+      "family": "fam-design",
+      "zh": "床围禁令（16 CFR 1309）",
+      "textile_material": true
+    },
+    {
+      "id": "infant-suffocation-design",
+      "level": "mechanism",
+      "family": "fam-design",
+      "zh": "婴儿睡眠、哺乳、趴玩产品闷堵设计",
+      "textile_material": true
+    },
+    {
+      "id": "entrapment-enclosure",
+      "level": "mechanism",
+      "family": "fam-design",
+      "zh": "可钻入卡困（加重毯拉链等）",
+      "textile_material": true
+    },
+    {
+      "id": "elastic-too-tight",
+      "level": "mechanism",
+      "family": "fam-design",
+      "zh": "松紧带过紧影响血液循环",
+      "textile_material": true
+    },
+    {
+      "id": "elec-overheat",
+      "level": "mechanism",
+      "family": "fam-elec",
+      "zh": "发热元件、线缆或控制器过热起火",
+      "textile_material": false
+    },
+    {
+      "id": "battery-accessible",
+      "level": "mechanism",
+      "family": "fam-elec",
+      "zh": "纽扣电池、硬币电池易被儿童取出（16 CFR 1263 或玩具标准）",
+      "textile_material": false
+    },
+    {
+      "id": "heated-garment-burn",
+      "level": "mechanism",
+      "family": "fam-elec",
+      "zh": "加热服饰高强度活动下烫伤起泡",
+      "textile_material": false
+    },
+    {
+      "id": "mold",
+      "level": "mechanism",
+      "family": "fam-other",
+      "zh": "霉菌",
+      "textile_material": true
+    },
+    {
+      "id": "labeling",
+      "level": "mechanism",
+      "family": "fam-other",
+      "zh": "追踪标签、警示或燃烧性标签缺失",
+      "textile_material": true
+    }
+  ]
+}

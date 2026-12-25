@@ -14,7 +14,9 @@ What it writes (docs/architecture.md 3.2):
 
 Before anything is written, the response is checked: every item must be an
 object with an integer RecallID, and a full fetch must not have fewer than 99%
-of the records of the previous full fetch (docs/architecture.md 3.6.3).
+of the records of the previous full fetch (docs/architecture.md 3.6.3). When the drop
+check stops a run (exit code 3), build/drop.json keeps the counts so that the workflow's
+quarantine step can open the Q1 issue; nothing else is written.
 """
 from __future__ import annotations
 
@@ -222,6 +224,11 @@ def main(argv=None):
         if prev and len(by_id) < DROP_RATIO * prev and not args.force:
             print(f"DROP CHECK FAIL: {len(by_id)} records now, {prev} at the last full fetch "
                   f"(below {DROP_RATIO:.0%}). Nothing written.")
+            # Leave the counts for the quarantine step (condition Q1), which opens the issue.
+            C.BUILD.mkdir(parents=True, exist_ok=True)
+            (C.BUILD / "drop.json").write_text(json.dumps(
+                {"fetched_at": fetched_at, "total_records": len(by_id), "previous_full_total": prev,
+                 "drop_ratio": DROP_RATIO}) + "\n", encoding="utf-8")
             return 3
 
     added, changed, missing = update_store(by_id, args.mode, fetched_at)

@@ -1,0 +1,39 @@
+{
+  "_note": "预防环节（architecture 3.4，固定 8 个）。机理到环节的对应属于推断，第 2 批做，页面标“推断”。",
+  "version": "1b-1",
+  "frozen": "2026-12-25",
+  "entries": [
+    {
+      "id": "design-spec",
+      "zh": "设计与规格"
+    },
+    {
+      "id": "material-acceptance",
+      "zh": "材料准入"
+    },
+    {
+      "id": "incoming-inspection",
+      "zh": "来料检验"
+    },
+    {
+      "id": "in-process",
+      "zh": "生产过程"
+    },
+    {
+      "id": "final-inspection",
+      "zh": "成品检验"
+    },
+    {
+      "id": "testing-certification",
+      "zh": "送检与认证"
+    },
+    {
+      "id": "labeling-traceability",
+      "zh": "标签与追溯"
+    },
+    {
+      "id": "change-control",
+      "zh": "变更控制"
+    }
+  ]
+}
