@@ -8,7 +8,9 @@
       "bytes": 6205997,
       "sha256": "67bbe8e4a9016aee8ac9c37611cda57ec3ffef8fdabbd4294e10f22a71c4594d",
       "release_tag": "snapshot-2026-12",
-      "uploaded": false
+      "uploaded": true,
+      "asset_url": "https://github.com/SAPPORORONIN/cpsc-cases/releases/download/snapshot-2026-12/cpsc-recalls-full-2026-12-25.jsonl.gz",
+      "verified_at": "2026-12-25T02:49:00Z"
     }
   ]
 }
