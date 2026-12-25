@@ -1,0 +1,12 @@
+{
+  "_note": "Batch 1a diagnostic keyword lists, copied from plan.md 2.2-2.4 and architecture.md 3.6.2. Used only to describe the distribution of the full data. They are NOT the frozen filter vocabulary; batch 1b freezes that after reviewing this report. Matching: case-insensitive, whole word, optional plural s/es.",
+  "fields": ["title", "product_names", "product_descriptions", "description"],
+  "groups": {
+    "apparel": ["pajama", "pyjama", "sleepwear", "nightgown", "robe", "loungewear", "sleep sack", "wearable blanket", "hoodie", "sweatshirt", "jacket", "coat", "outerwear", "sweater", "cardigan", "shirt", "dress", "skirt", "pants", "leggings", "shorts", "swimsuit", "bodysuit", "onesie", "romper", "costume", "hat", "scarf", "gloves", "socks", "bib", "clothing", "garment", "apparel"],
+    "textile_toy": ["plush", "stuffed", "soft toy", "cloth doll", "fabric doll", "rag doll", "doll clothing", "doll clothes", "cloth book", "plush book", "fabric book", "sensory toy", "plush rattle", "puppet"],
+    "home_textile": ["blanket", "throw", "comforter", "duvet", "quilt", "sheet", "pillow", "pillowcase", "mattress pad", "mattress protector", "towel", "curtain", "rug", "bath mat", "crib bumper", "bumper pad", "baby blanket", "swaddle", "weighted blanket", "sleeping bag", "pet bed", "electric blanket", "heated blanket", "heating pad", "sauna blanket"],
+    "excluded_edge": ["footwear", "shoe", "boot", "sandal", "sneaker", "slipper", "lounger", "infant lounger", "helmet", "rocker", "ride-on", "mattress"],
+    "broad_textile": ["fabric", "cotton", "polyester", "textile", "sewn", "stuffed", "fleece", "knit"]
+  },
+  "category_type_values_to_watch": ["Blankets", "Toy Animals Stuffed/Not Stuffed", "Clothing (Children)", "Nightwear", "Outerwear", "Bumper Pads", "Clothing", "Electric Heating Pads", "Electric Blankets/Warmers", "Dolls or Plush Toys or Action Figures", "Toy Dolls & Accessories", "Toy Miscellaneous"]
+}

@@ -1,0 +1,4 @@
+{
+  "_note": "Link point for a future connection to SAPPORORONIN/textile-quality-cases (architecture.md section 6). Empty during the build phase (decision D-09). Each entry will be {\"cpsc_cases_id\": <id in vocab/>, \"external_id\": <id in the other repository>}. check.py only verifies the left-hand id.",
+  "mappings": []
+}

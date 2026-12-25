@@ -1,0 +1,4255 @@
+{
+ "all_years_by_segment": {
+  "1973": 8,
+  "1974": 14,
+  "1975": 13,
+  "1976": 27,
+  "1977": 36,
+  "1978": 43,
+  "1979": 33,
+  "1980": 22,
+  "1981": 12,
+  "1982": 23,
+  "1983": 23,
+  "1984": 44,
+  "1985": 30,
+  "1986": 46,
+  "1987": 49,
+  "1988": 75,
+  "1989": 80,
+  "1990": 78,
+  "1991": 84,
+  "1992": 82,
+  "1993": 75,
+  "1994": 109,
+  "1995": 128,
+  "1996": 138,
+  "1997": 151,
+  "1998": 133,
+  "1999": 156,
+  "2000": 191,
+  "2001": 245,
+  "2002": 256,
+  "2003": 215,
+  "2004": 278,
+  "2005": 323,
+  "2006": 319,
+  "2007": 452,
+  "2008": 392,
+  "2009": 383,
+  "2010": 362,
+  "2011": 313,
+  "2012": 310,
+  "2013": 290,
+  "2014": 296,
+  "2015": 305,
+  "2016": 330,
+  "2017": 280,
+  "2018": 258,
+  "2019": 241,
+  "2020": 257,
+  "2021": 219,
+  "2022": 292,
+  "2023": 324,
+  "2024": 305,
+  "2025": 420,
+  "2026": 576
+ },
+ "by_calendar_year": {
+  "2020": 257,
+  "2021": 219,
+  "2022": 292,
+  "2023": 324,
+  "2024": 305,
+  "2025": 420,
+  "2026": 576
+ },
+ "by_number_prefix": {
+  "20": 191,
+  "21": 239,
+  "22": 260,
+  "23": 315,
+  "24": 333,
+  "25": 355,
+  "26": 583,
+  "27": 117
+ },
+ "completeness": {
+  "ConsumerContact": {
+   "2020": [
+    257,
+    257
+   ],
+   "2021": [
+    219,
+    219
+   ],
+   "2022": [
+    292,
+    292
+   ],
+   "2023": [
+    324,
+    324
+   ],
+   "2024": [
+    305,
+    305
+   ],
+   "2025": [
+    420,
+    420
+   ],
+   "2026": [
+    576,
+    576
+   ],
+   "all": [
+    2393,
+    2393
+   ]
+  },
+  "Description": {
+   "2020": [
+    257,
+    257
+   ],
+   "2021": [
+    219,
+    219
+   ],
+   "2022": [
+    292,
+    292
+   ],
+   "2023": [
+    324,
+    324
+   ],
+   "2024": [
+    305,
+    305
+   ],
+   "2025": [
+    420,
+    420
+   ],
+   "2026": [
+    576,
+    576
+   ],
+   "all": [
+    2393,
+    2393
+   ]
+  },
+  "Distributors": {
+   "2020": [
+    43,
+    257
+   ],
+   "2021": [
+    28,
+    219
+   ],
+   "2022": [
+    46,
+    292
+   ],
+   "2023": [
+    62,
+    324
+   ],
+   "2024": [
+    55,
+    305
+   ],
+   "2025": [
+    155,
+    420
+   ],
+   "2026": [
+    200,
+    576
+   ],
+   "all": [
+    589,
+    2393
+   ]
+  },
+  "Hazards.HazardType": {
+   "2020": [
+    0,
+    257
+   ],
+   "2021": [
+    0,
+    219
+   ],
+   "2022": [
+    0,
+    292
+   ],
+   "2023": [
+    0,
+    324
+   ],
+   "2024": [
+    0,
+    305
+   ],
+   "2025": [
+    0,
+    420
+   ],
+   "2026": [
+    0,
+    576
+   ],
+   "all": [
+    0,
+    2393
+   ]
+  },
+  "Hazards.Name": {
+   "2020": [
+    257,
+    257
+   ],
+   "2021": [
+    219,
+    219
+   ],
+   "2022": [
+    292,
+    292
+   ],
+   "2023": [
+    324,
+    324
+   ],
+   "2024": [
+    305,
+    305
+   ],
+   "2025": [
+    418,
+    420
+   ],
+   "2026": [
+    576,
+    576
+   ],
+   "all": [
+    2391,
+    2393
+   ]
+  },
+  "Importers": {
+   "2020": [
+    158,
+    257
+   ],
+   "2021": [
+    157,
+    219
+   ],
+   "2022": [
+    198,
+    292
+   ],
+   "2023": [
+    202,
+    324
+   ],
+   "2024": [
+    199,
+    305
+   ],
+   "2025": [
+    214,
+    420
+   ],
+   "2026": [
+    290,
+    576
+   ],
+   "all": [
+    1418,
+    2393
+   ]
+  },
+  "Injuries": {
+   "2020": [
+    257,
+    257
+   ],
+   "2021": [
+    218,
+    219
+   ],
+   "2022": [
+    292,
+    292
+   ],
+   "2023": [
+    323,
+    324
+   ],
+   "2024": [
+    305,
+    305
+   ],
+   "2025": [
+    420,
+    420
+   ],
+   "2026": [
+    575,
+    576
+   ],
+   "all": [
+    2390,
+    2393
+   ]
+  },
+  "LastPublishDate": {
+   "2020": [
+    257,
+    257
+   ],
+   "2021": [
+    219,
+    219
+   ],
+   "2022": [
+    292,
+    292
+   ],
+   "2023": [
+    324,
+    324
+   ],
+   "2024": [
+    305,
+    305
+   ],
+   "2025": [
+    420,
+    420
+   ],
+   "2026": [
+    576,
+    576
+   ],
+   "all": [
+    2393,
+    2393
+   ]
+  },
+  "ManufacturerCountries": {
+   "2020": [
+    257,
+    257
+   ],
+   "2021": [
+    216,
+    219
+   ],
+   "2022": [
+    292,
+    292
+   ],
+   "2023": [
+    321,
+    324
+   ],
+   "2024": [
+    304,
+    305
+   ],
+   "2025": [
+    420,
+    420
+   ],
+   "2026": [
+    572,
+    576
+   ],
+   "all": [
+    2382,
+    2393
+   ]
+  },
+  "Manufacturers": {
+   "2020": [
+    114,
+    257
+   ],
+   "2021": [
+    74,
+    219
+   ],
+   "2022": [
+    93,
+    292
+   ],
+   "2023": [
+    117,
+    324
+   ],
+   "2024": [
+    92,
+    305
+   ],
+   "2025": [
+    116,
+    420
+   ],
+   "2026": [
+    117,
+    576
+   ],
+   "all": [
+    723,
+    2393
+   ]
+  },
+  "Products ≥1": {
+   "2020": [
+    257,
+    257
+   ],
+   "2021": [
+    219,
+    219
+   ],
+   "2022": [
+    292,
+    292
+   ],
+   "2023": [
+    324,
+    324
+   ],
+   "2024": [
+    305,
+    305
+   ],
+   "2025": [
+    420,
+    420
+   ],
+   "2026": [
+    576,
+    576
+   ],
+   "all": [
+    2393,
+    2393
+   ]
+  },
+  "Products.CategoryID": {
+   "2020": [
+    0,
+    257
+   ],
+   "2021": [
+    0,
+    219
+   ],
+   "2022": [
+    0,
+    292
+   ],
+   "2023": [
+    0,
+    324
+   ],
+   "2024": [
+    0,
+    305
+   ],
+   "2025": [
+    0,
+    420
+   ],
+   "2026": [
+    178,
+    576
+   ],
+   "all": [
+    178,
+    2393
+   ]
+  },
+  "Products.Name": {
+   "2020": [
+    257,
+    257
+   ],
+   "2021": [
+    219,
+    219
+   ],
+   "2022": [
+    292,
+    292
+   ],
+   "2023": [
+    324,
+    324
+   ],
+   "2024": [
+    305,
+    305
+   ],
+   "2025": [
+    420,
+    420
+   ],
+   "2026": [
+    576,
+    576
+   ],
+   "all": [
+    2393,
+    2393
+   ]
+  },
+  "Products.NumberOfUnits": {
+   "2020": [
+    257,
+    257
+   ],
+   "2021": [
+    219,
+    219
+   ],
+   "2022": [
+    291,
+    292
+   ],
+   "2023": [
+    324,
+    324
+   ],
+   "2024": [
+    305,
+    305
+   ],
+   "2025": [
+    420,
+    420
+   ],
+   "2026": [
+    576,
+    576
+   ],
+   "all": [
+    2392,
+    2393
+   ]
+  },
+  "Products.Type": {
+   "2020": [
+    0,
+    257
+   ],
+   "2021": [
+    0,
+    219
+   ],
+   "2022": [
+    0,
+    292
+   ],
+   "2023": [
+    0,
+    324
+   ],
+   "2024": [
+    0,
+    305
+   ],
+   "2025": [
+    0,
+    420
+   ],
+   "2026": [
+    178,
+    576
+   ],
+   "all": [
+    178,
+    2393
+   ]
+  },
+  "Remedies": {
+   "2020": [
+    257,
+    257
+   ],
+   "2021": [
+    219,
+    219
+   ],
+   "2022": [
+    292,
+    292
+   ],
+   "2023": [
+    324,
+    324
+   ],
+   "2024": [
+    305,
+    305
+   ],
+   "2025": [
+    420,
+    420
+   ],
+   "2026": [
+    575,
+    576
+   ],
+   "all": [
+    2392,
+    2393
+   ]
+  },
+  "RemedyOptions": {
+   "2020": [
+    257,
+    257
+   ],
+   "2021": [
+    219,
+    219
+   ],
+   "2022": [
+    292,
+    292
+   ],
+   "2023": [
+    324,
+    324
+   ],
+   "2024": [
+    305,
+    305
+   ],
+   "2025": [
+    420,
+    420
+   ],
+   "2026": [
+    576,
+    576
+   ],
+   "all": [
+    2393,
+    2393
+   ]
+  },
+  "Retailers": {
+   "2020": [
+    257,
+    257
+   ],
+   "2021": [
+    219,
+    219
+   ],
+   "2022": [
+    292,
+    292
+   ],
+   "2023": [
+    323,
+    324
+   ],
+   "2024": [
+    305,
+    305
+   ],
+   "2025": [
+    420,
+    420
+   ],
+   "2026": [
+    576,
+    576
+   ],
+   "all": [
+    2392,
+    2393
+   ]
+  },
+  "SoldAtLabel": {
+   "2020": [
+    0,
+    257
+   ],
+   "2021": [
+    0,
+    219
+   ],
+   "2022": [
+    0,
+    292
+   ],
+   "2023": [
+    0,
+    324
+   ],
+   "2024": [
+    0,
+    305
+   ],
+   "2025": [
+    0,
+    420
+   ],
+   "2026": [
+    0,
+    576
+   ],
+   "all": [
+    0,
+    2393
+   ]
+  },
+  "Title": {
+   "2020": [
+    257,
+    257
+   ],
+   "2021": [
+    219,
+    219
+   ],
+   "2022": [
+    292,
+    292
+   ],
+   "2023": [
+    324,
+    324
+   ],
+   "2024": [
+    305,
+    305
+   ],
+   "2025": [
+    420,
+    420
+   ],
+   "2026": [
+    576,
+    576
+   ],
+   "all": [
+    2393,
+    2393
+   ]
+  },
+  "URL": {
+   "2020": [
+    257,
+    257
+   ],
+   "2021": [
+    219,
+    219
+   ],
+   "2022": [
+    292,
+    292
+   ],
+   "2023": [
+    324,
+    324
+   ],
+   "2024": [
+    305,
+    305
+   ],
+   "2025": [
+    420,
+    420
+   ],
+   "2026": [
+    576,
+    576
+   ],
+   "all": [
+    2393,
+    2393
+   ]
+  }
+ },
+ "data_issue_counts": {
+  "LastPublishDate 早于召回日期": 4,
+  "RemedyOptions 里是长句而不是选项": 1,
+  "标题与链接不符（“Due to”前的部分词重合 < 34%）": 5,
+  "没有危害描述": 2,
+  "链接写法不统一（已统一）": 135,
+  "链接开头写错（已修正）": 2,
+  "链接重复": 2
+ },
+ "data_issues": [
+  {
+   "detail": "2022-03-08 < 2022-03-09",
+   "kind": "LastPublishDate 早于召回日期",
+   "recall_date": "2022-03-09",
+   "recall_id": 9255,
+   "recall_number": "22-093",
+   "url": "https://www.cpsc.gov/Recalls/2022/Danby-Products-Recalls-Free-Standing-and-Slide-in-Electric-and-Gas-Ranges-Due-to-Tip-Over-Hazard-and-Risk-of-Burn-Injuries"
+  },
+  {
+   "detail": "2022-03-08 < 2022-03-09",
+   "kind": "LastPublishDate 早于召回日期",
+   "recall_date": "2022-03-09",
+   "recall_id": 9256,
+   "recall_number": "22-094",
+   "url": "https://www.cpsc.gov/Recalls/2022/Olight-Ecommerce-Technology-Recalls-Flashlights-Due-to-Burn-Hazard"
+  },
+  {
+   "detail": "2022-03-08 < 2022-03-09",
+   "kind": "LastPublishDate 早于召回日期",
+   "recall_date": "2022-03-09",
+   "recall_id": 9257,
+   "recall_number": "22-095",
+   "url": "https://www.cpsc.gov/Recalls/2022/Crate-and-Barrel-Recalls-Be-the-Band-Music-Sets-Due-to-Choking-and-Suffocation-Hazards"
+  },
+  {
+   "detail": "2022-03-08 < 2022-03-09",
+   "kind": "LastPublishDate 早于召回日期",
+   "recall_date": "2022-03-09",
+   "recall_id": 9258,
+   "recall_number": "22-096",
+   "url": "https://www.cpsc.gov/Recalls/2022/American-Honda-Recalls-Recreational-Off-Highway-Vehicles-ROVs-Due-to-Crash-and-Injury-Hazards"
+  },
+  {
+   "detail": "Consumers should immediately stop using the recalled boilers and contact NTI Boilers to arrange to have a certified tech",
+   "kind": "RemedyOptions 里是长句而不是选项",
+   "recall_date": "2025-06-05",
+   "recall_id": 10306,
+   "recall_number": "25-326",
+   "url": "https://www.cpsc.gov/Recalls/2025/NTI-Brand-Boilers-Recalled-Due-to-Fire-and-Carbon-Monoxide-CO-Poisoning-Hazards-and-Risk-of-Serious-Injury-or-Death-Made-by-NTI-Boilers"
+  },
+  {
+   "detail": "重合 0%；标题：Huffy Recalls Children's Ride-On Tonka Dump Trucks Due to Fire and Burn Hazards Sondiko Butane Torches Recalled Due to Risk of Serious Injury or Death from Burn and Fire Hazards; Violation of Federal Regulations for Multipurpose Lighters; Sold on Amazon by Sondikodirt",
+   "kind": "标题与链接不符（“Due to”前的部分词重合 < 34%）",
+   "recall_date": "2025-04-24",
+   "recall_id": 10250,
+   "recall_number": "25-236",
+   "url": "https://www.cpsc.gov/Recalls/2025/Sondiko-Butane-Torches-Recalled-Due-to-Risk-of-Serious-Injury-or-Death-from-Burn-and-Fire-Hazards-Violation-of-Federal-Regulations-for-Multipurpose-Lighters-Sold-on-Amazon-by-Sondikodirt"
+  },
+  {
+   "detail": "重合 17%；标题：F&F Fine Wines Recalls Kirkland Signature Valdobbiadene Prosecco Entrapment or Suffocation; Violates Mandatory Standards for Mattresses; Sold on Amazon by Mengna Criblike Mattresses Recalled Due to Risk of Serious Injury or Death from Entrapment",
+   "kind": "标题与链接不符（“Due to”前的部分词重合 < 34%）",
+   "recall_date": "2025-11-06",
+   "recall_id": 10469,
+   "recall_number": "26-069",
+   "url": "https://www.cpsc.gov/Recalls/2026/Criblike-Mattresses-Recalled-Due-to-Risk-of-Serious-Injury-or-Death-from-Entrapment-or-Suffocation-Violates-Mandatory-Standards-for-Mattresses-Sold-on-Amazon-by-Mengna"
+  },
+  {
+   "detail": "重合 0%；标题：Hobby Lobby Recalls Giraffe and Llama Plush Toys with Clips Due to Drowning Hazard; Manufactured by Starmatrix Group Drowning Hazard; Manufactured by Starmatrix Group",
+   "kind": "标题与链接不符（“Due to”前的部分词重合 < 34%）",
+   "recall_date": "2026-01-29",
+   "recall_id": 10585,
+   "recall_number": "26-227",
+   "url": "https://www.cpsc.gov/Recalls/2026/Sunneday-and-Blue-Bay-Above-Ground-Pools-48-Inches-and-Taller-Recalled-Due-to-Drowning-Hazard-Manufactured-by-Starmatrix-Group"
+  },
+  {
+   "detail": "重合 0%；标题：Arctic Zone Titan Pro Coolers Recalled Due to Risk of Serious Injury or Death from Burn Hazard; Violates Mandatory Flammability Standards for Children's Sleepwear",
+   "kind": "标题与链接不符（“Due to”前的部分词重合 < 34%）",
+   "recall_date": "2026-06-11",
+   "recall_id": 10818,
+   "recall_number": "26-554",
+   "url": "https://www.cpsc.gov/Recalls/2026/The-Black-Sheep-Fam-Recalls-Childrens-Pajamas-Due-to-Risk-of-Serious-Injury-or-Death-from-Burn-Hazard-Violates-Mandatory-Flammability-Standards-for-Childrens-Sleepwear"
+  },
+  {
+   "detail": "重合 0%；标题：Joolz Recalls Aer2 Car Seat Adapters for Strollers Due to Risk of Serious Injury or Death from Suffocation and Fall Hazards; Violates Mandatory Standard for Infant Sleep Products",
+   "kind": "标题与链接不符（“Due to”前的部分词重合 < 34%）",
+   "recall_date": "2026-06-18",
+   "recall_id": 10830,
+   "recall_number": "26-569",
+   "url": "https://www.cpsc.gov/Recalls/2026/CooCooBaby-Baby-Loungers-Recalled-Due-to-Risk-of-Serious-Injury-or-Death-from-Suffocation-and-Fall-Hazards-Violates-Mandatory-Standard-for-Infant-Sleep-Products"
+  },
+  {
+   "detail": "",
+   "kind": "没有危害描述",
+   "recall_date": "2025-06-05",
+   "recall_id": 10306,
+   "recall_number": "25-326",
+   "url": "https://www.cpsc.gov/Recalls/2025/NTI-Brand-Boilers-Recalled-Due-to-Fire-and-Carbon-Monoxide-CO-Poisoning-Hazards-and-Risk-of-Serious-Injury-or-Death-Made-by-NTI-Boilers"
+  },
+  {
+   "detail": "",
+   "kind": "没有危害描述",
+   "recall_date": "2025-12-18",
+   "recall_id": 10537,
+   "recall_number": "26-162",
+   "url": "https://www.cpsc.gov/Recalls/2026/SereneLife-Home-Recalls-Above-Ground-Pools-48-Inches-and-Taller-Due-to-Drowning-Hazard"
+  },
+  {
+   "detail": "space-encoded；原始链接：https://www.cpsc.gov/Recalls/2024/Amer Sports Winter & Outdoor Recalls Ski Touring Bindings Due to Fall and Injury Hazards",
+   "kind": "链接写法不统一（已统一）",
+   "recall_date": "2023-11-09",
+   "recall_id": 9751,
+   "recall_number": "24-021",
+   "url": "https://www.cpsc.gov/Recalls/2024/Amer%20Sports%20Winter%20&%20Outdoor%20Recalls%20Ski%20Touring%20Bindings%20Due%20to%20Fall%20and%20Injury%20Hazards"
+  },
+  {
+   "detail": "space-encoded；原始链接：https://www.cpsc.gov/Recalls/2024/Electrolux-Group-Recalls-Frigidaire Rear-Controlled-Ranges-Due-to-Electrical-Shock-and-Electrocution-Hazards",
+   "kind": "链接写法不统一（已统一）",
+   "recall_date": "2024-02-15",
+   "recall_id": 9852,
+   "recall_number": "24-117",
+   "url": "https://www.cpsc.gov/Recalls/2024/Electrolux-Group-Recalls-Frigidaire%20Rear-Controlled-Ranges-Due-to-Electrical-Shock-and-Electrocution-Hazards"
+  },
+  {
+   "detail": "space-encoded；原始链接：https://www.cpsc.gov/Recalls/2024/Getallfun-Recalls-High-Powered Magnetic Ball Sets Due to Ingestion-Hazard-Failure-to-Meet-Federal-Safety-Regulation-for-Toy-Magnet-Sets",
+   "kind": "链接写法不统一（已统一）",
+   "recall_date": "2024-03-07",
+   "recall_id": 9882,
+   "recall_number": "24-147",
+   "url": "https://www.cpsc.gov/Recalls/2024/Getallfun-Recalls-High-Powered%20Magnetic%20Ball%20Sets%20Due%20to%20Ingestion-Hazard-Failure-to-Meet-Federal-Safety-Regulation-for-Toy-Magnet-Sets"
+  },
+  {
+   "detail": "space-encoded；原始链接：https://www.cpsc.gov/Recalls/2024/Best-Buy-Recalls-Insignia-Air Fryers-and-Air-Fryer-Ovens-Due-to-Fire-Burn-and-Laceration-Hazards",
+   "kind": "链接写法不统一（已统一）",
+   "recall_date": "2024-03-14",
+   "recall_id": 9892,
+   "recall_number": "24-159",
+   "url": "https://www.cpsc.gov/Recalls/2024/Best-Buy-Recalls-Insignia-Air%20Fryers-and-Air-Fryer-Ovens-Due-to-Fire-Burn-and-Laceration-Hazards"
+  },
+  {
+   "detail": "space-encoded；原始链接：https://www.cpsc.gov/Recalls/2024/BRS-and-BULin-Liquid-Fuel-Bottles-Recalled-Due-to-Risk-of-Burn-and-Poisoning-Violation of the Childrens-Burn-Prevention-Safety-Act-Sold-Exclusively-on-Amazon-com-by-Tentock",
+   "kind": "链接写法不统一（已统一）",
+   "recall_date": "2024-03-21",
+   "recall_id": 9900,
+   "recall_number": "24-172",
+   "url": "https://www.cpsc.gov/Recalls/2024/BRS-and-BULin-Liquid-Fuel-Bottles-Recalled-Due-to-Risk-of-Burn-and-Poisoning-Violation%20of%20the%20Childrens-Burn-Prevention-Safety-Act-Sold-Exclusively-on-Amazon-com-by-Tentock"
+  },
+  {
+   "detail": "space-encoded；原始链接：https://www.cpsc.gov/Recalls/2024/Torquay eTrading Recalls Essential Values Golf Grip Solvent and-Golf-Grip-Kits-Due-to-Risk-of-Poisoning-Violation-of-the-Federal-Hazardous-Substances-Act",
+   "kind": "链接写法不统一（已统一）",
+   "recall_date": "2024-07-25",
+   "recall_id": 10018,
+   "recall_number": "24-322",
+   "url": "https://www.cpsc.gov/Recalls/2024/Torquay%20eTrading%20Recalls%20Essential%20Values%20Golf%20Grip%20Solvent%20and-Golf-Grip-Kits-Due-to-Risk-of-Poisoning-Violation-of-the-Federal-Hazardous-Substances-Act"
+  },
+  {
+   "detail": "space-encoded；原始链接：https://www.cpsc.gov/Recalls/2025/Touch-of-Class-Recalls-Wall-Teester -Bed-Crowns-Due-to-Injury-Hazard",
+   "kind": "链接写法不统一（已统一）",
+   "recall_date": "2024-12-12",
+   "recall_id": 10108,
+   "recall_number": "25-064",
+   "url": "https://www.cpsc.gov/Recalls/2025/Touch-of-Class-Recalls-Wall-Teester%20-Bed-Crowns-Due-to-Injury-Hazard"
+  },
+  {
+   "detail": "no-www；原始链接：https://cpsc.gov/Recalls/2026/Little-Loves-Co-Recalls-Youth-Clothing-with-Drawstrings-Due-to-Risk-of-Serious-Injury-or-Death-from-Entrapment-Hazard",
+   "kind": "链接写法不统一（已统一）",
+   "recall_date": "2026-08-27",
+   "recall_id": 10951,
+   "recall_number": "26-724",
+   "url": "https://www.cpsc.gov/Recalls/2026/Little-Loves-Co-Recalls-Youth-Clothing-with-Drawstrings-Due-to-Risk-of-Serious-Injury-or-Death-from-Entrapment-Hazard"
+  },
+  {
+   "detail": "no-www；原始链接：https://cpsc.gov/Recalls/2026/Excel-Industries-Recalls-Accessory-LED-Light-Kits-Due-to-Risk-of-Serious-Injury-from-Fire-Hazard",
+   "kind": "链接写法不统一（已统一）",
+   "recall_date": "2026-08-27",
+   "recall_id": 10952,
+   "recall_number": "26-722",
+   "url": "https://www.cpsc.gov/Recalls/2026/Excel-Industries-Recalls-Accessory-LED-Light-Kits-Due-to-Risk-of-Serious-Injury-from-Fire-Hazard"
+  },
+  {
+   "detail": "no-www；原始链接：https://cpsc.gov/Recalls/2026/Conair-Expands-Recall-of-Cuisinart-Grill-Brushes-Due-to-Ingestion-Hazard-Over-3-6-Million-Brushes-Now-Recalled",
+   "kind": "链接写法不统一（已统一）",
+   "recall_date": "2026-08-27",
+   "recall_id": 10953,
+   "recall_number": "26-717",
+   "url": "https://www.cpsc.gov/Recalls/2026/Conair-Expands-Recall-of-Cuisinart-Grill-Brushes-Due-to-Ingestion-Hazard-Over-3-6-Million-Brushes-Now-Recalled"
+  },
+  {
+   "detail": "no-www；原始链接：https://cpsc.gov/Recalls/2026/Pressure-Washers-Recalled-Due-to-Serious-Risk-of-Injury-or-Death-from-Shock-and-Electrocution-Hazards-Sold-on-Amazon-by-YERYORK",
+   "kind": "链接写法不统一（已统一）",
+   "recall_date": "2026-08-27",
+   "recall_id": 10954,
+   "recall_number": "26-725",
+   "url": "https://www.cpsc.gov/Recalls/2026/Pressure-Washers-Recalled-Due-to-Serious-Risk-of-Injury-or-Death-from-Shock-and-Electrocution-Hazards-Sold-on-Amazon-by-YERYORK"
+  },
+  {
+   "detail": "no-www；原始链接：https://cpsc.gov/Recalls/2026/AudioLineOut-Recalls-Studio-Six-Headphone-Amplifiers-Due-to-Risk-of-Serious-Injury-or-Death-from-Electrocution-Hazard",
+   "kind": "链接写法不统一（已统一）",
+   "recall_date": "2026-08-27",
+   "recall_id": 10955,
+   "recall_number": "26-720",
+   "url": "https://www.cpsc.gov/Recalls/2026/AudioLineOut-Recalls-Studio-Six-Headphone-Amplifiers-Due-to-Risk-of-Serious-Injury-or-Death-from-Electrocution-Hazard"
+  },
+  {
+   "detail": "no-www；原始链接：https://cpsc.gov/Recalls/2026/Steelite-Pressure-Washers-Recalled-Due-to-Risk-of-Serious-Injury-or-Death-from-Shock-and-Electrocution-Hazards-Sold-on-Amazon-by-Longer-3D",
+   "kind": "链接写法不统一（已统一）",
+   "recall_date": "2026-08-27",
+   "recall_id": 10956,
+   "recall_number": "26-723",
+   "url": "https://www.cpsc.gov/Recalls/2026/Steelite-Pressure-Washers-Recalled-Due-to-Risk-of-Serious-Injury-or-Death-from-Shock-and-Electrocution-Hazards-Sold-on-Amazon-by-Longer-3D"
+  },
+  {
+   "detail": "no-www；原始链接：https://cpsc.gov/Recalls/2026/Walmart-Reannounces-Recall-of-Mainstays-Nine-Drawer-Fabric-Dressers-Due-to-Risk-of-Serious-Injury-or-Death-from-Tip-Over-and-Entrapment-Hazards-Walmart-Distributed-Recalled-Dressers-Post-Recall-Sold-to-Consumers-Through-Liquidators",
+   "kind": "链接写法不统一（已统一）",
+   "recall_date": "2026-08-27",
+   "recall_id": 10957,
+   "recall_number": "26-726",
+   "url": "https://www.cpsc.gov/Recalls/2026/Walmart-Reannounces-Recall-of-Mainstays-Nine-Drawer-Fabric-Dressers-Due-to-Risk-of-Serious-Injury-or-Death-from-Tip-Over-and-Entrapment-Hazards-Walmart-Distributed-Recalled-Dressers-Post-Recall-Sold-to-Consumers-Through-Liquidators"
+  },
+  {
+   "detail": "no-www、utm-query；原始链接：https://cpsc.gov/Recalls/2026/Diamond-Wipes-International-Recalls-MD-Wipe-Outz-Numbing-Tattoo-Wipes-Due-to-Risk-of-Serious-Injury-or-Death-from-Child-Poisoning-Violate-Mandatory-Standard-for-Child-Resistant-Packaging?utm_campaign=&utm_content=&utm_medium=email&utm_source=govdelivery&utm_term=20260827",
+   "kind": "链接写法不统一（已统一）",
+   "recall_date": "2026-08-27",
+   "recall_id": 10958,
+   "recall_number": "26-718",
+   "url": "https://www.cpsc.gov/Recalls/2026/Diamond-Wipes-International-Recalls-MD-Wipe-Outz-Numbing-Tattoo-Wipes-Due-to-Risk-of-Serious-Injury-or-Death-from-Child-Poisoning-Violate-Mandatory-Standard-for-Child-Resistant-Packaging"
+  },
+  {
+   "detail": "no-www；原始链接：https://cpsc.gov/Recalls/2026/Kmaier-Recalls-Infant-Walkers-Due-to-Risk-of-Serious-Injury-or-Death-from-Fall-Hazard-Violate-Mandatory-Standard-for-Infant-Walkers",
+   "kind": "链接写法不统一（已统一）",
+   "recall_date": "2026-08-27",
+   "recall_id": 10959,
+   "recall_number": "26-721",
+   "url": "https://www.cpsc.gov/Recalls/2026/Kmaier-Recalls-Infant-Walkers-Due-to-Risk-of-Serious-Injury-or-Death-from-Fall-Hazard-Violate-Mandatory-Standard-for-Infant-Walkers"
+  },
+  {
+   "detail": "no-www；原始链接：https://cpsc.gov/Recalls/2026/Montessori-Baby-Toy-Sets-Recalled-Due-to-Risk-of-Serious-Injury-or-Death-from-Choking-Violate-Mandatory-Standard-for-Toys-Sold-on-Amazon-by-Chillife-Official",
+   "kind": "链接写法不统一（已统一）",
+   "recall_date": "2026-08-27",
+   "recall_id": 10960,
+   "recall_number": "26-727",
+   "url": "https://www.cpsc.gov/Recalls/2026/Montessori-Baby-Toy-Sets-Recalled-Due-to-Risk-of-Serious-Injury-or-Death-from-Choking-Violate-Mandatory-Standard-for-Toys-Sold-on-Amazon-by-Chillife-Official"
+  },
+  {
+   "detail": "no-www；原始链接：https://cpsc.gov/Recalls/2026/HABA-USA-Recalls-Rainbow-Rattle-Grasping-and-Teething-Toys-Due-to-Risk-of-Serious-Injury-or-Death-from-Choking-and-Ingestion-Hazards",
+   "kind": "链接写法不统一（已统一）",
+   "recall_date": "2026-08-27",
+   "recall_id": 10961,
+   "recall_number": "26-719",
+   "url": "https://www.cpsc.gov/Recalls/2026/HABA-USA-Recalls-Rainbow-Rattle-Grasping-and-Teething-Toys-Due-to-Risk-of-Serious-Injury-or-Death-from-Choking-and-Ingestion-Hazards"
+  },
+  {
+   "detail": "no-www；原始链接：https://cpsc.gov/Recalls/2026/SHEIN-Distribution-Corporation-Recalls-Spiral-Toys-Due-to-Risk-of-Serious-Injury-or-Death-from-Choking-Hazard-Violate-Small-Ball-Ban",
+   "kind": "链接写法不统一（已统一）",
+   "recall_date": "2026-09-03",
+   "recall_id": 10938,
+   "recall_number": "26-732",
+   "url": "https://www.cpsc.gov/Recalls/2026/SHEIN-Distribution-Corporation-Recalls-Spiral-Toys-Due-to-Risk-of-Serious-Injury-or-Death-from-Choking-Hazard-Violate-Small-Ball-Ban"
+  },
+  {
+   "detail": "no-www；原始链接：https://cpsc.gov/Recalls/2026/Truststone-Group-Recalls-XO-Poppy-Power-Trip-Magnetic-Wireless-Power-Banks-Due-to-Fire-and-Burn-Hazards-Sold-Exclusively-at-TJX-and-Marshalls-Stores",
+   "kind": "链接写法不统一（已统一）",
+   "recall_date": "2026-09-03",
+   "recall_id": 10939,
+   "recall_number": "26-740",
+   "url": "https://www.cpsc.gov/Recalls/2026/Truststone-Group-Recalls-XO-Poppy-Power-Trip-Magnetic-Wireless-Power-Banks-Due-to-Fire-and-Burn-Hazards-Sold-Exclusively-at-TJX-and-Marshalls-Stores"
+  },
+  {
+   "detail": "no-www；原始链接：https://cpsc.gov/Recalls/2026/Clorox-Puerto-Rico-Recalls-6-Million-Scented-Mistolin-and-Lestoil-Multi-Purpose-Cleaners-Due-to-Risk-of-Exposure-to-Bacteria",
+   "kind": "链接写法不统一（已统一）",
+   "recall_date": "2026-09-03",
+   "recall_id": 10940,
+   "recall_number": "26-741",
+   "url": "https://www.cpsc.gov/Recalls/2026/Clorox-Puerto-Rico-Recalls-6-Million-Scented-Mistolin-and-Lestoil-Multi-Purpose-Cleaners-Due-to-Risk-of-Exposure-to-Bacteria"
+  },
+  {
+   "detail": "no-www；原始链接：https://cpsc.gov/Recalls/2026/Nanjing-Wu-Hai-Smart-Home-Appliance-Store-Recalls-Alanca-6-Drawer-Dressers-Due-to-Risk-of-Serious-Injury-or-Death-from-Tip-Over-and-Entrapment-Hazards-Violate-Mandatory-Standard-for-Clothing-Storage-Units",
+   "kind": "链接写法不统一（已统一）",
+   "recall_date": "2026-09-03",
+   "recall_id": 10941,
+   "recall_number": "26-730",
+   "url": "https://www.cpsc.gov/Recalls/2026/Nanjing-Wu-Hai-Smart-Home-Appliance-Store-Recalls-Alanca-6-Drawer-Dressers-Due-to-Risk-of-Serious-Injury-or-Death-from-Tip-Over-and-Entrapment-Hazards-Violate-Mandatory-Standard-for-Clothing-Storage-Units"
+  },
+  {
+   "detail": "no-www；原始链接：https://cpsc.gov/Recalls/2026/Gizoon-Direct-Recalls-Six-Drawer-Double-Dressers-Due-to-Risk-of-Serious-Injury-or-Death-from-Tip-Over-and-Entrapment-Hazards-Violates-Mandatory-Standard-for-Clothing-Storage-Units",
+   "kind": "链接写法不统一（已统一）",
+   "recall_date": "2026-09-03",
+   "recall_id": 10942,
+   "recall_number": "26-736",
+   "url": "https://www.cpsc.gov/Recalls/2026/Gizoon-Direct-Recalls-Six-Drawer-Double-Dressers-Due-to-Risk-of-Serious-Injury-or-Death-from-Tip-Over-and-Entrapment-Hazards-Violates-Mandatory-Standard-for-Clothing-Storage-Units"
+  },
+  {
+   "detail": "no-www；原始链接：https://cpsc.gov/Recalls/2026/Skip-Hop-Recalls-Baby-Sesame-Street-Elmo-Silicone-Teethers-Due-to-Risk-of-Serious-Injury-or-Death-from-Choking-Hazard",
+   "kind": "链接写法不统一（已统一）",
+   "recall_date": "2026-09-03",
+   "recall_id": 10943,
+   "recall_number": "26-739",
+   "url": "https://www.cpsc.gov/Recalls/2026/Skip-Hop-Recalls-Baby-Sesame-Street-Elmo-Silicone-Teethers-Due-to-Risk-of-Serious-Injury-or-Death-from-Choking-Hazard"
+  },
+  {
+   "detail": "no-www；原始链接：https://cpsc.gov/Recalls/2026/Branch-Recalls-Ergonomic-Chairs-Due-to-Fall-Hazard",
+   "kind": "链接写法不统一（已统一）",
+   "recall_date": "2026-09-03",
+   "recall_id": 10944,
+   "recall_number": "26-735",
+   "url": "https://www.cpsc.gov/Recalls/2026/Branch-Recalls-Ergonomic-Chairs-Due-to-Fall-Hazard"
+  },
+  {
+   "detail": "no-www；原始链接：https://cpsc.gov/Recalls/2026/GIHNJSI-Squeezy-Dumplings-Toys-Recalled-Due-to-Serious-Ingestion-Choking-and-Obstruction-Hazards-Sold-on-Amazon-by-Chenyuanhui",
+   "kind": "链接写法不统一（已统一）",
+   "recall_date": "2026-09-03",
+   "recall_id": 10945,
+   "recall_number": "26-738",
+   "url": "https://www.cpsc.gov/Recalls/2026/GIHNJSI-Squeezy-Dumplings-Toys-Recalled-Due-to-Serious-Ingestion-Choking-and-Obstruction-Hazards-Sold-on-Amazon-by-Chenyuanhui"
+  },
+  {
+   "detail": "no-www；原始链接：https://cpsc.gov/Recalls/2026/MONDRAKER-USA-Recalls-Mountain-Bicycles-Equipped-with-ONOFF-S9-Carbon-MTB-Handlebars-Due-to-Risk-of-Serious-Injury-or-Death-from-Fall-Hazard",
+   "kind": "链接写法不统一（已统一）",
+   "recall_date": "2026-09-03",
+   "recall_id": 10946,
+   "recall_number": "26-746",
+   "url": "https://www.cpsc.gov/Recalls/2026/MONDRAKER-USA-Recalls-Mountain-Bicycles-Equipped-with-ONOFF-S9-Carbon-MTB-Handlebars-Due-to-Risk-of-Serious-Injury-or-Death-from-Fall-Hazard"
+  },
+  {
+   "detail": "no-www；原始链接：https://cpsc.gov/Recalls/2026/Daikin-Comfort-Technologies-Manufacturing-Recalls-Amana-Through-The-Wall-Air-Conditioners-and-Heat-Pumps-Due-to-Risk-of-Serious-Injury-from-Fire",
+   "kind": "链接写法不统一（已统一）",
+   "recall_date": "2026-09-03",
+   "recall_id": 10947,
+   "recall_number": "26-734",
+   "url": "https://www.cpsc.gov/Recalls/2026/Daikin-Comfort-Technologies-Manufacturing-Recalls-Amana-Through-The-Wall-Air-Conditioners-and-Heat-Pumps-Due-to-Risk-of-Serious-Injury-from-Fire"
+  },
+  {
+   "detail": "no-www；原始链接：https://cpsc.gov/Recalls/2026/Audio-Partnership-Recalls-Cambridge-Audio-Yoyo-M-Portable-Bluetooth-Speakers-Due-to-Fire-Hazard",
+   "kind": "链接写法不统一（已统一）",
+   "recall_date": "2026-09-03",
+   "recall_id": 10948,
+   "recall_number": "26-731",
+   "url": "https://www.cpsc.gov/Recalls/2026/Audio-Partnership-Recalls-Cambridge-Audio-Yoyo-M-Portable-Bluetooth-Speakers-Due-to-Fire-Hazard"
+  },
+  {
+   "detail": "no-www；原始链接：https://cpsc.gov/Recalls/2026/Adult-Portable-Bed-Rails-Recalled-Due-to-Risk-of-Serious-Injury-or-Death-from-Entrapment-and-Asphyxiation-Violate-Mandatory-Standard-for-Adult-Portable-Bed-Rails-Sold-on-Amazon-by-Loyoda-Direct-and-Loyoda",
+   "kind": "链接写法不统一（已统一）",
+   "recall_date": "2026-09-03",
+   "recall_id": 10949,
+   "recall_number": "26-733",
+   "url": "https://www.cpsc.gov/Recalls/2026/Adult-Portable-Bed-Rails-Recalled-Due-to-Risk-of-Serious-Injury-or-Death-from-Entrapment-and-Asphyxiation-Violate-Mandatory-Standard-for-Adult-Portable-Bed-Rails-Sold-on-Amazon-by-Loyoda-Direct-and-Loyoda"
+  },
+  {
+   "detail": "no-www；原始链接：https://cpsc.gov/Recalls/2026/OKK-Trading-Recalls-Rainbow-Mystery-Squishy-Bun-Toys-Due-to-Risk-of-Serious-Injury-or-Death-from-Water-Bead-Ingestion-Violate-Mandatory-Standard-for-Toys",
+   "kind": "链接写法不统一（已统一）",
+   "recall_date": "2026-09-03",
+   "recall_id": 10950,
+   "recall_number": "26-737",
+   "url": "https://www.cpsc.gov/Recalls/2026/OKK-Trading-Recalls-Rainbow-Mystery-Squishy-Bun-Toys-Due-to-Risk-of-Serious-Injury-or-Death-from-Water-Bead-Ingestion-Violate-Mandatory-Standard-for-Toys"
+  },
+  {
+   "detail": "no-www；原始链接：https://cpsc.gov/Recalls/2026/Ricky-Joy-Recalls-More-Than-2-3-Million-Sour-Crush-Candy-Bottles-Due-to-Risk-of-Serious-Injury-or-Death-from-Choking-Hazard",
+   "kind": "链接写法不统一（已统一）",
+   "recall_date": "2026-09-10",
+   "recall_id": 10962,
+   "recall_number": "26-748",
+   "url": "https://www.cpsc.gov/Recalls/2026/Ricky-Joy-Recalls-More-Than-2-3-Million-Sour-Crush-Candy-Bottles-Due-to-Risk-of-Serious-Injury-or-Death-from-Choking-Hazard"
+  },
+  {
+   "detail": "no-www；原始链接：https://cpsc.gov/Recalls/2026/Prepared-Hero-Recalls-Fire-Spray-Canisters-Due-to-Risk-of-Serious-Injury-or-Death-from-Fire-and-Burn-Hazards",
+   "kind": "链接写法不统一（已统一）",
+   "recall_date": "2026-09-10",
+   "recall_id": 10963,
+   "recall_number": "26-755",
+   "url": "https://www.cpsc.gov/Recalls/2026/Prepared-Hero-Recalls-Fire-Spray-Canisters-Due-to-Risk-of-Serious-Injury-or-Death-from-Fire-and-Burn-Hazards"
+  },
+  {
+   "detail": "no-www；原始链接：https://cpsc.gov/Recalls/2026/Cade-California-Electronic-Recalls-Finger-Light-Toys-Due-to-Risk-of-Serious-Injury-or-Death-from-Battery-Ingestion-Violate-Mandatory-Standard-for-Toys",
+   "kind": "链接写法不统一（已统一）",
+   "recall_date": "2026-09-10",
+   "recall_id": 10964,
+   "recall_number": "26-761",
+   "url": "https://www.cpsc.gov/Recalls/2026/Cade-California-Electronic-Recalls-Finger-Light-Toys-Due-to-Risk-of-Serious-Injury-or-Death-from-Battery-Ingestion-Violate-Mandatory-Standard-for-Toys"
+  },
+  {
+   "detail": "no-www；原始链接：https://cpsc.gov/Recalls/2026/SQT-Recalls-Lontcs-Busy-Boards-Due-to-Risk-of-Serious-Injury-from-Lead-Poisoning-Violate-Federal-Lead-Paint-Ban",
+   "kind": "链接写法不统一（已统一）",
+   "recall_date": "2026-09-10",
+   "recall_id": 10965,
+   "recall_number": "26-753",
+   "url": "https://www.cpsc.gov/Recalls/2026/SQT-Recalls-Lontcs-Busy-Boards-Due-to-Risk-of-Serious-Injury-from-Lead-Poisoning-Violate-Federal-Lead-Paint-Ban"
+  },
+  {
+   "detail": "no-www；原始链接：https://cpsc.gov/Recalls/2026/Triumph-Motorcycles-Recalls-Closed-Course-Competition-Motorcycles-Due-to-Risk-of-Serious-Injury-or-Death-from-Crash-Hazard",
+   "kind": "链接写法不统一（已统一）",
+   "recall_date": "2026-09-10",
+   "recall_id": 10966,
+   "recall_number": "26-763",
+   "url": "https://www.cpsc.gov/Recalls/2026/Triumph-Motorcycles-Recalls-Closed-Course-Competition-Motorcycles-Due-to-Risk-of-Serious-Injury-or-Death-from-Crash-Hazard"
+  },
+  {
+   "detail": "no-www；原始链接：https://cpsc.gov/Recalls/2026/Guang-Zhou-Recalls-Wantefully-Hair-Dryer-Brushes-Due-to-Risk-of-Serious-Injury-or-Death-from-Electrocution-Shock-and-Burn-Hazards-Violate-Federal-Regulations",
+   "kind": "链接写法不统一（已统一）",
+   "recall_date": "2026-09-10",
+   "recall_id": 10967,
+   "recall_number": "26-754",
+   "url": "https://www.cpsc.gov/Recalls/2026/Guang-Zhou-Recalls-Wantefully-Hair-Dryer-Brushes-Due-to-Risk-of-Serious-Injury-or-Death-from-Electrocution-Shock-and-Burn-Hazards-Violate-Federal-Regulations"
+  },
+  {
+   "detail": "no-www；原始链接：https://cpsc.gov/Recalls/2026/Dual-Fuel-Ranges-Recalled-Due-to-Risk-of-Serious-Injury-or-Death-from-Fire-or-Explosion-Hazards-Manufactured-by-AGA-Rangemaster",
+   "kind": "链接写法不统一（已统一）",
+   "recall_date": "2026-09-10",
+   "recall_id": 10968,
+   "recall_number": "26-756",
+   "url": "https://www.cpsc.gov/Recalls/2026/Dual-Fuel-Ranges-Recalled-Due-to-Risk-of-Serious-Injury-or-Death-from-Fire-or-Explosion-Hazards-Manufactured-by-AGA-Rangemaster"
+  },
+  {
+   "detail": "no-www；原始链接：https://cpsc.gov/Recalls/2026/Victgoal-Recalls-Bicycle-Helmets-Due-to-Risk-of-Serious-Injury-or-Death-from-Head-Injury-Violate-Mandatory-Standard-for-Bicycle-Helmets",
+   "kind": "链接写法不统一（已统一）",
+   "recall_date": "2026-09-10",
+   "recall_id": 10969,
+   "recall_number": "26-749",
+   "url": "https://www.cpsc.gov/Recalls/2026/Victgoal-Recalls-Bicycle-Helmets-Due-to-Risk-of-Serious-Injury-or-Death-from-Head-Injury-Violate-Mandatory-Standard-for-Bicycle-Helmets"
+  },
+  {
+   "detail": "no-www；原始链接：https://cpsc.gov/Recalls/2026/ZMC-Group-Expands-Recall-of-Light-Up-Childrens-Toys-Due-to-Risk-of-Serious-Injury-or-Death-from-Battery-Ingestion-Violate-Mandatory-Standard-for-Toys",
+   "kind": "链接写法不统一（已统一）",
+   "recall_date": "2026-09-10",
+   "recall_id": 10970,
+   "recall_number": "26-766",
+   "url": "https://www.cpsc.gov/Recalls/2026/ZMC-Group-Expands-Recall-of-Light-Up-Childrens-Toys-Due-to-Risk-of-Serious-Injury-or-Death-from-Battery-Ingestion-Violate-Mandatory-Standard-for-Toys"
+  },
+  {
+   "detail": "no-www；原始链接：https://cpsc.gov/Recalls/2026/Junkins-Recalls-DHASUWT-Hair-Dryer-Brushes-Due-to-Risk-of-Serious-Injury-or-Death-from-Electrocution-and-Shock-Hazards-Violate-Federal-Regulations-Smoking-and-Fire-Hazards",
+   "kind": "链接写法不统一（已统一）",
+   "recall_date": "2026-09-10",
+   "recall_id": 10971,
+   "recall_number": "26-750",
+   "url": "https://www.cpsc.gov/Recalls/2026/Junkins-Recalls-DHASUWT-Hair-Dryer-Brushes-Due-to-Risk-of-Serious-Injury-or-Death-from-Electrocution-and-Shock-Hazards-Violate-Federal-Regulations-Smoking-and-Fire-Hazards"
+  },
+  {
+   "detail": "no-www；原始链接：https://cpsc.gov/Recalls/2026/Sweet-Cubby-Recalls-Childrens-Loungewear-Sets-Due-to-Risk-of-Serious-Injury-or-Death-from-Burn-Hazard-Violate-Mandatory-Standard-for-Childrens-Sleepwear",
+   "kind": "链接写法不统一（已统一）",
+   "recall_date": "2026-09-10",
+   "recall_id": 10972,
+   "recall_number": "26-752",
+   "url": "https://www.cpsc.gov/Recalls/2026/Sweet-Cubby-Recalls-Childrens-Loungewear-Sets-Due-to-Risk-of-Serious-Injury-or-Death-from-Burn-Hazard-Violate-Mandatory-Standard-for-Childrens-Sleepwear"
+  },
+  {
+   "detail": "no-www；原始链接：https://cpsc.gov/Recalls/2026/FJTJBSI-Recalls-Six-Drawer-Dressers-Due-to-Risk-of-Serious-Injury-or-Death-from-Tip-Over-and-Entrapment-Hazards-Violate-Mandatory-Standard-for-Clothing-Storage-Units",
+   "kind": "链接写法不统一（已统一）",
+   "recall_date": "2026-09-10",
+   "recall_id": 10973,
+   "recall_number": "26-764",
+   "url": "https://www.cpsc.gov/Recalls/2026/FJTJBSI-Recalls-Six-Drawer-Dressers-Due-to-Risk-of-Serious-Injury-or-Death-from-Tip-Over-and-Entrapment-Hazards-Violate-Mandatory-Standard-for-Clothing-Storage-Units"
+  },
+  {
+   "detail": "no-www；原始链接：https://cpsc.gov/Recalls/2026/Colerinsec-Recalls-Jerify-Magnetic-Stick-Figure-Toy-Sets-Due-to-Risk-of-Serious-Injury-or-Death-from-Magnet-Ingestion-Violate-Mandatory-Standard-for-Toys",
+   "kind": "链接写法不统一（已统一）",
+   "recall_date": "2026-09-17",
+   "recall_id": 10974,
+   "recall_number": "26-774",
+   "url": "https://www.cpsc.gov/Recalls/2026/Colerinsec-Recalls-Jerify-Magnetic-Stick-Figure-Toy-Sets-Due-to-Risk-of-Serious-Injury-or-Death-from-Magnet-Ingestion-Violate-Mandatory-Standard-for-Toys"
+  },
+  {
+   "detail": "no-www；原始链接：https://cpsc.gov/Recalls/2026/JKMAX-Recalls-Heated-Blankets-and-Heating-Pads-Due-to-Fire-and-Burn-Hazards",
+   "kind": "链接写法不统一（已统一）",
+   "recall_date": "2026-09-17",
+   "recall_id": 10975,
+   "recall_number": "26-778",
+   "url": "https://www.cpsc.gov/Recalls/2026/JKMAX-Recalls-Heated-Blankets-and-Heating-Pads-Due-to-Fire-and-Burn-Hazards"
+  },
+  {
+   "detail": "no-www；原始链接：https://cpsc.gov/Recalls/2026/Melissa-and-Doug-Recalls-Fire-Truck-Activity-Board-Toys-Due-to-Risk-of-Serious-Injury-from-Choking-Hazard-Sold-Exclusively-at-Target",
+   "kind": "链接写法不统一（已统一）",
+   "recall_date": "2026-09-17",
+   "recall_id": 10976,
+   "recall_number": "26-780",
+   "url": "https://www.cpsc.gov/Recalls/2026/Melissa-and-Doug-Recalls-Fire-Truck-Activity-Board-Toys-Due-to-Risk-of-Serious-Injury-from-Choking-Hazard-Sold-Exclusively-at-Target"
+  },
+  {
+   "detail": "no-www；原始链接：https://cpsc.gov/Recalls/2026/SHEIN-Distribution-Corporation-Recalls-Pull-and-Chew-Montessori-Teething-Toys-Due-to-Risk-of-Serious-Injury-or-Death-from-Choking-Hazard-Violate-Mandatory-Standard-for-Toys",
+   "kind": "链接写法不统一（已统一）",
+   "recall_date": "2026-09-17",
+   "recall_id": 10977,
+   "recall_number": "26-782",
+   "url": "https://www.cpsc.gov/Recalls/2026/SHEIN-Distribution-Corporation-Recalls-Pull-and-Chew-Montessori-Teething-Toys-Due-to-Risk-of-Serious-Injury-or-Death-from-Choking-Hazard-Violate-Mandatory-Standard-for-Toys"
+  },
+  {
+   "detail": "no-www；原始链接：https://cpsc.gov/Recalls/2026/Tongyang-Cycling-Recalls-Basecamp-Bicycle-Helmets-Due-to-Risk-of-Serious-Injury-or-Death-from-Head-Injury-Violate-Mandatory-Standard-for-Bicycle-Helmets",
+   "kind": "链接写法不统一（已统一）",
+   "recall_date": "2026-09-17",
+   "recall_id": 10978,
+   "recall_number": "26-785",
+   "url": "https://www.cpsc.gov/Recalls/2026/Tongyang-Cycling-Recalls-Basecamp-Bicycle-Helmets-Due-to-Risk-of-Serious-Injury-or-Death-from-Head-Injury-Violate-Mandatory-Standard-for-Bicycle-Helmets"
+  },
+  {
+   "detail": "no-www；原始链接：https://cpsc.gov/Recalls/2026/Sauna360-Expands-Recall-of-Tylo-Halmstad-and-Kiruna-Hybrid-Saunas-Due-to-Fall-Hazard-New-Remedy-Provided",
+   "kind": "链接写法不统一（已统一）",
+   "recall_date": "2026-09-17",
+   "recall_id": 10979,
+   "recall_number": "26-783",
+   "url": "https://www.cpsc.gov/Recalls/2026/Sauna360-Expands-Recall-of-Tylo-Halmstad-and-Kiruna-Hybrid-Saunas-Due-to-Fall-Hazard-New-Remedy-Provided"
+  },
+  {
+   "detail": "no-www；原始链接：https://cpsc.gov/Recalls/2026/Toyworld168-Recalls-Rainbow-Mystery-Squishy-Bun-Toys-Due-to-Risk-of-Serious-Injury-or-Death-from-Water-Bead-Ingestion-Violate-Mandatory-Standard-for-Toys",
+   "kind": "链接写法不统一（已统一）",
+   "recall_date": "2026-09-17",
+   "recall_id": 10980,
+   "recall_number": "26-786",
+   "url": "https://www.cpsc.gov/Recalls/2026/Toyworld168-Recalls-Rainbow-Mystery-Squishy-Bun-Toys-Due-to-Risk-of-Serious-Injury-or-Death-from-Water-Bead-Ingestion-Violate-Mandatory-Standard-for-Toys"
+  },
+  {
+   "detail": "no-www；原始链接：https://cpsc.gov/Recalls/2026/Regfear-Recalls-BedsPick-Mattresses-Due-to-Risk-of-Serious-Injury-or-Death-from-Fire-Violate-Mandatory-Flammability-Standard-for-Mattresses",
+   "kind": "链接写法不统一（已统一）",
+   "recall_date": "2026-09-17",
+   "recall_id": 10981,
+   "recall_number": "26-781",
+   "url": "https://www.cpsc.gov/Recalls/2026/Regfear-Recalls-BedsPick-Mattresses-Due-to-Risk-of-Serious-Injury-or-Death-from-Fire-Violate-Mandatory-Flammability-Standard-for-Mattresses"
+  },
+  {
+   "detail": "no-www；原始链接：https://cpsc.gov/Recalls/2026/Esjay-US-Recalls-Toddler-Busy-Board-Montessori-Toys-Due-to-Risk-of-Serious-Injury-or-Death-from-Choking-Violates-Small-Parts-Ban",
+   "kind": "链接写法不统一（已统一）",
+   "recall_date": "2026-09-17",
+   "recall_id": 10982,
+   "recall_number": "26-775",
+   "url": "https://www.cpsc.gov/Recalls/2026/Esjay-US-Recalls-Toddler-Busy-Board-Montessori-Toys-Due-to-Risk-of-Serious-Injury-or-Death-from-Choking-Violates-Small-Parts-Ban"
+  },
+  {
+   "detail": "no-www；原始链接：https://cpsc.gov/Recalls/2026/LANCHEZ-Pressure-Washers-Recalled-Due-to-Serious-Risk-of-Injury-or-Death-from-Shock-and-Electrocution-Hazards",
+   "kind": "链接写法不统一（已统一）",
+   "recall_date": "2026-09-17",
+   "recall_id": 10983,
+   "recall_number": "26-779",
+   "url": "https://www.cpsc.gov/Recalls/2026/LANCHEZ-Pressure-Washers-Recalled-Due-to-Serious-Risk-of-Injury-or-Death-from-Shock-and-Electrocution-Hazards"
+  },
+  {
+   "detail": "no-www；原始链接：https://cpsc.gov/Recalls/2026/Sauna360-Recalls-Infrared-Saunas-Hybrid-Infrared-Saunas-and-Infrared-Kits-Due-to-Risk-of-Serious-Injury-or-Death-from-Fire-and-Burn-Hazards",
+   "kind": "链接写法不统一（已统一）",
+   "recall_date": "2026-09-17",
+   "recall_id": 10984,
+   "recall_number": "26-784",
+   "url": "https://www.cpsc.gov/Recalls/2026/Sauna360-Recalls-Infrared-Saunas-Hybrid-Infrared-Saunas-and-Infrared-Kits-Due-to-Risk-of-Serious-Injury-or-Death-from-Fire-and-Burn-Hazards"
+  },
+  {
+   "detail": "no-www；原始链接：https://cpsc.gov/Recalls/2026/Friedrich-Air-Conditioning-Recalls-K%C3%9CHL-Window-Air-Conditioners-Due-to-Risk-of-Serious-Injury-or-Death-from-Fire-and-Burn-Hazards",
+   "kind": "链接写法不统一（已统一）",
+   "recall_date": "2026-09-17",
+   "recall_id": 10985,
+   "recall_number": "26-776",
+   "url": "https://www.cpsc.gov/Recalls/2026/Friedrich-Air-Conditioning-Recalls-K%C3%9CHL-Window-Air-Conditioners-Due-to-Risk-of-Serious-Injury-or-Death-from-Fire-and-Burn-Hazards"
+  },
+  {
+   "detail": "no-www；原始链接：https://cpsc.gov/Recalls/2026/Char-Broil-Recalls-Bistro-Pro-Electric-Grills-Due-to-Risk-of-Electric-Shock",
+   "kind": "链接写法不统一（已统一）",
+   "recall_date": "2026-09-17",
+   "recall_id": 10986,
+   "recall_number": "26-773",
+   "url": "https://www.cpsc.gov/Recalls/2026/Char-Broil-Recalls-Bistro-Pro-Electric-Grills-Due-to-Risk-of-Electric-Shock"
+  },
+  {
+   "detail": "no-www；原始链接：https://cpsc.gov/Recalls/2026/Hayward-Industries-Recalls-Universal-Pool-Heaters-Due-to-Risk-of-Serious-Injury-or-Death-from-Carbon-Monoxide-Poisoning-Hazard-0",
+   "kind": "链接写法不统一（已统一）",
+   "recall_date": "2026-09-17",
+   "recall_id": 10987,
+   "recall_number": "26-777",
+   "url": "https://www.cpsc.gov/Recalls/2026/Hayward-Industries-Recalls-Universal-Pool-Heaters-Due-to-Risk-of-Serious-Injury-or-Death-from-Carbon-Monoxide-Poisoning-Hazard-0"
+  },
+  {
+   "detail": "no-www；原始链接：https://cpsc.gov/Recalls/2026/ZCK01-Recalls-Kesyup-Mattresses-Due-to-Risk-of-Serious-Injury-or-Death-from-Fire-Hazard-Violate-Mandatory-Standard-for-Mattress-Flammability",
+   "kind": "链接写法不统一（已统一）",
+   "recall_date": "2026-09-24",
+   "recall_id": 10991,
+   "recall_number": "26-788",
+   "url": "https://www.cpsc.gov/Recalls/2026/ZCK01-Recalls-Kesyup-Mattresses-Due-to-Risk-of-Serious-Injury-or-Death-from-Fire-Hazard-Violate-Mandatory-Standard-for-Mattress-Flammability"
+  },
+  {
+   "detail": "no-www；原始链接：https://cpsc.gov/Recalls/2026/5Color-Recalls-Childrens-Bicycle-Helmet-and-Pads-Sets-Due-to-Risk-of-Serious-Injury-or-Death-from-Head-Injury-Violate-Mandatory-Standard-for-Bicycle-Helmets",
+   "kind": "链接写法不统一（已统一）",
+   "recall_date": "2026-09-24",
+   "recall_id": 10992,
+   "recall_number": "26-789",
+   "url": "https://www.cpsc.gov/Recalls/2026/5Color-Recalls-Childrens-Bicycle-Helmet-and-Pads-Sets-Due-to-Risk-of-Serious-Injury-or-Death-from-Head-Injury-Violate-Mandatory-Standard-for-Bicycle-Helmets"
+  },
+  {
+   "detail": "no-www；原始链接：https://cpsc.gov/Recalls/2026/Style-Homeware-Recalls-Emerspring-Mattresses-Due-to-Risk-of-Serious-Injury-or-Death-from-Fire-Hazard-Violate-Mandatory-Standard-for-Mattress-Flammability",
+   "kind": "链接写法不统一（已统一）",
+   "recall_date": "2026-09-24",
+   "recall_id": 10993,
+   "recall_number": "26-796",
+   "url": "https://www.cpsc.gov/Recalls/2026/Style-Homeware-Recalls-Emerspring-Mattresses-Due-to-Risk-of-Serious-Injury-or-Death-from-Fire-Hazard-Violate-Mandatory-Standard-for-Mattress-Flammability"
+  },
+  {
+   "detail": "no-www；原始链接：https://cpsc.gov/Recalls/2026/Xinan-Home-Recalls-WinxMatrs-Mattresses-Due-to-Risk-of-Serious-Injury-or-Death-from-Fire-Hazard-Violate-Mandatory-Standard-for-Mattress-Flammability",
+   "kind": "链接写法不统一（已统一）",
+   "recall_date": "2026-09-24",
+   "recall_id": 10994,
+   "recall_number": "26-793",
+   "url": "https://www.cpsc.gov/Recalls/2026/Xinan-Home-Recalls-WinxMatrs-Mattresses-Due-to-Risk-of-Serious-Injury-or-Death-from-Fire-Hazard-Violate-Mandatory-Standard-for-Mattress-Flammability"
+  },
+  {
+   "detail": "no-www；原始链接：https://cpsc.gov/Recalls/2026/INMO-International-Technology-Limited-Recalls-INMO-Air3-Smart-Glasses-Due-to-Risk-of-Serious-Injury-or-Death-from-Burn-Hazard",
+   "kind": "链接写法不统一（已统一）",
+   "recall_date": "2026-09-24",
+   "recall_id": 10995,
+   "recall_number": "26-797",
+   "url": "https://www.cpsc.gov/Recalls/2026/INMO-International-Technology-Limited-Recalls-INMO-Air3-Smart-Glasses-Due-to-Risk-of-Serious-Injury-or-Death-from-Burn-Hazard"
+  },
+  {
+   "detail": "no-www；原始链接：https://cpsc.gov/Recalls/2026/Hyperfuels-Recalls-Methanol-and-Ethanol-Fuel-Containers-Due-to-Risk-of-Serious-Injury-or-Death-from-Child-Poisoning-and-Flame-Jetting-Violates-Multiple-Federal-Safety-Standards",
+   "kind": "链接写法不统一（已统一）",
+   "recall_date": "2026-09-24",
+   "recall_id": 10996,
+   "recall_number": "26-790",
+   "url": "https://www.cpsc.gov/Recalls/2026/Hyperfuels-Recalls-Methanol-and-Ethanol-Fuel-Containers-Due-to-Risk-of-Serious-Injury-or-Death-from-Child-Poisoning-and-Flame-Jetting-Violates-Multiple-Federal-Safety-Standards"
+  },
+  {
+   "detail": "no-www；原始链接：https://cpsc.gov/Recalls/2026/The-Blue-Cactus-Company-Reclining-Chair-Battery-Packs-Recalled-Due-to-Fire-and-Burn-Hazards-Sold-on-Amazon",
+   "kind": "链接写法不统一（已统一）",
+   "recall_date": "2026-09-24",
+   "recall_id": 10997,
+   "recall_number": "26-791",
+   "url": "https://www.cpsc.gov/Recalls/2026/The-Blue-Cactus-Company-Reclining-Chair-Battery-Packs-Recalled-Due-to-Fire-and-Burn-Hazards-Sold-on-Amazon"
+  },
+  {
+   "detail": "no-www；原始链接：https://cpsc.gov/Recalls/2026/Yuyitop-Recalls-Aitjunz-8-Drawer-Dressers-Due-to-Risk-of-Serious-Injury-or-Death-from-Tip-Over-and-Entrapment-Hazards-Violate-Mandatory-Standard-for-Clothing-Storage-Units",
+   "kind": "链接写法不统一（已统一）",
+   "recall_date": "2026-09-24",
+   "recall_id": 10998,
+   "recall_number": "26-794",
+   "url": "https://www.cpsc.gov/Recalls/2026/Yuyitop-Recalls-Aitjunz-8-Drawer-Dressers-Due-to-Risk-of-Serious-Injury-or-Death-from-Tip-Over-and-Entrapment-Hazards-Violate-Mandatory-Standard-for-Clothing-Storage-Units"
+  },
+  {
+   "detail": "no-www；原始链接：https://cpsc.gov/Recalls/2026/ABC-Trading-Recalls-Light-Up-Childrens-Toys-Due-to-Risk-of-Serious-Injury-or-Death-from-Battery-Ingestion-Violate-Mandatory-Standard-for-Toys",
+   "kind": "链接写法不统一（已统一）",
+   "recall_date": "2026-09-24",
+   "recall_id": 10999,
+   "recall_number": "26-799",
+   "url": "https://www.cpsc.gov/Recalls/2026/ABC-Trading-Recalls-Light-Up-Childrens-Toys-Due-to-Risk-of-Serious-Injury-or-Death-from-Battery-Ingestion-Violate-Mandatory-Standard-for-Toys"
+  },
+  {
+   "detail": "no-www；原始链接：https://cpsc.gov/Recalls/2026/NEWDERY-Power-Banks-Recalled-Due-to-Fire-and-Burn-Hazards-Risk-of-Serious-Injury-Sold-on-Amazon",
+   "kind": "链接写法不统一（已统一）",
+   "recall_date": "2026-09-24",
+   "recall_id": 11000,
+   "recall_number": "26-792",
+   "url": "https://www.cpsc.gov/Recalls/2026/NEWDERY-Power-Banks-Recalled-Due-to-Fire-and-Burn-Hazards-Risk-of-Serious-Injury-Sold-on-Amazon"
+  },
+  {
+   "detail": "no-www；原始链接：https://cpsc.gov/Recalls/2026/Love-To-Dream-Recalls-Portable-Sleep-Machines-Due-to-Risk-of-Injury-from-Fire-and-Burn-Hazards",
+   "kind": "链接写法不统一（已统一）",
+   "recall_date": "2026-09-24",
+   "recall_id": 11001,
+   "recall_number": "26-798",
+   "url": "https://www.cpsc.gov/Recalls/2026/Love-To-Dream-Recalls-Portable-Sleep-Machines-Due-to-Risk-of-Injury-from-Fire-and-Burn-Hazards"
+  },
+  {
+   "detail": "no-www；原始链接：https://cpsc.gov/Recalls/2027/Designs-Direct-Recalls-Cupcakes-and-Cashmere-Brand-Three-Light-Floor-Lamps-Due-to-Risk-of-Serious-Injury-from-Fire-and-Burn-Hazards",
+   "kind": "链接写法不统一（已统一）",
+   "recall_date": "2026-10-01",
+   "recall_id": 11005,
+   "recall_number": "27-007",
+   "url": "https://www.cpsc.gov/Recalls/2027/Designs-Direct-Recalls-Cupcakes-and-Cashmere-Brand-Three-Light-Floor-Lamps-Due-to-Risk-of-Serious-Injury-from-Fire-and-Burn-Hazards"
+  },
+  {
+   "detail": "no-www；原始链接：https://cpsc.gov/Recalls/2027/GBYMIUY-Recalls-Magnetic-Stick-Figure-Toy-Sets-Due-to-Risk-of-Serious-Injury-or-Death-from-Magnet-Ingestion-Violate-Mandatory-Standard-for-Toys",
+   "kind": "链接写法不统一（已统一）",
+   "recall_date": "2026-10-01",
+   "recall_id": 11006,
+   "recall_number": "27-008",
+   "url": "https://www.cpsc.gov/Recalls/2027/GBYMIUY-Recalls-Magnetic-Stick-Figure-Toy-Sets-Due-to-Risk-of-Serious-Injury-or-Death-from-Magnet-Ingestion-Violate-Mandatory-Standard-for-Toys"
+  },
+  {
+   "detail": "no-www；原始链接：https://cpsc.gov/Recalls/2027/Agrish-Reannounces-and-Expands-Recall-of-Adult-Portable-Bed-Rails-Due-to-Risk-of-Serious-Injury-or-Death-from-Entrapment-and-Asphyxiation-Violate-Mandatory-Standard-for-Adult-Portable-Bed-Rails-Additional-Units-Added",
+   "kind": "链接写法不统一（已统一）",
+   "recall_date": "2026-10-01",
+   "recall_id": 11008,
+   "recall_number": "27-014",
+   "url": "https://www.cpsc.gov/Recalls/2027/Agrish-Reannounces-and-Expands-Recall-of-Adult-Portable-Bed-Rails-Due-to-Risk-of-Serious-Injury-or-Death-from-Entrapment-and-Asphyxiation-Violate-Mandatory-Standard-for-Adult-Portable-Bed-Rails-Additional-Units-Added"
+  },
+  {
+   "detail": "no-www；原始链接：https://cpsc.gov/Recalls/2027/LLK-Trading-Recalls-Mochi-Malrang-Mystery-Dumpling-Toys-Due-to-Risk-of-Serious-Injury-or-Death-from-Water-Bead-Ingestion-Violate-Mandatory-Standard-for-Toys",
+   "kind": "链接写法不统一（已统一）",
+   "recall_date": "2026-10-01",
+   "recall_id": 11011,
+   "recall_number": "27-006",
+   "url": "https://www.cpsc.gov/Recalls/2027/LLK-Trading-Recalls-Mochi-Malrang-Mystery-Dumpling-Toys-Due-to-Risk-of-Serious-Injury-or-Death-from-Water-Bead-Ingestion-Violate-Mandatory-Standard-for-Toys"
+  },
+  {
+   "detail": "no-www；原始链接：https://cpsc.gov/Recalls/2027/ONTHEWEI-Recalls-Baby-Bath-Seats-Due-to-Risk-of-Serious-Injury-or-Death-to-Children-from-Drowning-Violate-Mandatory-Standard-for-Infant-Bath-Seats",
+   "kind": "链接写法不统一（已统一）",
+   "recall_date": "2026-10-08",
+   "recall_id": 11014,
+   "recall_number": "27-018",
+   "url": "https://www.cpsc.gov/Recalls/2027/ONTHEWEI-Recalls-Baby-Bath-Seats-Due-to-Risk-of-Serious-Injury-or-Death-to-Children-from-Drowning-Violate-Mandatory-Standard-for-Infant-Bath-Seats"
+  },
+  {
+   "detail": "no-www；原始链接：https://cpsc.gov/Recalls/2027/3M-Company-Recalls-ScotchTM-Thermal-Laminators-Due-to-Risk-of-Serious-Injury-or-Death-from-Fire-Hazard",
+   "kind": "链接写法不统一（已统一）",
+   "recall_date": "2026-10-15",
+   "recall_id": 11022,
+   "recall_number": "27-024",
+   "url": "https://www.cpsc.gov/Recalls/2027/3M-Company-Recalls-ScotchTM-Thermal-Laminators-Due-to-Risk-of-Serious-Injury-or-Death-from-Fire-Hazard"
+  },
+  {
+   "detail": "no-www；原始链接：https://cpsc.gov/Recalls/2027/Loving-Thyself-Rocks-Recalls-Crystal-Glass-Cups-Due-to-Risk-of-Serious-Injury-from-Ingestion-and-Laceration-Hazards",
+   "kind": "链接写法不统一（已统一）",
+   "recall_date": "2026-10-15",
+   "recall_id": 11023,
+   "recall_number": "27-026",
+   "url": "https://www.cpsc.gov/Recalls/2027/Loving-Thyself-Rocks-Recalls-Crystal-Glass-Cups-Due-to-Risk-of-Serious-Injury-from-Ingestion-and-Laceration-Hazards"
+  },
+  {
+   "detail": "no-www；原始链接：https://cpsc.gov/Recalls/2027/Papablic-of-USA-Recalls-Convertible-Bedside-Sleepers-Due-to-Risk-of-Serious-Injury-or-Death-from-Entrapment-Suffocation-and-Fall-Hazards-Violate-Mandatory-Standard-for-Play-Yards",
+   "kind": "链接写法不统一（已统一）",
+   "recall_date": "2026-10-15",
+   "recall_id": 11024,
+   "recall_number": "27-027",
+   "url": "https://www.cpsc.gov/Recalls/2027/Papablic-of-USA-Recalls-Convertible-Bedside-Sleepers-Due-to-Risk-of-Serious-Injury-or-Death-from-Entrapment-Suffocation-and-Fall-Hazards-Violate-Mandatory-Standard-for-Play-Yards"
+  },
+  {
+   "detail": "no-www；原始链接：https://cpsc.gov/Recalls/2027/usOpal-Recalls-Xalirium-Portable-Bed-Rails-Due-to-Risk-of-Serious-Injury-or-Death-from-Entrapment-and-Asphyxiation-Violate-Mandatory-Standard-for-Adult-Portable-Bed-Rails",
+   "kind": "链接写法不统一（已统一）",
+   "recall_date": "2026-10-15",
+   "recall_id": 11025,
+   "recall_number": "27-029",
+   "url": "https://www.cpsc.gov/Recalls/2027/usOpal-Recalls-Xalirium-Portable-Bed-Rails-Due-to-Risk-of-Serious-Injury-or-Death-from-Entrapment-and-Asphyxiation-Violate-Mandatory-Standard-for-Adult-Portable-Bed-Rails"
+  },
+  {
+   "detail": "no-www；原始链接：https://cpsc.gov/Recalls/2027/HatsanUSA-Recalls-Blitz-Air-Rifles-Due-to-Risk-of-Serious-Injury-or-Death-from-Projectile-Hazard",
+   "kind": "链接写法不统一（已统一）",
+   "recall_date": "2026-10-15",
+   "recall_id": 11026,
+   "recall_number": "27-025",
+   "url": "https://www.cpsc.gov/Recalls/2027/HatsanUSA-Recalls-Blitz-Air-Rifles-Due-to-Risk-of-Serious-Injury-or-Death-from-Projectile-Hazard"
+  },
+  {
+   "detail": "no-www；原始链接：https://cpsc.gov/Recalls/2027/Primark-Recalls-101-Dalmatians-Faux-Leather-Childrens-Coin-Purses-Due-to-Phthalate-Levels-and-Risk-of-Ingestion",
+   "kind": "链接写法不统一（已统一）",
+   "recall_date": "2026-10-15",
+   "recall_id": 11027,
+   "recall_number": "27-028",
+   "url": "https://www.cpsc.gov/Recalls/2027/Primark-Recalls-101-Dalmatians-Faux-Leather-Childrens-Coin-Purses-Due-to-Phthalate-Levels-and-Risk-of-Ingestion"
+  },
+  {
+   "detail": "no-www；原始链接：https://cpsc.gov/Recalls/2027/Lithonia-Lighting-Recalls-RSX-Luminaires-with-Adjustable-Tilt-Arm-Mountings-Due-to-Risk-of-Serious-Injury-from-Impact-Hazard",
+   "kind": "链接写法不统一（已统一）",
+   "recall_date": "2026-10-22",
+   "recall_id": 11029,
+   "recall_number": "27-041",
+   "url": "https://www.cpsc.gov/Recalls/2027/Lithonia-Lighting-Recalls-RSX-Luminaires-with-Adjustable-Tilt-Arm-Mountings-Due-to-Risk-of-Serious-Injury-from-Impact-Hazard"
+  },
+  {
+   "detail": "no-www；原始链接：https://cpsc.gov/Recalls/2027/Harkla-Recalls-Childrens-Sensory-Swings-Due-to-Risk-of-Serious-Injury-from-Fall-Hazard",
+   "kind": "链接写法不统一（已统一）",
+   "recall_date": "2026-10-29",
+   "recall_id": 11033,
+   "recall_number": "27-060",
+   "url": "https://www.cpsc.gov/Recalls/2027/Harkla-Recalls-Childrens-Sensory-Swings-Due-to-Risk-of-Serious-Injury-from-Fall-Hazard"
+  },
+  {
+   "detail": "no-www；原始链接：https://cpsc.gov/Recalls/2027/SOOWERY-Recalls-8-Drawer-Fabric-Dressers-Due-to-Risk-of-Serious-Injury-or-Death-from-Tip-Over-and-Entrapment-Hazards-Violate-Mandatory-Standard-for-Clothing-Storage-Units",
+   "kind": "链接写法不统一（已统一）",
+   "recall_date": "2026-10-29",
+   "recall_id": 11034,
+   "recall_number": "27-049",
+   "url": "https://www.cpsc.gov/Recalls/2027/SOOWERY-Recalls-8-Drawer-Fabric-Dressers-Due-to-Risk-of-Serious-Injury-or-Death-from-Tip-Over-and-Entrapment-Hazards-Violate-Mandatory-Standard-for-Clothing-Storage-Units"
+  },
+  {
+   "detail": "no-www；原始链接：https://cpsc.gov/Recalls/2027/RootStim-Recalls-Minoxidil-Hair-Regrowth-Treatment-Bottles-Due-to-Risk-of-Serious-Injury-or-Death-from-Child-Poisoning-Violate-Mandatory-Standard-for-Child-Resistant-Packaging",
+   "kind": "链接写法不统一（已统一）",
+   "recall_date": "2026-10-29",
+   "recall_id": 11035,
+   "recall_number": "27-058",
+   "url": "https://www.cpsc.gov/Recalls/2027/RootStim-Recalls-Minoxidil-Hair-Regrowth-Treatment-Bottles-Due-to-Risk-of-Serious-Injury-or-Death-from-Child-Poisoning-Violate-Mandatory-Standard-for-Child-Resistant-Packaging"
+  },
+  {
+   "detail": "no-www；原始链接：https://cpsc.gov/Recalls/2027/Longjili-Trading-Recalls-Pamag-Pieeoo-Mattresses-Due-to-Risk-of-Serious-Injury-or-Death-from-Fire-Hazard-Violate-Mandatory-Standard-for-Mattress-Flammability",
+   "kind": "链接写法不统一（已统一）",
+   "recall_date": "2026-10-29",
+   "recall_id": 11036,
+   "recall_number": "27-061",
+   "url": "https://www.cpsc.gov/Recalls/2027/Longjili-Trading-Recalls-Pamag-Pieeoo-Mattresses-Due-to-Risk-of-Serious-Injury-or-Death-from-Fire-Hazard-Violate-Mandatory-Standard-for-Mattress-Flammability"
+  },
+  {
+   "detail": "no-www；原始链接：https://cpsc.gov/Recalls/2027/PILLANI-Recalls-Nursing-Pillows-Due-to-Risk-of-Serious-Injury-or-Death-from-Suffocation-Violate-Mandatory-Standards-for-Nursing-Pillows",
+   "kind": "链接写法不统一（已统一）",
+   "recall_date": "2026-10-29",
+   "recall_id": 11037,
+   "recall_number": "27-047",
+   "url": "https://www.cpsc.gov/Recalls/2027/PILLANI-Recalls-Nursing-Pillows-Due-to-Risk-of-Serious-Injury-or-Death-from-Suffocation-Violate-Mandatory-Standards-for-Nursing-Pillows"
+  },
+  {
+   "detail": "no-www；原始链接：https://cpsc.gov/Recalls/2027/DREO-Recalls-DR-HSH015-Space-Heaters-Due-to-Fire-and-Burn-Hazards",
+   "kind": "链接写法不统一（已统一）",
+   "recall_date": "2026-10-29",
+   "recall_id": 11038,
+   "recall_number": "27-054",
+   "url": "https://www.cpsc.gov/Recalls/2027/DREO-Recalls-DR-HSH015-Space-Heaters-Due-to-Fire-and-Burn-Hazards"
+  },
+  {
+   "detail": "no-www；原始链接：https://cpsc.gov/Recalls/2027/Fashion-Brand-Apparel-Recalls-QZH-DUAO-Pajama-Sets-Due-to-Risk-of-Serious-Injury-or-Death-from-Burn-Hazard-Violate-Mandatory-Standards-for-Childrens-Sleepwear",
+   "kind": "链接写法不统一（已统一）",
+   "recall_date": "2026-10-29",
+   "recall_id": 11039,
+   "recall_number": "27-045",
+   "url": "https://www.cpsc.gov/Recalls/2027/Fashion-Brand-Apparel-Recalls-QZH-DUAO-Pajama-Sets-Due-to-Risk-of-Serious-Injury-or-Death-from-Burn-Hazard-Violate-Mandatory-Standards-for-Childrens-Sleepwear"
+  },
+  {
+   "detail": "no-www；原始链接：https://cpsc.gov/Recalls/2027/NTI-and-HTP-Brand-Gas-Boilers-Recalled-Due-to-Risk-of-Serious-Injury-or-Death-from-Fire-Carbon-Monoxide-CO-Poisoning-and-Impact-Hazards-Manufactured-by-Ariston-formerly-NTI-Boilers",
+   "kind": "链接写法不统一（已统一）",
+   "recall_date": "2026-10-29",
+   "recall_id": 11040,
+   "recall_number": "27-051",
+   "url": "https://www.cpsc.gov/Recalls/2027/NTI-and-HTP-Brand-Gas-Boilers-Recalled-Due-to-Risk-of-Serious-Injury-or-Death-from-Fire-Carbon-Monoxide-CO-Poisoning-and-Impact-Hazards-Manufactured-by-Ariston-formerly-NTI-Boilers"
+  },
+  {
+   "detail": "no-www；原始链接：https://cpsc.gov/Recalls/2027/Bodum-USA-Recalls-5-9-Million-French-Press-Coffee-Makers-with-Replaceable-Glass-Carafes-Due-to-Risk-of-Serious-Burn-Injury",
+   "kind": "链接写法不统一（已统一）",
+   "recall_date": "2026-10-29",
+   "recall_id": 11041,
+   "recall_number": "27-055",
+   "url": "https://www.cpsc.gov/Recalls/2027/Bodum-USA-Recalls-5-9-Million-French-Press-Coffee-Makers-with-Replaceable-Glass-Carafes-Due-to-Risk-of-Serious-Burn-Injury"
+  },
+  {
+   "detail": "no-www；原始链接：https://cpsc.gov/Recalls/2027/Yinklev-Recalls-Jocoevol-6-Drawer-Dressers-Due-to-Risk-of-Serious-Injury-or-Death-from-Tip-Over-and-Entrapment-Hazards-Violate-Mandatory-Standard-for-Clothing-Storage-Units",
+   "kind": "链接写法不统一（已统一）",
+   "recall_date": "2026-10-29",
+   "recall_id": 11042,
+   "recall_number": "27-059",
+   "url": "https://www.cpsc.gov/Recalls/2027/Yinklev-Recalls-Jocoevol-6-Drawer-Dressers-Due-to-Risk-of-Serious-Injury-or-Death-from-Tip-Over-and-Entrapment-Hazards-Violate-Mandatory-Standard-for-Clothing-Storage-Units"
+  },
+  {
+   "detail": "no-www；原始链接：https://cpsc.gov/Recalls/2027/Whatever-Works-Recalls-Microwave-Grills-Due-to-Risk-of-Serious-Injury-or-Death-from-Fire-Hazard",
+   "kind": "链接写法不统一（已统一）",
+   "recall_date": "2026-10-29",
+   "recall_id": 11043,
+   "recall_number": "27-050",
+   "url": "https://www.cpsc.gov/Recalls/2027/Whatever-Works-Recalls-Microwave-Grills-Due-to-Risk-of-Serious-Injury-or-Death-from-Fire-Hazard"
+  },
+  {
+   "detail": "no-www；原始链接：https://cpsc.gov/Recalls/2027/HAIARA-Power-Banks-Recalled-Due-to-Risk-of-Serious-Injury-or-Death-from-Fire-and-Burn-Hazards-Sold-on-Amazon-com-by-Mitrytech",
+   "kind": "链接写法不统一（已统一）",
+   "recall_date": "2026-10-29",
+   "recall_id": 11044,
+   "recall_number": "27-056",
+   "url": "https://www.cpsc.gov/Recalls/2027/HAIARA-Power-Banks-Recalled-Due-to-Risk-of-Serious-Injury-or-Death-from-Fire-and-Burn-Hazards-Sold-on-Amazon-com-by-Mitrytech"
+  },
+  {
+   "detail": "no-www；原始链接：https://cpsc.gov/Recalls/2027/Arlopu-Recalls-Slide-Playsets-Due-to-Risk-of-Serious-Injury-and-Death-from-Head-and-Neck-Entrapment-Hazards",
+   "kind": "链接写法不统一（已统一）",
+   "recall_date": "2026-11-05",
+   "recall_id": 11045,
+   "recall_number": "27-066",
+   "url": "https://www.cpsc.gov/Recalls/2027/Arlopu-Recalls-Slide-Playsets-Due-to-Risk-of-Serious-Injury-and-Death-from-Head-and-Neck-Entrapment-Hazards"
+  },
+  {
+   "detail": "no-www；原始链接：https://cpsc.gov/Recalls/2027/U-S-Titan-Recalls-X-Pro-Youth-All-Terrain-Vehicles-ATVs-Due-to-Risk-of-Serious-Injury-or-Death-from-Crash-Hazard-Violate-Mandatory-Standard-for-ATVs",
+   "kind": "链接写法不统一（已统一）",
+   "recall_date": "2026-11-05",
+   "recall_id": 11055,
+   "recall_number": "27-074",
+   "url": "https://www.cpsc.gov/Recalls/2027/U-S-Titan-Recalls-X-Pro-Youth-All-Terrain-Vehicles-ATVs-Due-to-Risk-of-Serious-Injury-or-Death-from-Crash-Hazard-Violate-Mandatory-Standard-for-ATVs"
+  },
+  {
+   "detail": "no-www；原始链接：https://cpsc.gov/Recalls/2027/Sanven-Technology-Recalls-Vevor-BMX-Bicycles-Due-to-Risk-of-Serious-Injury-or-Death-from-Crash-Hazard-Violate-Federal-Requirements-for-Bicycles",
+   "kind": "链接写法不统一（已统一）",
+   "recall_date": "2026-11-05",
+   "recall_id": 11056,
+   "recall_number": "27-073",
+   "url": "https://www.cpsc.gov/Recalls/2027/Sanven-Technology-Recalls-Vevor-BMX-Bicycles-Due-to-Risk-of-Serious-Injury-or-Death-from-Crash-Hazard-Violate-Federal-Requirements-for-Bicycles"
+  },
+  {
+   "detail": "no-www；原始链接：https://cpsc.gov/Recalls/2027/Cummins-Recalls-Portable-Generators-Due-to-Risk-of-Serious-Injury-from-Fire-and-Burn-Hazards",
+   "kind": "链接写法不统一（已统一）",
+   "recall_date": "2026-11-12",
+   "recall_id": 11059,
+   "recall_number": "27-087",
+   "url": "https://www.cpsc.gov/Recalls/2027/Cummins-Recalls-Portable-Generators-Due-to-Risk-of-Serious-Injury-from-Fire-and-Burn-Hazards"
+  },
+  {
+   "detail": "no-www；原始链接：https://cpsc.gov/Recalls/2027/QIOMALA-Pressure-Washers-Recalled-Due-to-Serious-Risk-of-Injury-or-Death-from-Shock-and-Electrocution-Hazards",
+   "kind": "链接写法不统一（已统一）",
+   "recall_date": "2026-11-12",
+   "recall_id": 11062,
+   "recall_number": "27-084",
+   "url": "https://www.cpsc.gov/Recalls/2027/QIOMALA-Pressure-Washers-Recalled-Due-to-Serious-Risk-of-Injury-or-Death-from-Shock-and-Electrocution-Hazards"
+  },
+  {
+   "detail": "no-www；原始链接：https://cpsc.gov/Recalls/2027/Boshengya-Recalls-Rugs-Due-to-Risk-of-Serious-Injury-or-Death-from-Fire-Hazard-Violate-Mandatory-Standard-for-Carpets-and-Rugs",
+   "kind": "链接写法不统一（已统一）",
+   "recall_date": "2026-11-12",
+   "recall_id": 11063,
+   "recall_number": "27-088",
+   "url": "https://www.cpsc.gov/Recalls/2027/Boshengya-Recalls-Rugs-Due-to-Risk-of-Serious-Injury-or-Death-from-Fire-Hazard-Violate-Mandatory-Standard-for-Carpets-and-Rugs"
+  },
+  {
+   "detail": "no-www；原始链接：https://cpsc.gov/Recalls/2027/Cipton-Recalls-Bicycle-Helmets-Due-to-Risk-of-Serious-Injury-or-Death-from-Head-Injury-Violate-Mandatory-Standard-for-Bicycle-Helmets",
+   "kind": "链接写法不统一（已统一）",
+   "recall_date": "2026-11-19",
+   "recall_id": 11064,
+   "recall_number": "27-098",
+   "url": "https://www.cpsc.gov/Recalls/2027/Cipton-Recalls-Bicycle-Helmets-Due-to-Risk-of-Serious-Injury-or-Death-from-Head-Injury-Violate-Mandatory-Standard-for-Bicycle-Helmets"
+  },
+  {
+   "detail": "no-www；原始链接：https://cpsc.gov/Recalls/2027/Qpancy-Recalls-Childrens-Pajama-Sets-Due-to-Risk-of-Serious-Injury-or-Death-from-Burn-Hazard-Violate-Mandatory-Standards-for-Childrens-Sleepwear",
+   "kind": "链接写法不统一（已统一）",
+   "recall_date": "2026-11-19",
+   "recall_id": 11065,
+   "recall_number": "27-094",
+   "url": "https://www.cpsc.gov/Recalls/2027/Qpancy-Recalls-Childrens-Pajama-Sets-Due-to-Risk-of-Serious-Injury-or-Death-from-Burn-Hazard-Violate-Mandatory-Standards-for-Childrens-Sleepwear"
+  },
+  {
+   "detail": "no-www；原始链接：https://cpsc.gov/Recalls/2027/Hultafors-Group-North-America-Recalls-Lighted-Portfolios-Angle-Locators-Calipers-and-Calculators-Due-to-Risk-of-Serious-Injury-or-Death-from-Battery-Ingestion-Violate-Mandatory-Standard-for-Consumer-Products-with-Button-Cell-Batteries",
+   "kind": "链接写法不统一（已统一）",
+   "recall_date": "2026-11-19",
+   "recall_id": 11066,
+   "recall_number": "27-090",
+   "url": "https://www.cpsc.gov/Recalls/2027/Hultafors-Group-North-America-Recalls-Lighted-Portfolios-Angle-Locators-Calipers-and-Calculators-Due-to-Risk-of-Serious-Injury-or-Death-from-Battery-Ingestion-Violate-Mandatory-Standard-for-Consumer-Products-with-Button-Cell-Batteries"
+  },
+  {
+   "detail": "no-www；原始链接：https://cpsc.gov/Recalls/2027/Kidsview-Recalls-Infant-Bouncers-Due-to-Risk-of-Collapse-and-Impact-Injury-to-Infants",
+   "kind": "链接写法不统一（已统一）",
+   "recall_date": "2026-11-19",
+   "recall_id": 11067,
+   "recall_number": "27-092",
+   "url": "https://www.cpsc.gov/Recalls/2027/Kidsview-Recalls-Infant-Bouncers-Due-to-Risk-of-Collapse-and-Impact-Injury-to-Infants"
+  },
+  {
+   "detail": "no-www；原始链接：https://cpsc.gov/Recalls/2027/CHE-US-Recalls-Magnetic-Robot-Toys-Due-to-Risk-of-Serious-Injury-or-Death-from-Magnet-Ingestion-Violate-Mandatory-Standard-for-Toys",
+   "kind": "链接写法不统一（已统一）",
+   "recall_date": "2026-11-19",
+   "recall_id": 11068,
+   "recall_number": "27-096",
+   "url": "https://www.cpsc.gov/Recalls/2027/CHE-US-Recalls-Magnetic-Robot-Toys-Due-to-Risk-of-Serious-Injury-or-Death-from-Magnet-Ingestion-Violate-Mandatory-Standard-for-Toys"
+  },
+  {
+   "detail": "no-www；原始链接：https://cpsc.gov/Recalls/2027/Xentrawave-Recalls-Adult-Portable-Bed-Rails-Due-to-Risk-of-Serious-Injury-or-Death-from-Entrapment-and-Asphyxiation-Violate-Mandatory-Standard-for-Adult-Portable-Bed-Rails-One-Death-Reported",
+   "kind": "链接写法不统一（已统一）",
+   "recall_date": "2026-11-19",
+   "recall_id": 11069,
+   "recall_number": "27-099",
+   "url": "https://www.cpsc.gov/Recalls/2027/Xentrawave-Recalls-Adult-Portable-Bed-Rails-Due-to-Risk-of-Serious-Injury-or-Death-from-Entrapment-and-Asphyxiation-Violate-Mandatory-Standard-for-Adult-Portable-Bed-Rails-One-Death-Reported"
+  },
+  {
+   "detail": "no-www；原始链接：https://cpsc.gov/Recalls/2027/Vanderhall-Recalls-Brawley-GTS-Electric-Recreational-Off-Highway-Vehicles-ROVs-Due-to-Risk-of-Serious-Injury-or-Death-from-Crash-Hazard",
+   "kind": "链接写法不统一（已统一）",
+   "recall_date": "2026-11-19",
+   "recall_id": 11070,
+   "recall_number": "27-091",
+   "url": "https://www.cpsc.gov/Recalls/2027/Vanderhall-Recalls-Brawley-GTS-Electric-Recreational-Off-Highway-Vehicles-ROVs-Due-to-Risk-of-Serious-Injury-or-Death-from-Crash-Hazard"
+  },
+  {
+   "detail": "no-www；原始链接：https://cpsc.gov/Recalls/2027/Fidlock-GmbH-Recalls-Hermetic-Dry-Bags-Due-to-Risk-of-Serious-Injury-or-Death-from-Magnet-Ingestion-Hazard",
+   "kind": "链接写法不统一（已统一）",
+   "recall_date": "2026-11-19",
+   "recall_id": 11071,
+   "recall_number": "27-093",
+   "url": "https://www.cpsc.gov/Recalls/2027/Fidlock-GmbH-Recalls-Hermetic-Dry-Bags-Due-to-Risk-of-Serious-Injury-or-Death-from-Magnet-Ingestion-Hazard"
+  },
+  {
+   "detail": "no-www；原始链接：https://cpsc.gov/Recalls/2027/Ororo-Recalls-Rechargeable-Lithium-Ion-Battery-Packs-Due-to-Risk-of-Serious-Injury-from-Fire-and-Burn-Hazards",
+   "kind": "链接写法不统一（已统一）",
+   "recall_date": "2026-11-19",
+   "recall_id": 11072,
+   "recall_number": "27-097",
+   "url": "https://www.cpsc.gov/Recalls/2027/Ororo-Recalls-Rechargeable-Lithium-Ion-Battery-Packs-Due-to-Risk-of-Serious-Injury-from-Fire-and-Burn-Hazards"
+  },
+  {
+   "detail": "no-www；原始链接：https://cpsc.gov/Recalls/2027/Justforjoyful-Recalls-Farm-Animals-Refrigerator-Magnets-Due-to-Risk-of-Serious-Injury-from-Lead-and-Phthalate-Exposure-Violate-Federal-Lead-Content-and-Phthalates-Bans",
+   "kind": "链接写法不统一（已统一）",
+   "recall_date": "2026-11-25",
+   "recall_id": 11073,
+   "recall_number": "27-103",
+   "url": "https://www.cpsc.gov/Recalls/2027/Justforjoyful-Recalls-Farm-Animals-Refrigerator-Magnets-Due-to-Risk-of-Serious-Injury-from-Lead-and-Phthalate-Exposure-Violate-Federal-Lead-Content-and-Phthalates-Bans"
+  },
+  {
+   "detail": "no-www；原始链接：https://cpsc.gov/Recalls/2027/Zenara-Recalls-4-in-1-Plug-in-Steadfast-Haven-Carbon-Monoxide-CO-and-Natural-Gas-Detectors-Due-to-Risk-of-Serious-Injury-or-Death-from-Failure-to-Alert-Consumers-to-Hazardous-Levels-of-Gas-and-CO",
+   "kind": "链接写法不统一（已统一）",
+   "recall_date": "2026-11-25",
+   "recall_id": 11074,
+   "recall_number": "27-109",
+   "url": "https://www.cpsc.gov/Recalls/2027/Zenara-Recalls-4-in-1-Plug-in-Steadfast-Haven-Carbon-Monoxide-CO-and-Natural-Gas-Detectors-Due-to-Risk-of-Serious-Injury-or-Death-from-Failure-to-Alert-Consumers-to-Hazardous-Levels-of-Gas-and-CO"
+  },
+  {
+   "detail": "no-www；原始链接：https://cpsc.gov/Recalls/2027/YALE-Direct-Recalls-YATORP-Youth-All-Terrain-Vehicles-ATVs-Due-to-Risk-of-Serious-Injury-or-Death-from-Crash-Hazard-Violate-Mandatory-Standard-for-ATVs",
+   "kind": "链接写法不统一（已统一）",
+   "recall_date": "2026-11-25",
+   "recall_id": 11075,
+   "recall_number": "27-101",
+   "url": "https://www.cpsc.gov/Recalls/2027/YALE-Direct-Recalls-YATORP-Youth-All-Terrain-Vehicles-ATVs-Due-to-Risk-of-Serious-Injury-or-Death-from-Crash-Hazard-Violate-Mandatory-Standard-for-ATVs"
+  },
+  {
+   "detail": "no-www；原始链接：https://cpsc.gov/Recalls/2027/YiHe-US-Recalls-Easymake-Bed-Rails-Due-to-Risk-of-Serious-Injury-or-Death-from-Entrapment-and-Asphyxiation-Violate-Mandatory-Standard-for-Adult-Portable-Bed-Rails",
+   "kind": "链接写法不统一（已统一）",
+   "recall_date": "2026-11-25",
+   "recall_id": 11076,
+   "recall_number": "27-106",
+   "url": "https://www.cpsc.gov/Recalls/2027/YiHe-US-Recalls-Easymake-Bed-Rails-Due-to-Risk-of-Serious-Injury-or-Death-from-Entrapment-and-Asphyxiation-Violate-Mandatory-Standard-for-Adult-Portable-Bed-Rails"
+  },
+  {
+   "detail": "no-www；原始链接：https://cpsc.gov/Recalls/2027/YY-Vertical-Recalls-VerticalBase-Hangboard-Doorway-Mount-Holders-Due-to-Risk-of-Serious-Injury-or-Death-from-Fall-Hazard",
+   "kind": "链接写法不统一（已统一）",
+   "recall_date": "2026-11-25",
+   "recall_id": 11077,
+   "recall_number": "27-105",
+   "url": "https://www.cpsc.gov/Recalls/2027/YY-Vertical-Recalls-VerticalBase-Hangboard-Doorway-Mount-Holders-Due-to-Risk-of-Serious-Injury-or-Death-from-Fall-Hazard"
+  },
+  {
+   "detail": "no-www；原始链接：https://cpsc.gov/Recalls/2027/HOMEAL-US-Recalls-Portable-Bed-Rails-Due-to-Risk-of-Serious-Injury-or-Death-from-Entrapment-and-Asphyxiation-Violate-Mandatory-Standard-for-Adult-Portable-Bed-Rails",
+   "kind": "链接写法不统一（已统一）",
+   "recall_date": "2026-11-25",
+   "recall_id": 11078,
+   "recall_number": "27-104",
+   "url": "https://www.cpsc.gov/Recalls/2027/HOMEAL-US-Recalls-Portable-Bed-Rails-Due-to-Risk-of-Serious-Injury-or-Death-from-Entrapment-and-Asphyxiation-Violate-Mandatory-Standard-for-Adult-Portable-Bed-Rails"
+  },
+  {
+   "detail": "no-www；原始链接：https://cpsc.gov/Recalls/2027/Zero-Motorcycles-Recalls-Zero-Off-Road-Motorcycles-Due-to-Risk-of-Serious-Injury-or-Death-from-Crash-Hazard",
+   "kind": "链接写法不统一（已统一）",
+   "recall_date": "2026-11-25",
+   "recall_id": 11079,
+   "recall_number": "27-107",
+   "url": "https://www.cpsc.gov/Recalls/2027/Zero-Motorcycles-Recalls-Zero-Off-Road-Motorcycles-Due-to-Risk-of-Serious-Injury-or-Death-from-Crash-Hazard"
+  },
+  {
+   "detail": "no-www；原始链接：https://cpsc.gov/Recalls/2027/Fantasia-Trading-Recalls-AnkerWork-Speakers-Due-to-Risk-of-Serious-Injury-from-Overheating-and-Fire-Hazards",
+   "kind": "链接写法不统一（已统一）",
+   "recall_date": "2026-12-03",
+   "recall_id": 11080,
+   "recall_number": "27-116",
+   "url": "https://www.cpsc.gov/Recalls/2027/Fantasia-Trading-Recalls-AnkerWork-Speakers-Due-to-Risk-of-Serious-Injury-from-Overheating-and-Fire-Hazards"
+  },
+  {
+   "detail": "no-www；原始链接：https://cpsc.gov/Recalls/2027/Harppa-Expands-Recall-of-Convertible-High-Chairs-Due-to-Risk-of-Serious-Injury-or-Death-from-Fall-and-Entrapment-Hazards-Violate-Mandatory-Standard-for-High-Chairs",
+   "kind": "链接写法不统一（已统一）",
+   "recall_date": "2026-12-03",
+   "recall_id": 11081,
+   "recall_number": "27-112",
+   "url": "https://www.cpsc.gov/Recalls/2027/Harppa-Expands-Recall-of-Convertible-High-Chairs-Due-to-Risk-of-Serious-Injury-or-Death-from-Fall-and-Entrapment-Hazards-Violate-Mandatory-Standard-for-High-Chairs"
+  },
+  {
+   "detail": "no-www；原始链接：https://cpsc.gov/Recalls/2027/LeMieux-Recalls-Childrens-Horseback-Riding-Stirrups-Due-to-Risk-of-Serious-Injury-from-Fall-Hazard",
+   "kind": "链接写法不统一（已统一）",
+   "recall_date": "2026-12-03",
+   "recall_id": 11082,
+   "recall_number": "27-115",
+   "url": "https://www.cpsc.gov/Recalls/2027/LeMieux-Recalls-Childrens-Horseback-Riding-Stirrups-Due-to-Risk-of-Serious-Injury-from-Fall-Hazard"
+  },
+  {
+   "detail": "no-www；原始链接：https://cpsc.gov/Recalls/2027/Yucenan-Recalls-Sonew-Hair-Dryers-Due-To-Risk-of-Serious-Injury-or-Death-from-Shock-and-Electrocution-Violate-Federal-Regulations-for-Hairdryers",
+   "kind": "链接写法不统一（已统一）",
+   "recall_date": "2026-12-03",
+   "recall_id": 11083,
+   "recall_number": "27-113",
+   "url": "https://www.cpsc.gov/Recalls/2027/Yucenan-Recalls-Sonew-Hair-Dryers-Due-To-Risk-of-Serious-Injury-or-Death-from-Shock-and-Electrocution-Violate-Federal-Regulations-for-Hairdryers"
+  },
+  {
+   "detail": "no-www；原始链接：https://cpsc.gov/Recalls/2027/Hunt-Arsenal-Recalls-Climbing-Stick-Aiders-Due-to-Risk-of-Serious-Injury-or-Death-from-Fall-Hazard",
+   "kind": "链接写法不统一（已统一）",
+   "recall_date": "2026-12-03",
+   "recall_id": 11084,
+   "recall_number": "27-117",
+   "url": "https://www.cpsc.gov/Recalls/2027/Hunt-Arsenal-Recalls-Climbing-Stick-Aiders-Due-to-Risk-of-Serious-Injury-or-Death-from-Fall-Hazard"
+  },
+  {
+   "detail": "no-www；原始链接：https://cpsc.gov/Recalls/2027/Teton-Outfitters-Recalls-509-and-509-for-Polaris-Youth-Tactical-2-0-Helmets-Due-to-Risk-of-Serious-Injury-from-Lead-Exposure-Violate-Federal-Lead-Content-Ban",
+   "kind": "链接写法不统一（已统一）",
+   "recall_date": "2026-12-03",
+   "recall_id": 11085,
+   "recall_number": "27-102",
+   "url": "https://www.cpsc.gov/Recalls/2027/Teton-Outfitters-Recalls-509-and-509-for-Polaris-Youth-Tactical-2-0-Helmets-Due-to-Risk-of-Serious-Injury-from-Lead-Exposure-Violate-Federal-Lead-Content-Ban"
+  },
+  {
+   "detail": "no-www；原始链接：https://cpsc.gov/Recalls/2027/SHEIN-Distribution-Corporation-Recalls-Magnetic-Balls-Due-to-Risk-of-Serious-Injury-or-Death-from-Magnet-Ingestion-Violate-Mandatory-Standard-for-Toys",
+   "kind": "链接写法不统一（已统一）",
+   "recall_date": "2026-12-10",
+   "recall_id": 11086,
+   "recall_number": "27-124",
+   "url": "https://www.cpsc.gov/Recalls/2027/SHEIN-Distribution-Corporation-Recalls-Magnetic-Balls-Due-to-Risk-of-Serious-Injury-or-Death-from-Magnet-Ingestion-Violate-Mandatory-Standard-for-Toys"
+  },
+  {
+   "detail": "no-www；原始链接：https://cpsc.gov/Recalls/2027/SRAM-Recalls-RockShox-ZEB-Bicycle-Forks-Due-to-Risk-of-Serious-Injury-or-Death-from-Crash-and-Fall-Hazards",
+   "kind": "链接写法不统一（已统一）",
+   "recall_date": "2026-12-10",
+   "recall_id": 11087,
+   "recall_number": "27-132",
+   "url": "https://www.cpsc.gov/Recalls/2027/SRAM-Recalls-RockShox-ZEB-Bicycle-Forks-Due-to-Risk-of-Serious-Injury-or-Death-from-Crash-and-Fall-Hazards"
+  },
+  {
+   "detail": "no-www；原始链接：https://cpsc.gov/Recalls/2027/Make-Believe-Ideas-Recalls-I-Spy-a-Fly-Board-Books-Due-to-Choking-Hazard",
+   "kind": "链接写法不统一（已统一）",
+   "recall_date": "2026-12-10",
+   "recall_id": 11088,
+   "recall_number": "27-133",
+   "url": "https://www.cpsc.gov/Recalls/2027/Make-Believe-Ideas-Recalls-I-Spy-a-Fly-Board-Books-Due-to-Choking-Hazard"
+  },
+  {
+   "detail": "no-www；原始链接：https://cpsc.gov/Recalls/2027/Capital-Brands-Recalls-About-31-5-Million-Nutribullet-600-and-900-Series-Blenders-Due-to-Laceration-and-Burn-Hazards",
+   "kind": "链接写法不统一（已统一）",
+   "recall_date": "2026-12-10",
+   "recall_id": 11089,
+   "recall_number": "27-122",
+   "url": "https://www.cpsc.gov/Recalls/2027/Capital-Brands-Recalls-About-31-5-Million-Nutribullet-600-and-900-Series-Blenders-Due-to-Laceration-and-Burn-Hazards"
+  },
+  {
+   "detail": "no-www；原始链接：https://cpsc.gov/Recalls/2027/Coleman-Recalls-Camping-Stoves-Due-to-Risk-of-Serious-Injury-or-Death-from-Fire-and-Burn-Hazards",
+   "kind": "链接写法不统一（已统一）",
+   "recall_date": "2026-12-10",
+   "recall_id": 11090,
+   "recall_number": "27-125",
+   "url": "https://www.cpsc.gov/Recalls/2027/Coleman-Recalls-Camping-Stoves-Due-to-Risk-of-Serious-Injury-or-Death-from-Fire-and-Burn-Hazards"
+  },
+  {
+   "detail": "no-www；原始链接：https://cpsc.gov/Recalls/2027/Min-Deal-Recalls-FIODAY-Bicycle-Helmet-and-Pads-Sets-Due-to-Risk-of-Serious-Injury-or-Death-from-Head-Injury-Violate-Mandatory-Standard-for-Bicycle-Helmets",
+   "kind": "链接写法不统一（已统一）",
+   "recall_date": "2026-12-10",
+   "recall_id": 11091,
+   "recall_number": "27-127",
+   "url": "https://www.cpsc.gov/Recalls/2027/Min-Deal-Recalls-FIODAY-Bicycle-Helmet-and-Pads-Sets-Due-to-Risk-of-Serious-Injury-or-Death-from-Head-Injury-Violate-Mandatory-Standard-for-Bicycle-Helmets"
+  },
+  {
+   "detail": "no-www；原始链接：https://cpsc.gov/Recalls/2027/Alliance-Sports-Group-Recalls-HALO-Power-Banks-Due-to-Risk-of-Serious-Injury-or-Death-from-Fire-or-Burn-Hazards",
+   "kind": "链接写法不统一（已统一）",
+   "recall_date": "2026-12-10",
+   "recall_id": 11092,
+   "recall_number": "27-131",
+   "url": "https://www.cpsc.gov/Recalls/2027/Alliance-Sports-Group-Recalls-HALO-Power-Banks-Due-to-Risk-of-Serious-Injury-or-Death-from-Fire-or-Burn-Hazards"
+  },
+  {
+   "detail": "no-www；原始链接：https://cpsc.gov/Recalls/2027/BRIGHTZ-Recalls-StreamerBrightz-Lighted-Tassels-Due-to-Risk-of-Serious-Injury-or-Death-from-Battery-Ingestion-Violate-Mandatory-Standard-for-Consumer-Products-with-Coin-Batteries",
+   "kind": "链接写法不统一（已统一）",
+   "recall_date": "2026-12-10",
+   "recall_id": 11093,
+   "recall_number": "27-135",
+   "url": "https://www.cpsc.gov/Recalls/2027/BRIGHTZ-Recalls-StreamerBrightz-Lighted-Tassels-Due-to-Risk-of-Serious-Injury-or-Death-from-Battery-Ingestion-Violate-Mandatory-Standard-for-Consumer-Products-with-Coin-Batteries"
+  },
+  {
+   "detail": "no-www；原始链接：https://cpsc.gov/Recalls/2027/Quince-Recalls-Electric-Stainless-Steel-Salt-and-Pepper-Mills-Due-to-Risk-of-Serious-Injury-from-Burn-and-Fire-Hazards",
+   "kind": "链接写法不统一（已统一）",
+   "recall_date": "2026-12-10",
+   "recall_id": 11094,
+   "recall_number": "27-121",
+   "url": "https://www.cpsc.gov/Recalls/2027/Quince-Recalls-Electric-Stainless-Steel-Salt-and-Pepper-Mills-Due-to-Risk-of-Serious-Injury-from-Burn-and-Fire-Hazards"
+  },
+  {
+   "detail": "no-www；原始链接：https://cpsc.gov/Recalls/2027/The-T-Shirt-Guys-Recalls-Squishy-Toys-Due-to-Risk-of-Serious-Injury-or-Death-from-Water-Bead-Ingestion-Violate-Mandatory-Standard-for-Toys",
+   "kind": "链接写法不统一（已统一）",
+   "recall_date": "2026-12-10",
+   "recall_id": 11095,
+   "recall_number": "27-128",
+   "url": "https://www.cpsc.gov/Recalls/2027/The-T-Shirt-Guys-Recalls-Squishy-Toys-Due-to-Risk-of-Serious-Injury-or-Death-from-Water-Bead-Ingestion-Violate-Mandatory-Standard-for-Toys"
+  },
+  {
+   "detail": "no-www；原始链接：https://cpsc.gov/Recalls/2027/Bestway-Recalls-Certain-Bestway-and-Coleman-Above-Ground-Pools-with-Compression-Straps-Due-to-Drowning-Hazard",
+   "kind": "链接写法不统一（已统一）",
+   "recall_date": "2026-12-10",
+   "recall_id": 11096,
+   "recall_number": "27-123",
+   "url": "https://www.cpsc.gov/Recalls/2027/Bestway-Recalls-Certain-Bestway-and-Coleman-Above-Ground-Pools-with-Compression-Straps-Due-to-Drowning-Hazard"
+  },
+  {
+   "detail": "no-www；原始链接：https://cpsc.gov/Recalls/2027/Magnicore-Laboratories-Recalls-Magnecron-Fidget-Magnetic-Jewelry-Due-to-Risk-of-Serious-Injury-or-Death-from-Magnet-Ingestion-Violates-Mandatory-Standard-for-Magnets",
+   "kind": "链接写法不统一（已统一）",
+   "recall_date": "2026-12-10",
+   "recall_id": 11097,
+   "recall_number": "27-134",
+   "url": "https://www.cpsc.gov/Recalls/2027/Magnicore-Laboratories-Recalls-Magnecron-Fidget-Magnetic-Jewelry-Due-to-Risk-of-Serious-Injury-or-Death-from-Magnet-Ingestion-Violates-Mandatory-Standard-for-Magnets"
+  },
+  {
+   "detail": "no-www；原始链接：https://cpsc.gov/Recalls/2027/Trek-Bicycle-Recalls-Marlin-Bicycles-Due-to-Risk-of-Serious-Injury-from-Fall-Hazard",
+   "kind": "链接写法不统一（已统一）",
+   "recall_date": "2026-12-10",
+   "recall_id": 11098,
+   "recall_number": "27-126",
+   "url": "https://www.cpsc.gov/Recalls/2027/Trek-Bicycle-Recalls-Marlin-Bicycles-Due-to-Risk-of-Serious-Injury-from-Fall-Hazard"
+  },
+  {
+   "detail": "no-www；原始链接：https://cpsc.gov/Recalls/2027/OLLIEGE-Recalls-Halloween-LED-Finger-Lights-Toys-Due-to-Risk-of-Serious-Injury-or-Death-from-Battery-Ingestion-Violate-Mandatory-Standard-for-Toys",
+   "kind": "链接写法不统一（已统一）",
+   "recall_date": "2026-12-10",
+   "recall_id": 11099,
+   "recall_number": "27-129",
+   "url": "https://www.cpsc.gov/Recalls/2027/OLLIEGE-Recalls-Halloween-LED-Finger-Lights-Toys-Due-to-Risk-of-Serious-Injury-or-Death-from-Battery-Ingestion-Violate-Mandatory-Standard-for-Toys"
+  },
+  {
+   "detail": "no-www；原始链接：https://cpsc.gov/Recalls/2027/Oitnlaughter-Recalls-Video-Game-LED-Finger-Lights-Toys-Due-to-Risk-of-Serious-Injury-or-Death-from-Battery-Ingestion-Violate-Mandatory-Standard-for-Toys",
+   "kind": "链接写法不统一（已统一）",
+   "recall_date": "2026-12-10",
+   "recall_id": 11100,
+   "recall_number": "27-130",
+   "url": "https://www.cpsc.gov/Recalls/2027/Oitnlaughter-Recalls-Video-Game-LED-Finger-Lights-Toys-Due-to-Risk-of-Serious-Injury-or-Death-from-Battery-Ingestion-Violate-Mandatory-Standard-for-Toys"
+  },
+  {
+   "detail": "原始链接：hhttps://www.cpsc.gov/Recalls/2023/TJX-Recalls-Office-Chairs-Due-to-Fall-Hazard",
+   "kind": "链接开头写错（已修正）",
+   "recall_date": "2023-03-02",
+   "recall_id": 9546,
+   "recall_number": "23-137",
+   "url": "https://www.cpsc.gov/Recalls/2023/TJX-Recalls-Office-Chairs-Due-to-Fall-Hazard"
+  },
+  {
+   "detail": "原始链接：https:/www.cpsc.gov/Recalls/2026/Minka-Lighting-Group-Recalls-Bardon-Series-Pendant-Light-Fixtures-Due-to-Risk-of-Serious-Injury-or-Death-from-an-Impact-Hazard",
+   "kind": "链接开头写错（已修正）",
+   "recall_date": "2026-05-14",
+   "recall_id": 10766,
+   "recall_number": "26-479",
+   "url": "https://www.cpsc.gov/Recalls/2026/Minka-Lighting-Group-Recalls-Bardon-Series-Pendant-Light-Fixtures-Due-to-Risk-of-Serious-Injury-or-Death-from-an-Impact-Hazard"
+  },
+  {
+   "detail": "同一链接出现 2 次",
+   "kind": "链接重复",
+   "recall_date": "2022-06-16",
+   "recall_id": 9327,
+   "recall_number": "22-161",
+   "url": "https://www.cpsc.gov/Recalls/2022/Aurohealth-Recalls-Walgreens-Brand-Acetaminophen-Due-to-Failure-to-Meet-Child-Resistant-Packaging-Requirement-Risk-of-Poisoning"
+  },
+  {
+   "detail": "同一链接出现 2 次",
+   "kind": "链接重复",
+   "recall_date": "2022-06-16",
+   "recall_id": 9330,
+   "recall_number": "22-164",
+   "url": "https://www.cpsc.gov/Recalls/2022/Aurohealth-Recalls-Walgreens-Brand-Acetaminophen-Due-to-Failure-to-Meet-Child-Resistant-Packaging-Requirement-Risk-of-Poisoning"
+  }
+ ],
+ "fetched_at": "2026-12-25T02:12:37Z",
+ "fiscal_year_check": {
+  "prefix_match": 2393,
+  "prefix_total": 2393,
+  "url_match": 2393,
+  "url_total": 2393
+ },
+ "keyword_core_strong": 271,
+ "keyword_next_word": {
+  "apparel": {
+   "company": 1,
+   "due": 1,
+   "group": 1,
+   "recalls": 2,
+   "technologies": 1
+  },
+  "blanket": {
+   "and": 2,
+   "due": 8,
+   "recalled": 3,
+   "sleepers": 1
+  },
+  "boot": {
+   "and": 1,
+   "due": 8,
+   "keaven": 1,
+   "model": 2,
+   "recalled": 1,
+   "royalty": 1
+  },
+  "clothing": {
+   "company": 1,
+   "recalls": 2,
+   "sets": 1,
+   "steamers": 1,
+   "storage": 59,
+   "textiles": 1,
+   "valley": 1,
+   "with": 2
+  },
+  "cotton": {
+   "candy": 1,
+   "clothes": 1,
+   "mattress": 3,
+   "on": 1,
+   "pack": 1,
+   "recalls": 1
+  },
+  "crib bumper": {
+   "ban": 8,
+   "bedding": 1,
+   "due": 2,
+   "recalled": 8
+  },
+  "fabric": {
+   "and": 1,
+   "conditioners": 1,
+   "drawer": 1,
+   "dresser": 1,
+   "dressers": 7
+  },
+  "garment": {
+   "recalled": 1,
+   "steamers": 4
+  },
+  "helmet": {
+   "and": 5,
+   "containers": 1,
+   "due": 32,
+   "recalled": 16,
+   "standard": 1
+  },
+  "lounger": {
+   "after": 1,
+   "and": 2,
+   "due": 5,
+   "expanded": 1,
+   "recalled": 12,
+   "rocking": 1,
+   "sold": 1
+  },
+  "loungewear": {
+   "due": 2,
+   "sets": 5
+  },
+  "mattress": {
+   "dual-sided": 1,
+   "due": 21,
+   "flammability": 17,
+   "on": 1,
+   "pad": 3,
+   "pads": 3,
+   "recalled": 19,
+   "recalls": 1
+  },
+  "nightgown": {
+   "due": 2,
+   "recalled": 12,
+   "sold": 2
+  },
+  "pajama": {
+   "and": 5,
+   "due": 14,
+   "pants": 2,
+   "recalled": 6,
+   "sets": 25,
+   "with": 1
+  },
+  "pants": {
+   "and": 1,
+   "due": 3,
+   "sets": 1,
+   "two-piece": 1,
+   "with": 1
+  },
+  "pillow": {
+   "and": 2,
+   "due": 5,
+   "recalled": 1
+  },
+  "plush": {
+   "aflac": 1,
+   "alpaca": 1,
+   "and": 1,
+   "attachments": 1,
+   "bag": 1,
+   "ball": 1,
+   "monkey": 1,
+   "promotional": 1,
+   "toy": 2,
+   "toys": 5
+  },
+  "ride-on": {
+   "mowers": 1,
+   "racer": 1,
+   "tonka": 2,
+   "toy": 1,
+   "toys": 2,
+   "trucks": 1
+  },
+  "robe": {
+   "due": 11,
+   "recall": 1,
+   "recalled": 10,
+   "sold": 1
+  },
+  "romper": {
+   "and": 1,
+   "due": 4,
+   "two": 1
+  },
+  "rug": {
+   "due": 1,
+   "recalled": 6
+  },
+  "shoe": {
+   "company": 2,
+   "dryers": 1,
+   "due": 2,
+   "in": 1
+  },
+  "sleepwear": {
+   "due": 3,
+   "garments": 2,
+   "recalled": 13,
+   "sets": 3
+  },
+  "sweatshirt": {
+   "and": 3,
+   "with": 2
+  }
+ },
+ "keyword_overlaps": {
+  "apparel&home_textile": 1,
+  "apparel&textile_toy": 0,
+  "textile_toy&home_textile": 0
+ },
+ "keyword_strong_ids": {
+  "apparel": [
+   8739,
+   8756,
+   8761,
+   8812,
+   8822,
+   8977,
+   8978,
+   9039,
+   9041,
+   9072,
+   9074,
+   9088,
+   9089,
+   9090,
+   9092,
+   9095,
+   9110,
+   9113,
+   9130,
+   9175,
+   9183,
+   9200,
+   9208,
+   9211,
+   9212,
+   9218,
+   9223,
+   9226,
+   9235,
+   9245,
+   9288,
+   9299,
+   9300,
+   9301,
+   9304,
+   9309,
+   9310,
+   9312,
+   9315,
+   9331,
+   9336,
+   9338,
+   9343,
+   9344,
+   9374,
+   9421,
+   9422,
+   9443,
+   9452,
+   9455,
+   9469,
+   9491,
+   9502,
+   9504,
+   9506,
+   9507,
+   9508,
+   9509,
+   9510,
+   9511,
+   9513,
+   9515,
+   9516,
+   9517,
+   9518,
+   9519,
+   9525,
+   9529,
+   9530,
+   9531,
+   9550,
+   9552,
+   9559,
+   9582,
+   9592,
+   9594,
+   9599,
+   9600,
+   9601,
+   9617,
+   9646,
+   9647,
+   9731,
+   9734,
+   9758,
+   9811,
+   9837,
+   9838,
+   9845,
+   9870,
+   9872,
+   9875,
+   9887,
+   9910,
+   9912,
+   9930,
+   9937,
+   9938,
+   9950,
+   9953,
+   9985,
+   9994,
+   9997,
+   10000,
+   10001,
+   10002,
+   10088,
+   10102,
+   10118,
+   10129,
+   10131,
+   10133,
+   10142,
+   10145,
+   10157,
+   10161,
+   10171,
+   10172,
+   10180,
+   10183,
+   10188,
+   10190,
+   10210,
+   10218,
+   10233,
+   10245,
+   10277,
+   10279,
+   10280,
+   10281,
+   10313,
+   10338,
+   10355,
+   10370,
+   10374,
+   10376,
+   10378,
+   10391,
+   10402,
+   10410,
+   10418,
+   10419,
+   10427,
+   10430,
+   10432,
+   10434,
+   10450,
+   10454,
+   10456,
+   10466,
+   10473,
+   10485,
+   10491,
+   10495,
+   10496,
+   10509,
+   10519,
+   10521,
+   10528,
+   10531,
+   10534,
+   10544,
+   10546,
+   10548,
+   10562,
+   10591,
+   10593,
+   10598,
+   10599,
+   10602,
+   10606,
+   10607,
+   10611,
+   10621,
+   10652,
+   10658,
+   10659,
+   10690,
+   10698,
+   10736,
+   10743,
+   10745,
+   10764,
+   10796,
+   10811,
+   10816,
+   10818,
+   10825,
+   10828,
+   10831,
+   10865,
+   10868,
+   10874,
+   10875,
+   10880,
+   10882,
+   10883,
+   10899,
+   10911,
+   10918,
+   10941,
+   10942,
+   10951,
+   10972,
+   10973,
+   10998,
+   11016,
+   11032,
+   11034,
+   11039,
+   11042,
+   11052,
+   11065,
+   11095,
+   11113
+  ],
+  "broad_textile": [
+   8756,
+   8812,
+   9124,
+   9299,
+   9452,
+   9469,
+   9585,
+   9626,
+   9647,
+   9799,
+   9825,
+   9919,
+   9947,
+   10025,
+   10173,
+   10338,
+   10405,
+   10432,
+   10453,
+   10456,
+   10466,
+   10495,
+   10534,
+   10796,
+   10865,
+   10868,
+   10874,
+   10875,
+   10957,
+   11034
+  ],
+  "excluded_edge": [
+   8733,
+   8734,
+   8741,
+   8783,
+   8826,
+   8864,
+   8878,
+   8883,
+   8886,
+   8891,
+   8934,
+   8946,
+   8953,
+   8961,
+   9006,
+   9018,
+   9111,
+   9117,
+   9137,
+   9147,
+   9170,
+   9178,
+   9216,
+   9233,
+   9267,
+   9268,
+   9290,
+   9351,
+   9372,
+   9381,
+   9387,
+   9438,
+   9445,
+   9481,
+   9505,
+   9521,
+   9538,
+   9551,
+   9584,
+   9602,
+   9631,
+   9640,
+   9654,
+   9688,
+   9695,
+   9720,
+   9746,
+   9761,
+   9775,
+   9777,
+   9783,
+   9791,
+   9793,
+   9799,
+   9815,
+   9816,
+   9819,
+   9822,
+   9823,
+   9825,
+   9853,
+   9866,
+   9867,
+   9885,
+   9890,
+   9895,
+   9906,
+   9917,
+   9923,
+   9926,
+   9933,
+   9934,
+   9952,
+   9971,
+   10025,
+   10031,
+   10063,
+   10095,
+   10124,
+   10134,
+   10177,
+   10188,
+   10240,
+   10249,
+   10250,
+   10253,
+   10310,
+   10316,
+   10317,
+   10324,
+   10335,
+   10337,
+   10369,
+   10397,
+   10408,
+   10409,
+   10429,
+   10440,
+   10453,
+   10462,
+   10463,
+   10469,
+   10488,
+   10498,
+   10499,
+   10502,
+   10505,
+   10555,
+   10558,
+   10559,
+   10560,
+   10568,
+   10592,
+   10623,
+   10647,
+   10657,
+   10668,
+   10678,
+   10702,
+   10738,
+   10739,
+   10758,
+   10761,
+   10765,
+   10801,
+   10830,
+   10836,
+   10841,
+   10872,
+   10886,
+   10893,
+   10904,
+   10923,
+   10935,
+   10952,
+   10969,
+   10978,
+   10981,
+   10991,
+   10992,
+   10993,
+   10994,
+   11036,
+   11064,
+   11085,
+   11091,
+   11103
+  ],
+  "home_textile": [
+   8805,
+   8943,
+   9055,
+   9119,
+   9120,
+   9122,
+   9287,
+   9426,
+   9485,
+   9562,
+   9564,
+   9568,
+   9731,
+   9736,
+   9771,
+   9799,
+   9825,
+   9858,
+   9914,
+   9919,
+   9921,
+   9958,
+   10013,
+   10025,
+   10083,
+   10193,
+   10318,
+   10341,
+   10342,
+   10409,
+   10442,
+   10513,
+   10543,
+   10564,
+   10791,
+   10798,
+   10846,
+   10888,
+   10975,
+   11037,
+   11047,
+   11063
+  ],
+  "textile_toy": [
+   8885,
+   9020,
+   9030,
+   9124,
+   9219,
+   9311,
+   9462,
+   9607,
+   9626,
+   9784,
+   10039,
+   10282,
+   10475,
+   10584,
+   10585
+  ]
+ },
+ "keywords": {
+  "apparel": {
+   "apparel": {
+    "any": 7,
+    "description": 3,
+    "product_descriptions": 0,
+    "product_names": 0,
+    "strong": 7,
+    "title": 7
+   },
+   "bib": {
+    "any": 7,
+    "description": 7,
+    "product_descriptions": 0,
+    "product_names": 4,
+    "strong": 4,
+    "title": 4
+   },
+   "bodysuit": {
+    "any": 1,
+    "description": 1,
+    "product_descriptions": 0,
+    "product_names": 0,
+    "strong": 0,
+    "title": 0
+   },
+   "cardigan": {
+    "any": 1,
+    "description": 1,
+    "product_descriptions": 0,
+    "product_names": 1,
+    "strong": 1,
+    "title": 0
+   },
+   "clothing": {
+    "any": 77,
+    "description": 14,
+    "product_descriptions": 0,
+    "product_names": 3,
+    "strong": 69,
+    "title": 69
+   },
+   "coat": {
+    "any": 4,
+    "description": 4,
+    "product_descriptions": 0,
+    "product_names": 0,
+    "strong": 0,
+    "title": 0
+   },
+   "costume": {
+    "any": 2,
+    "description": 2,
+    "product_descriptions": 0,
+    "product_names": 2,
+    "strong": 2,
+    "title": 2
+   },
+   "dress": {
+    "any": 9,
+    "description": 8,
+    "product_descriptions": 0,
+    "product_names": 3,
+    "strong": 4,
+    "title": 2
+   },
+   "garment": {
+    "any": 40,
+    "description": 40,
+    "product_descriptions": 0,
+    "product_names": 6,
+    "strong": 6,
+    "title": 4
+   },
+   "gloves": {
+    "any": 6,
+    "description": 6,
+    "product_descriptions": 0,
+    "product_names": 2,
+    "strong": 2,
+    "title": 2
+   },
+   "hat": {
+    "any": 8,
+    "description": 8,
+    "product_descriptions": 0,
+    "product_names": 1,
+    "strong": 1,
+    "title": 1
+   },
+   "hoodie": {
+    "any": 7,
+    "description": 7,
+    "product_descriptions": 0,
+    "product_names": 4,
+    "strong": 4,
+    "title": 4
+   },
+   "jacket": {
+    "any": 10,
+    "description": 10,
+    "product_descriptions": 0,
+    "product_names": 4,
+    "strong": 4,
+    "title": 4
+   },
+   "leggings": {
+    "any": 1,
+    "description": 1,
+    "product_descriptions": 0,
+    "product_names": 0,
+    "strong": 0,
+    "title": 0
+   },
+   "loungewear": {
+    "any": 9,
+    "description": 8,
+    "product_descriptions": 0,
+    "product_names": 4,
+    "strong": 6,
+    "title": 6
+   },
+   "nightgown": {
+    "any": 21,
+    "description": 21,
+    "product_descriptions": 0,
+    "product_names": 19,
+    "strong": 19,
+    "title": 17
+   },
+   "onesie": {
+    "any": 0,
+    "description": 0,
+    "product_descriptions": 0,
+    "product_names": 0,
+    "strong": 0,
+    "title": 0
+   },
+   "outerwear": {
+    "any": 2,
+    "description": 0,
+    "product_descriptions": 0,
+    "product_names": 0,
+    "strong": 2,
+    "title": 2
+   },
+   "pajama": {
+    "any": 57,
+    "description": 57,
+    "product_descriptions": 0,
+    "product_names": 49,
+    "strong": 49,
+    "title": 45
+   },
+   "pants": {
+    "any": 29,
+    "description": 29,
+    "product_descriptions": 0,
+    "product_names": 7,
+    "strong": 7,
+    "title": 6
+   },
+   "pyjama": {
+    "any": 0,
+    "description": 0,
+    "product_descriptions": 0,
+    "product_names": 0,
+    "strong": 0,
+    "title": 0
+   },
+   "robe": {
+    "any": 27,
+    "description": 27,
+    "product_descriptions": 0,
+    "product_names": 23,
+    "strong": 23,
+    "title": 23
+   },
+   "romper": {
+    "any": 5,
+    "description": 5,
+    "product_descriptions": 0,
+    "product_names": 5,
+    "strong": 5,
+    "title": 5
+   },
+   "scarf": {
+    "any": 1,
+    "description": 1,
+    "product_descriptions": 0,
+    "product_names": 0,
+    "strong": 0,
+    "title": 0
+   },
+   "shirt": {
+    "any": 20,
+    "description": 19,
+    "product_descriptions": 0,
+    "product_names": 0,
+    "strong": 1,
+    "title": 1
+   },
+   "shorts": {
+    "any": 14,
+    "description": 14,
+    "product_descriptions": 0,
+    "product_names": 3,
+    "strong": 3,
+    "title": 2
+   },
+   "skirt": {
+    "any": 3,
+    "description": 3,
+    "product_descriptions": 0,
+    "product_names": 1,
+    "strong": 1,
+    "title": 1
+   },
+   "sleep sack": {
+    "any": 2,
+    "description": 2,
+    "product_descriptions": 0,
+    "product_names": 2,
+    "strong": 2,
+    "title": 2
+   },
+   "sleepwear": {
+    "any": 51,
+    "description": 20,
+    "product_descriptions": 0,
+    "product_names": 14,
+    "strong": 47,
+    "title": 47
+   },
+   "socks": {
+    "any": 5,
+    "description": 5,
+    "product_descriptions": 0,
+    "product_names": 4,
+    "strong": 4,
+    "title": 4
+   },
+   "sweater": {
+    "any": 3,
+    "description": 3,
+    "product_descriptions": 0,
+    "product_names": 2,
+    "strong": 2,
+    "title": 2
+   },
+   "sweatshirt": {
+    "any": 7,
+    "description": 6,
+    "product_descriptions": 0,
+    "product_names": 5,
+    "strong": 5,
+    "title": 5
+   },
+   "swimsuit": {
+    "any": 1,
+    "description": 1,
+    "product_descriptions": 0,
+    "product_names": 1,
+    "strong": 1,
+    "title": 1
+   },
+   "wearable blanket": {
+    "any": 0,
+    "description": 0,
+    "product_descriptions": 0,
+    "product_names": 0,
+    "strong": 0,
+    "title": 0
+   }
+  },
+  "broad_textile": {
+   "cotton": {
+    "any": 79,
+    "description": 78,
+    "product_descriptions": 0,
+    "product_names": 7,
+    "strong": 8,
+    "title": 5
+   },
+   "fabric": {
+    "any": 138,
+    "description": 138,
+    "product_descriptions": 0,
+    "product_names": 14,
+    "strong": 14,
+    "title": 13
+   },
+   "fleece": {
+    "any": 14,
+    "description": 14,
+    "product_descriptions": 0,
+    "product_names": 3,
+    "strong": 3,
+    "title": 3
+   },
+   "knit": {
+    "any": 9,
+    "description": 9,
+    "product_descriptions": 0,
+    "product_names": 0,
+    "strong": 0,
+    "title": 0
+   },
+   "polyester": {
+    "any": 62,
+    "description": 62,
+    "product_descriptions": 0,
+    "product_names": 0,
+    "strong": 0,
+    "title": 0
+   },
+   "sewn": {
+    "any": 129,
+    "description": 129,
+    "product_descriptions": 0,
+    "product_names": 0,
+    "strong": 0,
+    "title": 0
+   },
+   "stuffed": {
+    "any": 5,
+    "description": 5,
+    "product_descriptions": 0,
+    "product_names": 1,
+    "strong": 1,
+    "title": 1
+   },
+   "textile": {
+    "any": 5,
+    "description": 1,
+    "product_descriptions": 0,
+    "product_names": 0,
+    "strong": 4,
+    "title": 4
+   }
+  },
+  "excluded_edge": {
+   "boot": {
+    "any": 15,
+    "description": 15,
+    "product_descriptions": 0,
+    "product_names": 10,
+    "strong": 10,
+    "title": 10
+   },
+   "footwear": {
+    "any": 0,
+    "description": 0,
+    "product_descriptions": 0,
+    "product_names": 0,
+    "strong": 0,
+    "title": 0
+   },
+   "helmet": {
+    "any": 53,
+    "description": 52,
+    "product_descriptions": 0,
+    "product_names": 51,
+    "strong": 52,
+    "title": 52
+   },
+   "infant lounger": {
+    "any": 0,
+    "description": 0,
+    "product_descriptions": 0,
+    "product_names": 0,
+    "strong": 0,
+    "title": 0
+   },
+   "lounger": {
+    "any": 23,
+    "description": 22,
+    "product_descriptions": 0,
+    "product_names": 23,
+    "strong": 23,
+    "title": 22
+   },
+   "mattress": {
+    "any": 54,
+    "description": 54,
+    "product_descriptions": 0,
+    "product_names": 43,
+    "strong": 43,
+    "title": 43
+   },
+   "ride-on": {
+    "any": 8,
+    "description": 7,
+    "product_descriptions": 0,
+    "product_names": 7,
+    "strong": 8,
+    "title": 7
+   },
+   "rocker": {
+    "any": 5,
+    "description": 4,
+    "product_descriptions": 0,
+    "product_names": 4,
+    "strong": 4,
+    "title": 3
+   },
+   "sandal": {
+    "any": 5,
+    "description": 5,
+    "product_descriptions": 0,
+    "product_names": 4,
+    "strong": 4,
+    "title": 4
+   },
+   "shoe": {
+    "any": 13,
+    "description": 11,
+    "product_descriptions": 0,
+    "product_names": 2,
+    "strong": 5,
+    "title": 5
+   },
+   "slipper": {
+    "any": 1,
+    "description": 1,
+    "product_descriptions": 0,
+    "product_names": 0,
+    "strong": 0,
+    "title": 0
+   },
+   "sneaker": {
+    "any": 2,
+    "description": 2,
+    "product_descriptions": 0,
+    "product_names": 2,
+    "strong": 2,
+    "title": 2
+   }
+  },
+  "home_textile": {
+   "baby blanket": {
+    "any": 1,
+    "description": 1,
+    "product_descriptions": 0,
+    "product_names": 1,
+    "strong": 1,
+    "title": 1
+   },
+   "bath mat": {
+    "any": 0,
+    "description": 0,
+    "product_descriptions": 0,
+    "product_names": 0,
+    "strong": 0,
+    "title": 0
+   },
+   "blanket": {
+    "any": 15,
+    "description": 15,
+    "product_descriptions": 0,
+    "product_names": 14,
+    "strong": 14,
+    "title": 14
+   },
+   "bumper pad": {
+    "any": 1,
+    "description": 1,
+    "product_descriptions": 0,
+    "product_names": 0,
+    "strong": 0,
+    "title": 0
+   },
+   "comforter": {
+    "any": 0,
+    "description": 0,
+    "product_descriptions": 0,
+    "product_names": 0,
+    "strong": 0,
+    "title": 0
+   },
+   "crib bumper": {
+    "any": 10,
+    "description": 9,
+    "product_descriptions": 0,
+    "product_names": 8,
+    "strong": 10,
+    "title": 10
+   },
+   "curtain": {
+    "any": 0,
+    "description": 0,
+    "product_descriptions": 0,
+    "product_names": 0,
+    "strong": 0,
+    "title": 0
+   },
+   "duvet": {
+    "any": 0,
+    "description": 0,
+    "product_descriptions": 0,
+    "product_names": 0,
+    "strong": 0,
+    "title": 0
+   },
+   "electric blanket": {
+    "any": 2,
+    "description": 2,
+    "product_descriptions": 0,
+    "product_names": 1,
+    "strong": 1,
+    "title": 1
+   },
+   "heated blanket": {
+    "any": 5,
+    "description": 5,
+    "product_descriptions": 0,
+    "product_names": 4,
+    "strong": 4,
+    "title": 4
+   },
+   "heating pad": {
+    "any": 2,
+    "description": 2,
+    "product_descriptions": 0,
+    "product_names": 1,
+    "strong": 1,
+    "title": 1
+   },
+   "mattress pad": {
+    "any": 5,
+    "description": 5,
+    "product_descriptions": 0,
+    "product_names": 3,
+    "strong": 3,
+    "title": 3
+   },
+   "mattress protector": {
+    "any": 0,
+    "description": 0,
+    "product_descriptions": 0,
+    "product_names": 0,
+    "strong": 0,
+    "title": 0
+   },
+   "pet bed": {
+    "any": 0,
+    "description": 0,
+    "product_descriptions": 0,
+    "product_names": 0,
+    "strong": 0,
+    "title": 0
+   },
+   "pillow": {
+    "any": 16,
+    "description": 16,
+    "product_descriptions": 0,
+    "product_names": 6,
+    "strong": 6,
+    "title": 6
+   },
+   "pillowcase": {
+    "any": 0,
+    "description": 0,
+    "product_descriptions": 0,
+    "product_names": 0,
+    "strong": 0,
+    "title": 0
+   },
+   "quilt": {
+    "any": 1,
+    "description": 1,
+    "product_descriptions": 0,
+    "product_names": 1,
+    "strong": 1,
+    "title": 1
+   },
+   "rug": {
+    "any": 7,
+    "description": 7,
+    "product_descriptions": 0,
+    "product_names": 7,
+    "strong": 7,
+    "title": 7
+   },
+   "sauna blanket": {
+    "any": 2,
+    "description": 2,
+    "product_descriptions": 0,
+    "product_names": 2,
+    "strong": 2,
+    "title": 2
+   },
+   "sheet": {
+    "any": 5,
+    "description": 5,
+    "product_descriptions": 0,
+    "product_names": 0,
+    "strong": 0,
+    "title": 0
+   },
+   "sleeping bag": {
+    "any": 1,
+    "description": 1,
+    "product_descriptions": 0,
+    "product_names": 0,
+    "strong": 0,
+    "title": 0
+   },
+   "swaddle": {
+    "any": 0,
+    "description": 0,
+    "product_descriptions": 0,
+    "product_names": 0,
+    "strong": 0,
+    "title": 0
+   },
+   "throw": {
+    "any": 31,
+    "description": 31,
+    "product_descriptions": 0,
+    "product_names": 2,
+    "strong": 3,
+    "title": 2
+   },
+   "towel": {
+    "any": 1,
+    "description": 1,
+    "product_descriptions": 0,
+    "product_names": 1,
+    "strong": 1,
+    "title": 1
+   },
+   "weighted blanket": {
+    "any": 2,
+    "description": 2,
+    "product_descriptions": 0,
+    "product_names": 2,
+    "strong": 2,
+    "title": 2
+   }
+  },
+  "textile_toy": {
+   "cloth book": {
+    "any": 0,
+    "description": 0,
+    "product_descriptions": 0,
+    "product_names": 0,
+    "strong": 0,
+    "title": 0
+   },
+   "cloth doll": {
+    "any": 0,
+    "description": 0,
+    "product_descriptions": 0,
+    "product_names": 0,
+    "strong": 0,
+    "title": 0
+   },
+   "doll clothes": {
+    "any": 0,
+    "description": 0,
+    "product_descriptions": 0,
+    "product_names": 0,
+    "strong": 0,
+    "title": 0
+   },
+   "doll clothing": {
+    "any": 0,
+    "description": 0,
+    "product_descriptions": 0,
+    "product_names": 0,
+    "strong": 0,
+    "title": 0
+   },
+   "fabric book": {
+    "any": 1,
+    "description": 1,
+    "product_descriptions": 0,
+    "product_names": 0,
+    "strong": 0,
+    "title": 0
+   },
+   "fabric doll": {
+    "any": 0,
+    "description": 0,
+    "product_descriptions": 0,
+    "product_names": 0,
+    "strong": 0,
+    "title": 0
+   },
+   "plush": {
+    "any": 34,
+    "description": 33,
+    "product_descriptions": 0,
+    "product_names": 13,
+    "strong": 14,
+    "title": 12
+   },
+   "plush book": {
+    "any": 1,
+    "description": 1,
+    "product_descriptions": 0,
+    "product_names": 0,
+    "strong": 0,
+    "title": 0
+   },
+   "plush rattle": {
+    "any": 1,
+    "description": 1,
+    "product_descriptions": 0,
+    "product_names": 0,
+    "strong": 0,
+    "title": 0
+   },
+   "puppet": {
+    "any": 0,
+    "description": 0,
+    "product_descriptions": 0,
+    "product_names": 0,
+    "strong": 0,
+    "title": 0
+   },
+   "rag doll": {
+    "any": 0,
+    "description": 0,
+    "product_descriptions": 0,
+    "product_names": 0,
+    "strong": 0,
+    "title": 0
+   },
+   "sensory toy": {
+    "any": 2,
+    "description": 2,
+    "product_descriptions": 0,
+    "product_names": 0,
+    "strong": 0,
+    "title": 0
+   },
+   "soft toy": {
+    "any": 0,
+    "description": 0,
+    "product_descriptions": 0,
+    "product_names": 0,
+    "strong": 0,
+    "title": 0
+   },
+   "stuffed": {
+    "any": 5,
+    "description": 5,
+    "product_descriptions": 0,
+    "product_names": 1,
+    "strong": 1,
+    "title": 1
+   }
+  }
+ },
+ "last_publish_lag": {
+  "1–30 天后": 352,
+  "同一天": 2037,
+  "早于召回日期": 4
+ },
+ "manufacturer_countries": {
+  "Assembled in the United States": 1,
+  "Australia": 2,
+  "Austria": 13,
+  "Bangladesh": 5,
+  "Belgium": 3,
+  "Bosnia": 1,
+  "Bosnia and Herzegovina": 2,
+  "Brazil": 7,
+  "Cambodia": 14,
+  "Canada": 33,
+  "Canada (heater)": 1,
+  "Canada (home energy system)": 1,
+  "Canada (ski kits)": 1,
+  "China": 1504,
+  "China (Adapter)": 1,
+  "China (BPB002 and PB0003)": 1,
+  "China (Mini Lunn, Beau Kid)": 1,
+  "China (adaptor kits)": 1,
+  "China (handlebars)": 1,
+  "China (plug)": 1,
+  "China (wood panels)": 1,
+  "Colombia": 4,
+  "Czech Republic": 2,
+  "Denmark": 4,
+  "Ecuador": 1,
+  "Egypt": 2,
+  "England": 1,
+  "European Union (My Little Pie, Joha)": 1,
+  "Finland": 1,
+  "France": 9,
+  "Germany": 7,
+  "Germany (bicycles)": 1,
+  "Greece": 1,
+  "Guatemala": 2,
+  "Honduras": 1,
+  "Hong Kong": 5,
+  "Hungary (BCD)": 1,
+  "India": 48,
+  "India (Fabric Flavours)": 1,
+  "India (Ibuprofen)": 1,
+  "Indonesia": 17,
+  "Indonesia (Scanner)": 1,
+  "Ireland": 1,
+  "Israel": 2,
+  "Italy": 14,
+  "Italy (IP inflator hose)": 1,
+  "Japan": 20,
+  "Kenya": 1,
+  "Korea": 3,
+  "Kosovo": 2,
+  "Latvia": 1,
+  "Malaysia": 15,
+  "Mexico": 62,
+  "Mexico (valve)": 1,
+  "N/A": 1,
+  "Netherlands": 5,
+  "New Zealand": 1,
+  "Peru": 7,
+  "Philippines": 5,
+  "Poland": 8,
+  "Portugal": 5,
+  "Puerto Rico": 1,
+  "Romania": 5,
+  "Singapore": 1,
+  "Slovakia": 1,
+  "Slovenia (Aprepitant Capsules)": 1,
+  "South Africa": 1,
+  "South Korea": 4,
+  "South Korea (lithium-ion battery module)": 1,
+  "Spain": 2,
+  "Sri Lanka": 4,
+  "Sweden": 4,
+  "Switzerland": 3,
+  "Taiwan": 84,
+  "Taiwan (bicycles)": 1,
+  "Taiwan (power supply)": 1,
+  "Thailand": 22,
+  "Trinidad": 1,
+  "Turkey": 13,
+  "U.S.": 1,
+  "USA": 1,
+  "United Arab Emirates": 1,
+  "United Kingdom": 10,
+  "United State": 2,
+  "United States": 376,
+  "United States (Aspirin)": 1,
+  "United States (Lidocaine and Prilocaine cream)": 1,
+  "United States (bicycles)": 1,
+  "Various countries": 1,
+  "Vietnam": 92,
+  "Vietnam (MMA008)": 1
+ },
+ "multi_product_records": 0,
+ "product_type_by_year": {
+  "2020": {},
+  "2021": {},
+  "2022": {},
+  "2023": {},
+  "2024": {},
+  "2025": {},
+  "2026": {
+   "Above-ground Swimming Pools (Excl Portable Pools)|731": 1,
+   "Adapter/Power Supply/Charger/Battery|1808": 5,
+   "Adult Bed Rails|1791": 6,
+   "Air Conditioners|1811": 1,
+   "Air Conditioners|371": 1,
+   "Air Rifles/Air Guns/BB Guns & Accessories|1814": 1,
+   "All Terrain Vehicles (ATVs)|1817": 4,
+   "Baby Bathtub Seats or Rings (Not Toys)|807": 1,
+   "Baby Walkers or Jumpers|777": 1,
+   "Bags, Not Specified|1327": 1,
+   "Bars|1770": 1,
+   "Battery Chargers|1200": 2,
+   "Bed Rails|232": 1,
+   "Bicycles & Accessories|1850": 5,
+   "Bicycles or Accessories|1332": 1,
+   "Blenders|1852": 1,
+   "Blinds, Shades & Cords|1853": 2,
+   "Blocks, Stacking Toys or Pull Toys|823": 1,
+   "Boilers|350": 1,
+   "Books, Magazines, Albums|1170": 1,
+   "Business and Office Machines|178": 1,
+   "Carpets/Rugs|1875": 1,
+   "Chairs, Not Specified|1766": 1,
+   "Circular Saws|1883": 1,
+   "Cleaners/Cleaning Products|1884": 1,
+   "Cleaning Equipment, Inc. Brooms, Mops, Brushes, Etc|1241": 2,
+   "Climbing Equipment|1885": 1,
+   "Clothing|19": 1,
+   "Containers,plastic,incl.bottles,bowls, Etc.|1320": 2,
+   "Costume/Children`s Jewelry|1900": 1,
+   "Desks, Dressers, Chests, Bureaus, or Buffets|237": 9,
+   "Drinking Glass, Non-glass, Inc. Plastic, Paper, Pottery|1057": 1,
+   "Dryers|1918": 1,
+   "Electric Blankets/Warmers|1923": 3,
+   "Electric Counter-top Ovens, Broilers or Toaster Ovens|549": 1,
+   "Electric Grills|898": 1,
+   "Electric Heating Pads|215": 1,
+   "Electric Lighting Equipment, Not Specified|273": 1,
+   "Electric Space Heaters,not Otherwise Specified|987": 1,
+   "Electric holiday decorations (excl. Christmas tree lights)|288": 1,
+   "Electric power-assisted pedal bikes (excl offroad/minibikes)|2255": 1,
+   "Eyeglasses|110": 1,
+   "Fire Extinguishers|1939": 1,
+   "Floor Lamps or Table Lamps, Electric (Excl Halogen)|276": 1,
+   "Fuel Containers|1959": 1,
+   "Gas Leak Detector Fluid|1968": 1,
+   "Gas Ranges (With Ovens)|975": 1,
+   "Gas or Lp Heaters, Not Specified|1035": 1,
+   "Gas-burning Fireplaces, Factory Built|358": 1,
+   "Generators|1974": 1,
+   "Go-carts,all-terrain Vehicles,etc.,(4 or More Wheels)|1714": 1,
+   "Greenhouse or Gardening Supplies (excl hoses, sprayers, etc|874": 1,
+   "Grills, Not Specified|902": 1,
+   "Hair Dryers|1982": 3,
+   "Hatchets or Axes|878": 1,
+   "Headgear or Helmets|1342": 5,
+   "Helmets & Helmet Accessories|1995": 1,
+   "Hi-fi and Stereo Equip., Amplifiers, Speakers|1104": 1,
+   "High Chairs|1996": 2,
+   "Horseback Riding Accessories|2001": 1,
+   "Infant Bedding- Blankets, Pads, Pillows, Sheets, Etc|1479": 2,
+   "Inflatable Bouncers|2011": 1,
+   "Jewelry|2016": 1,
+   "Kitchen Gadgets, Not Elsewhere Classified|601": 1,
+   "Ladders & Accessories|2024": 1,
+   "Lawn Mowers, Not Specified|907": 1,
+   "Lights & Accessories|2029": 5,
+   "Locks (Combination/Key)|2032": 1,
+   "Magnets|2035": 2,
+   "Mattresses & Covers|2041": 1,
+   "Mattresses, Not Otherwise Specified|1182": 4,
+   "Minibikes or Trail Bikes|1741": 1,
+   "Motorcycles/Dirt Bikes (Off-Road) & Accessories|2049": 2,
+   "Motorized Vehicles, Nec (3 or More Wheels)|743": 1,
+   "Night-lights|792": 1,
+   "Nightwear|123": 4,
+   "Nonbaby Mattresses|225": 1,
+   "Other Toys|1441": 3,
+   "Outdoor Patio Heaters or Firepits (Manufactured)|895": 1,
+   "Playpens/Play yards|2073": 1,
+   "Portable Gasoline Cooking Stoves/grills|1345": 1,
+   "Powered Pumps|1469": 1,
+   "Pressure Washers|2080": 4,
+   "Purses|2084": 1,
+   "Recreational Vehicles (Unlicensed)|88": 1,
+   "Rocking Chair|239": 1,
+   "Saunas|2111": 2,
+   "Shower Items|2123": 1,
+   "Slides or Sliding Boards|717": 1,
+   "Speakers|2141": 3,
+   "Squeeze or Squeaker Toys|831": 4,
+   "Swimming Pool Equipment|733": 1,
+   "Swing Sets|2160": 1,
+   "Swings or Swing Sets|722": 1,
+   "Swings|1356": 1,
+   "Teething Items|2166": 1,
+   "Timers|2174": 1,
+   "Toilets|472": 1,
+   "Tools Miscellaneous|2177": 1,
+   "Towels or Cloths|219": 1,
+   "Toy Figures|2192": 2,
+   "Toy Miscellaneous|2198": 1,
+   "Toy Vehicles, Not Specified|1797": 1,
+   "Toys & Children|15": 1,
+   "Toys|1386": 10,
+   "Unpowered Coffee Makers or Teapots|585": 1,
+   "Water Heaters, Not Specified|466": 1
+  }
+ },
+ "raw_sub_keys": {
+  "Distributors": {
+   "CompanyID": 629,
+   "Name": 629
+  },
+  "Hazards": {
+   "HazardType": 2391,
+   "HazardTypeID": 2391,
+   "Name": 2391
+  },
+  "Images": {
+   "Caption": 8416,
+   "URL": 8416
+  },
+  "Importers": {
+   "CompanyID": 1448,
+   "Name": 1448
+  },
+  "Inconjunctions": {
+   "URL": 579
+  },
+  "Injuries": {
+   "Name": 2390
+  },
+  "ManufacturerCountries": {
+   "Country": 2500
+  },
+  "Manufacturers": {
+   "CompanyID": 745,
+   "Name": 745
+  },
+  "ProductUPCs": {
+   "UPC": 527
+  },
+  "Products": {
+   "CategoryID": 2393,
+   "Description": 2393,
+   "Model": 2393,
+   "Name": 2393,
+   "NumberOfUnits": 2393,
+   "Type": 2393
+  },
+  "Remedies": {
+   "Name": 2392
+  },
+  "RemedyOptions": {
+   "Option": 2596
+  },
+  "Retailers": {
+   "CompanyID": 2427,
+   "Name": 2427
+  }
+ },
+ "raw_top_keys": {
+  "ConsumerContact": 2393,
+  "Description": 2393,
+  "Distributors": 2393,
+  "Hazards": 2393,
+  "Images": 2393,
+  "Importers": 2393,
+  "Inconjunctions": 2393,
+  "Injuries": 2393,
+  "LastPublishDate": 2393,
+  "ManufacturerCountries": 2393,
+  "Manufacturers": 2393,
+  "ProductUPCs": 2393,
+  "Products": 2393,
+  "RecallDate": 2393,
+  "RecallID": 2393,
+  "RecallNumber": 2393,
+  "Remedies": 2393,
+  "RemedyOptions": 2393,
+  "Retailers": 2393,
+  "SoldAtLabel": 2393,
+  "Title": 2393,
+  "URL": 2393
+ },
+ "records_2020_plus": 2393,
+ "remedy_options": {
+  "Consumers should immediately stop using the recalled boilers and contact NTI Boilers to arrange to have a certified technician install the repair at no cost to the consumer. Consumers who must continue using the boiler while awaiting repair should have working smoke and carbon monoxide alarms in their homes.": 1,
+  "Dispose": 15,
+  "Inspect": 4,
+  "Label": 3,
+  "New Instructions": 10,
+  "No Remedy Available": 2,
+  "R": 1,
+  "Refund": 1380,
+  "Repair": 694,
+  "Replace": 486
+ },
+ "text_violations_top100": {
+  "do not comply with minimum safety requirements for children younger than 5 and pose a risk of head injury to those children": 1,
+  "do not comply with one of the performance requirements of the u.s. voluntary industry standard (astm 2057-17). the tip-over restraint kits do not comply with the performance requirements of the u.s. voluntary industry standard (f3096-14)": 1,
+  "do not comply with the coverage, positional stability, and labeling requirements of the cpsc federal safety standard for bicycle helmets. the helmets can fail to protect in the event of a crash, posing a risk of head injury": 1,
+  "do not comply with the dynamic strength of retention system, impact attenuation and certification requirements of the cpsc federal safety regulation for bicycle helmets. the helmets can fail to protect in the event of a crash, posing a risk of head injury": 1,
+  "do not comply with the federal safety standard for bicycle helmets, posing a risk of head injury": 1,
+  "do not comply with the performance requirements of the sturdy act": 2,
+  "do not comply with the performance requirements of the u.s. voluntary industry standard (astm 2057-19)": 2,
+  "do not comply with the performance requirements of the u.s. voluntary industry standard (astm f2057-19)": 4,
+  "do not comply with the performance requirements of the voluntary industry standard astm f2057-19": 2,
+  "do not comply with the positional stability and retention system requirements of the u.s. cpsc federal safety standard for bicycle helmets. the helmets can fail to protect in the event of a crash, posing a risk of head injury": 3,
+  "do not comply with the requirements of the mandatory federal toy regulation because they contain one or more magnets that fit within cpsc's small parts cylinder and the magnets are stronger than permitted. when high-powered magnets are swallowed, the ingested magnets can attract each other, or another metal object, and become lodged in the digestive system. this can result in perforations, twisting and/or blockage of the intestines, infection, blood poisoning and death": 2,
+  "do not comply with the u.s. cpsc federal safety standard for bicycle helmets, posing a risk of head injury": 4,
+  "do not meet the child-resistant requirements for closures under the children's gasoline burn prevention act (cgbpa). the closure for the products is not child-resistant, posing a risk of burn and poisoning to children": 2,
+  "fail to meet federal flammability standards for children's sleepwear, posing a risk of burn injuries to children": 2,
+  "fail to meet flammability standards for children's sleepwear, posing a risk of burn injuries to children": 12,
+  "fail to meet the federal flammability standard for carpets and rugs, posing a fire hazard": 2,
+  "fail to meet the federal flammability standard for children's sleepwear, posing a risk of burn injuries to children": 2,
+  "fail to meet the federal flammability standards for children's sleepwear, posing a risk of burn injuries to children": 26,
+  "fail to meet the federal safety standard for infant bath seats, including requirements for stability and leg openings, and can tip over while in use, posing a drowning hazard to babies": 4,
+  "fail to meet the flammability standards for children's sleepwear, posing a risk of burn injuries to children": 8,
+  "fail to meet the mandatory federal flammability standard for mattresses, posing a fire hazard": 6,
+  "fail to meet the tight-fitting flammability standards for children's sleepwear, posing a risk of burn injuries to children": 2,
+  "fails to meet flammability standards for clothing textiles, posing a risk of burn injuries to consumers": 2,
+  "fails to meet the federal flammability standards for children's sleepwear, posing a risk of burn injuries to children": 9,
+  "violate federal flammability regulations for children's sleepwear, posing a risk of burn injuries to children": 2,
+  "violate federal regulations for adult portable bed rails, posing a serious entrapment hazard and risk of death by asphyxiation. when the bed rails are attached to a bed, users can become entrapped within the bed rail or between the bed rail and the side of the mattress. in addition, the bed rails do not bear the required hazard warning labels": 2,
+  "violate mandatory standards for children's sleepwear flammability, posing a risk of burn injuries to children": 2,
+  "violate multiple provisions of the federal safety regulation for crib mattresses, including the thickness test and missing warnings and labels. the product poses a suffocation hazard to infants": 2,
+  "violate multiple provisions of the federal safety regulation for crib mattresses, including the thickness test, and are missing warnings and labels. the product poses a suffocation hazard to infants": 3,
+  "violate performance and warning label requirements of the sturdy act": 3,
+  "violate the entrapment protection standards of the virginia graeme baker pool and spa safety act (vgba), posing deadly entrapment and drowning hazards to consumers": 3,
+  "violate the entrapment protection standards of the virginia graeme baker pool and spa safety act (vgba), posing deadly entrapment and drowning hazards to swimmers and bathers": 2,
+  "violate the entrapment protection standards of the virginia graeme baker pool and spa safety act (vgba), posing entrapment and drowning hazards to swimmers and bathers": 5,
+  "violate the federal dive sticks ban because they exceeded the compress limit, posing an impalement hazard. in shallow water, children may fall or land on a dive stick, resulting in serious piercing injuries. facial and eye injuries are also possible when children attempt to retrieve the sticks underwater": 2,
+  "violate the federal flammability regulations for children's sleepwear, posing a risk of burn injuries to children": 2,
+  "violate the federal hazardous substance act (fhsa) by omitting the word \"poison\" and other mandatory information on the packaging": 2,
+  "violate the federal standard as required by the sturdy act": 2,
+  "violate the flammability regulations for children's sleepwear, posing a risk of burn injuries to children": 6,
+  "violate the flammability standards for children's sleepwear, posing a risk of burn injuries to children": 5,
+  "violate the mandatory federal flammability regulation for mattress pads, posing a fire hazard": 2,
+  "violate the mandatory federal flammability regulations for carpets and rugs, posing a fire hazard": 2,
+  "violate the mandatory flammability standard for children’s sleepwear, posing a risk of serious burn injuries or death": 2,
+  "violate the mandatory flammability standard for mattresses, posing a risk of serious injury or death from fire": 9,
+  "violate the mandatory flammability standards for children's sleepwear, posing a risk of burn injuries to children": 2,
+  "violate the mandatory safety standard as required by the sturdy act": 9,
+  "violate the mandatory safety standard for bicycle helmets because the helmets do not comply with the impact attenuation, positional stability and certification requirements. the helmets can fail to protect the user in the event of a crash, posing a serious risk of injury or death": 2,
+  "violate the mandatory safety standard for bicycle helmets because the helmets do not comply with the impact attenuation, positional stability, labeling and certification requirements. the helmets can fail to protect the user in the event of a crash, posing a serious risk of injury or death": 4,
+  "violate the mandatory safety standard for bicycle helmets because the helmets do not comply with the positional stability and certification requirements. the helmets can fail to protect the user in the event of a crash, posing a serious risk of injury or death": 2,
+  "violate the mandatory safety standard for children's toys because the toy contains button cell batteries that can be easily accessed by children. if button cell or coin batteries are swallowed, the ingested batteries can cause serious injuries, including internal chemical burns, and death": 2,
+  "violate the mandatory safety standard for children’s toys because the toys contain button cell batteries that can be easily accessed by children. if button cell or coin batteries are swallowed, the ingested batteries can cause serious injuries, including internal chemical burns, and death": 3,
+  "violate the mandatory safety standard for consumer products with button cell and coin batteries because the button batteries can be accessed easily by children, posing an ingestion hazard. additionally, the packaging and product do not have the warnings required under reese's law. when button cell or coin batteries are swallowed, the ingested batteries can cause serious injuries, internal chemical burns and death": 2,
+  "violate the mandatory safety standard for consumer products with button cell and coin batteries because the button batteries can be accessed easily by children, posing an ingestion hazard. additionally, the packaging and product do not have the warnings required under reese’s law. when button cell or coin batteries are swallowed, the ingested batteries can cause serious injuries, internal chemical burns and death": 2,
+  "violate the mandatory safety standard for infant sleep products. the sides are too low to contain an infant and the enclosed openings at the foot of the loungers are wider than allowed, posing serious risks of fall and entrapment hazards to infants. in addition, the baby loungers do not have a stand, posing a fall hazard if used on elevated surfaces. these violations create an unsafe sleeping environment and can cause death or serious injury": 4,
+  "violate the mandatory safety standard for infant sleep products. the sides are too low to contain an infant and the enclosed openings at the foot of the loungers are wider than allowed, posing serious risks of fall and entrapment hazards to infants. in addition, the baby loungers do not have a stand, posing a fall hazard if used on elevated surfaces. these violations create an unsafe sleeping environment and can cause death or serious injury to infants": 2,
+  "violate the mandatory safety standard for infant support cushions because the padding can obstruct an infant's breathing, posing a serious risk of injury or deadly suffocation hazard": 2,
+  "violate the mandatory safety standard for toys because the battery compartment within the led light ring contains button cell batteries that can be easily accessed by children. when button cell or coin batteries are swallowed, the ingested batteries can cause serious injuries, internal chemical burns and death": 2,
+  "violate the mandatory safety standard for toys because they contain button cell batteries that can be easily accessed by children. if button cell or coin batteries are swallowed, the ingested batteries can cause serious injuries, including internal chemical burns, and death": 3,
+  "violate the mandatory safety standards as required by the sturdy act": 13,
+  "violate the mandatory safety standards for children's sleepwear, posing a risk of serious injury or death to children from burns": 2,
+  "violate the mandatory safety standards for nursing pillows and infant support cushions because they can obstruct an infant's breathing, posing a serious risk of injury or death from suffocation": 2,
+  "violate the mandatory safety standards for nursing pillows because they can obstruct an infant’s breathing, posing a serious risk of injury or death from suffocation": 2,
+  "violate the mandatory safety standards for portable fuel containers because they lack flame mitigation devices required under the portable fuel container safety act, posing a deadly risk of flash fire. in addition, the children's gasoline burn prevention act requires all closures on portable gasoline fuel containers to be child resistant. the spout on the product is not child-resistant, posing a risk of burn and poisoning to children": 2,
+  "violate the mandatory standard as required by the sturdy act": 18,
+  "violate the mandatory standard for adult portable bed rails because users can become entrapped within the bed rail or between the bed rail and the side of the mattress, posing a serious entrapment hazard and risk of death by asphyxiation. in addition, the bed rails do not bear the required hazard warning labels": 8,
+  "violate the mandatory standard for adult portable bed rails because users can become entrapped within the bed rail or between the bed rail and the side of the mattress, posing a serious entrapment hazard and risk of death by asphyxiation. the bed rails do not meet structural stability or retention strap requirements, posing a fall hazard. the bed rails' push pins and push pin holes are incorrectly sized, posing a laceration hazard": 2,
+  "violate the mandatory standard for adult portable bed rails because when the bed rails are attached to a bed, users can become entrapped within the bed rail or between the bed rail and the side of the mattress, posing a serious entrapment hazard and risk of death by asphyxiation": 2,
+  "violate the mandatory standard for adult portable bed rails because when the bed rails are attached to a bed, users can become entrapped within the bed rail or between the bed rail and the side of the mattress, posing a serious entrapment hazard and risk of death by asphyxiation. in addition, the bed rails do not bear the required hazard warning labels": 6,
+  "violate the mandatory standard for expansion gates and expandable enclosures because a child's torso can fit through the opening between the gate and the floor, posing a risk of serious injury or death": 3,
+  "violate the mandatory standard for high chairs because they were": 2,
+  "violate the mandatory standard for infant bath seats because they are unstable and can tip over while in use, posing a risk of serious injury or death": 4,
+  "violate the mandatory standard for infant sleep products because the sides are shorter than the minimum side height limit to secure the infant": 3,
+  "violate the mandatory standard for infant walkers because they can fit through a standard doorway and fail to stop at the edge of a step, posing a deadly fall hazard. in addition, the infant walkers have leg openings that allow the child to slip down until the child's head can become entrapped, posing a risk of serious injury or death": 2,
+  "violate the mandatory standard for infant walkers because they can fit through a standard doorway and fail to stop at the edge of a step, posing a risk of serious injury or death": 2,
+  "violate the mandatory standard for toys because the sets contain loose magnets, posing an ingestion hazard to children. when high-powered magnets are swallowed, they can attract each other, or other metal objects, and become lodged in the digestive system. this can result in perforations, twisting, and/or blockage of the intestines, blood poisoning and death": 2,
+  "violate the mandatory standard for toys because the silicone strings are smaller and longer than permitted. the strings can reach the back of children's throat and become lodged, posing a serious risk of respiratory distress and deadly choking hazard": 3,
+  "violate the mandatory standard for toys because they are loose high-powered magnets, posing an ingestion hazard to children. when high-powered magnets are swallowed, they can attract each other, or other metal objects, and become lodged in the digestive system. this can result in perforations, twisting, and/or blockage of the intestines, blood poisoning and death": 2,
+  "violate the mandatory standard for toys because they can liberate loose high-powered magnets posing an ingestion hazard to children. when high-powered magnets are swallowed, the ingested magnets can attract each other or other metal objects and become lodged in the digestive system. this can result in perforations, twisting, and/or blockage of the intestines, blood poisoning and death": 3,
+  "violate the mandatory standard for toys because they contain button cell batteries and the compartments that hold the batteries can be easily accessed by children, posing a deadly ingestion hazard to children. when button cell and coin batteries are swallowed, the ingested batteries can cause serious injuries, internal chemical burns and death": 2,
+  "violate the mandatory standard for toys because they contain loose magnets posing an ingestion hazard to children. when high-powered magnets are swallowed, the ingested magnets can attract each other, or other metal objects, and become lodged in the digestive system. this can result in perforations, twisting, and/or blockage of the intestines, blood poisoning and death": 2,
+  "violate the mandatory standard for toys because they contain small balls and are intended for children under three years of age, posing a deadly choking hazard": 2,
+  "violate the mandatory standard required by the sturdy act": 4,
+  "violate the mandatory standards for flammability of children's sleepwear, posing a risk of burn injuries to children": 2,
+  "violate the performance requirements of the sturdy act because they can tip over with fewer than 60 pounds applied horizontally, and the dressers also fail to meet the labeling requirements of the sturdy act": 2,
+  "violate the smoldering ignition requirements of the federal mattress flammability regulation, posing a fire hazard": 2,
+  "violate the teething toy provision of the mandatory standard for children's toys": 2,
+  "violates the cpsc federal safety regulation for bicycle helmets. the helmets can fail to protect in the event of a crash, posing a risk of head injury": 2,
+  "violates the federal hazardous substance act (fhsa) by omitting mandatory information on the packaging": 2,
+  "violates the federal hazardous substance act (fhsa) by omitting the word \"poison\" for poisonous chemicals": 2,
+  "violates the federal hazardous substance act (fhsa) by omitting the word \"poison\" for poisonous chemicals and the mandatory hazard statement on the front on the packaging": 2,
+  "violates the federal hazardous substances act (fhsa) by omitting the mandatory information on the packaging": 3,
+  "violates the small ball ban, posing a deadly choking hazard": 2,
+  "violating the battery-operated toys requirements under the mandatory standard for toys. if a child swallows a button cell or coin battery, it can cause serious injuries, internal chemical burns or death": 2,
+  "violation of the federal regulations and present a substantial product hazard": 3,
+  "violation of the federal regulations for children's upper outerwear and present a substantial product hazard": 2,
+  "violation of the federal regulations for window coverings": 2,
+  "violation of the federal regulations for window coverings and present a substantial product hazard": 2,
+  "violation of the federal regulations for window coverings and present a substantial product hazard. the window blinds also violate federal regulations for labeling of window coverings": 2,
+  "violation of the federal regulations for window coverings and present a substantial product hazard. the window shades also violate federal regulations for labeling of window coverings": 2,
+  "violations create an unsafe sleeping environment for infants": 2,
+  "violations create an unsafe sleeping environment for infants, posing a risk of serious injury or death": 4
+ },
+ "title_due_to_phrases_top100": {
+  "battery ingestion hazard": 4,
+  "burn and fire hazards": 16,
+  "burn and laceration hazards": 5,
+  "burn hazard": 74,
+  "burn hazard and": 11,
+  "carbon monoxide poisoning hazard": 4,
+  "child entrapment hazard": 6,
+  "choking and laceration hazards": 4,
+  "choking hazard": 84,
+  "crash and injury hazards": 29,
+  "crash hazard": 59,
+  "crash hazard and": 3,
+  "crush hazard": 4,
+  "dangerous lead exposure for young children": 3,
+  "drowning hazard": 17,
+  "electric shock hazard": 3,
+  "electrocution and shock hazards": 3,
+  "electrocution or shock hazard": 5,
+  "entrapment and suffocation hazards": 3,
+  "entrapment hazard": 10,
+  "failure to alert to fire": 3,
+  "failure to meet child resistant packaging requirement": 53,
+  "failure to meet child resistant packaging requirement and": 3,
+  "failure to meet child resistant packaging requirements": 10,
+  "failure to meet child-resistant packaging requirement": 6,
+  "failure to meet child-resistant packaging requirement and": 6,
+  "fall and crash hazards": 4,
+  "fall and entrapment hazards": 4,
+  "fall and injury hazards": 54,
+  "fall and laceration hazards": 3,
+  "fall hazard": 111,
+  "fire and burn hazards": 93,
+  "fire and injury hazards": 4,
+  "fire and laceration hazards": 6,
+  "fire hazard": 214,
+  "impact hazard": 8,
+  "impact injury hazard": 22,
+  "ingestion hazard": 22,
+  "injury and laceration hazards": 7,
+  "injury hazard": 81,
+  "laceration hazard": 68,
+  "lead poisoning hazard": 4,
+  "magnet ingestion hazard": 6,
+  "risk of carbon monoxide poisoning": 4,
+  "risk of electric shock": 4,
+  "risk of exposure to bacteria": 9,
+  "risk of head injury": 32,
+  "risk of injury": 4,
+  "risk of loss of emergency communications": 5,
+  "risk of mold exposure": 4,
+  "risk of poisoning": 7,
+  "risk of serious injury and death from entrapment and fall hazards": 8,
+  "risk of serious injury from burn hazard": 4,
+  "risk of serious injury from fall hazard": 10,
+  "risk of serious injury from fire and burn hazards": 7,
+  "risk of serious injury or death from battery ingestion": 52,
+  "risk of serious injury or death from battery ingestion hazard": 6,
+  "risk of serious injury or death from burn hazard": 13,
+  "risk of serious injury or death from child poisoning": 26,
+  "risk of serious injury or death from choking": 17,
+  "risk of serious injury or death from choking hazard": 21,
+  "risk of serious injury or death from crash hazard": 15,
+  "risk of serious injury or death from entrapment": 6,
+  "risk of serious injury or death from entrapment and asphyxiation": 27,
+  "risk of serious injury or death from entrapment and asphyxiation hazards": 7,
+  "risk of serious injury or death from entrapment and drowning hazards": 12,
+  "risk of serious injury or death from entrapment and fall hazards": 8,
+  "risk of serious injury or death from fall and entrapment hazards": 8,
+  "risk of serious injury or death from fall hazard": 23,
+  "risk of serious injury or death from fire": 5,
+  "risk of serious injury or death from fire and burn hazards": 19,
+  "risk of serious injury or death from fire hazard": 18,
+  "risk of serious injury or death from flash fire, burn and child poisoning": 4,
+  "risk of serious injury or death from head injury": 16,
+  "risk of serious injury or death from ingestion hazard": 7,
+  "risk of serious injury or death from magnet ingestion": 24,
+  "risk of serious injury or death from magnet ingestion hazard": 5,
+  "risk of serious injury or death from poisoning to young children": 4,
+  "risk of serious injury or death from suffocation": 9,
+  "risk of serious injury or death from suffocation hazard": 5,
+  "risk of serious injury or death from tip-over and entrapment": 13,
+  "risk of serious injury or death from tip-over and entrapment hazards": 40,
+  "risk of serious injury or death from water bead ingestion": 5,
+  "risk of serious injury or death to children from drowning": 4,
+  "serious entrapment and asphyxia hazards": 5,
+  "serious injury hazard": 4,
+  "serious injury hazard and risk of death": 8,
+  "serious risk of injury or death from shock and electrocution hazards": 12,
+  "shock hazard": 11,
+  "strangulation and entanglement hazards and risk of serious injury or death": 7,
+  "strangulation hazard": 6,
+  "suffocation hazard": 6,
+  "suffocation hazard for infants": 6,
+  "tip-over and entrapment hazards": 25,
+  "violation of federal flammability standard": 9,
+  "violation of federal flammability standard and burn hazard": 12,
+  "violation of federal flammability standards and burn hazard": 39,
+  "violation of federal lead content ban": 18,
+  "violation of the federal lead paint ban": 7,
+  "violation of the virginia graeme baker pool and spa safety act": 5
+ },
+ "title_hazard_terms": {
+  "act": 2,
+  "amputation": 8,
+  "and": 1,
+  "asphyxia": 8,
+  "asphyxiation": 9,
+  "burn": 362,
+  "chemical": 2,
+  "choking": 125,
+  "collision": 6,
+  "crash": 138,
+  "crush": 9,
+  "crushing": 5,
+  "drowning": 41,
+  "electrocution": 35,
+  "entanglement": 17,
+  "entrapment": 174,
+  "explosion": 10,
+  "exposure": 1,
+  "fall": 271,
+  "fire": 443,
+  "impact": 32,
+  "ingestion": 67,
+  "injury": 262,
+  "irritation": 3,
+  "jetting": 2,
+  "laceration": 130,
+  "leak": 1,
+  "monoxide": 4,
+  "obstruction": 2,
+  "over": 1,
+  "overheating": 5,
+  "pinching": 1,
+  "poisoning": 22,
+  "projectile": 4,
+  "puncture": 3,
+  "risk": 5,
+  "scald": 2,
+  "serious": 1,
+  "shock": 61,
+  "spreading": 1,
+  "strangulation": 28,
+  "suffocation": 37,
+  "tip-over": 79
+ },
+ "title_recall_alert": 381,
+ "title_violations": {
+  "fails to meet safety requirements for infant sleep products": 1,
+  "failure to comply with federal safety standard for crib mattresses": 1,
+  "failure to meet bicycle helmet standard requirements": 1,
+  "failure to meet child resistant packaging requirement": 53,
+  "failure to meet child resistant packaging requirement and violation of fhsa labeling (recall alert)": 3,
+  "failure to meet child resistant packaging requirements": 10,
+  "failure to meet child resistant packaging requirements and violation of fhsa labeling requirement": 1,
+  "failure to meet child-resistant packaging and fhsa labeling requirements (recall alert)": 1,
+  "failure to meet child-resistant packaging requirement": 6,
+  "failure to meet child-resistant packaging requirement and violation of fhsa labeling requirement": 3,
+  "failure to meet child-resistant packaging requirement and violation of fhsa labeling requirement (recall alert)": 3,
+  "failure to meet federal flammability standard": 1,
+  "failure to meet federal safety regulation for toy magnet sets": 2,
+  "failure to meet federal safety regulations for projectile toys": 1,
+  "violate federal dive sticks ban": 2,
+  "violate federal lead content and phthalates bans": 1,
+  "violate federal lead content ban": 1,
+  "violate federal lead paint ban": 1,
+  "violate federal phthalates ban": 1,
+  "violate federal regulations": 2,
+  "violate federal regulations for hairdryers": 1,
+  "violate federal regulations for window coverings": 2,
+  "violate federal requirements for bicycles": 1,
+  "violate federal statute for child-resistant packaging of button cell and coin batteries": 1,
+  "violate federal statute for child-resistant packaging of coin batteries": 2,
+  "violate fireworks ban": 1,
+  "violate mandatory flammability standard for mattresses": 1,
+  "violate mandatory flammability standards for children's sleepwear": 1,
+  "violate mandatory small parts ban": 1,
+  "violate mandatory standard for adult portable bed r adult portable bed rails recalled": 1,
+  "violate mandatory standard for adult portable bed rails": 19,
+  "violate mandatory standard for all-terrain vehicles": 1,
+  "violate mandatory standard for atvs": 5,
+  "violate mandatory standard for bicycle helmets": 6,
+  "violate mandatory standard for carpets and rugs": 1,
+  "violate mandatory standard for child-resistant packaging": 7,
+  "violate mandatory standard for children's sleepwear": 3,
+  "violate mandatory standard for children's toys": 1,
+  "violate mandatory standard for children’s sleepwear": 1,
+  "violate mandatory standard for clothing storage units": 21,
+  "violate mandatory standard for clothing textiles": 1,
+  "violate mandatory standard for consumer products with button cell batteries": 8,
+  "violate mandatory standard for consumer products with coin batteries": 5,
+  "violate mandatory standard for high chairs": 3,
+  "violate mandatory standard for infant bath seats": 3,
+  "violate mandatory standard for infant sleep products": 1,
+  "violate mandatory standard for infant support cushions": 2,
+  "violate mandatory standard for infant walkers": 5,
+  "violate mandatory standard for lawn mowers": 1,
+  "violate mandatory standard for magnets": 3,
+  "violate mandatory standard for mattress flammability": 7,
+  "violate mandatory standard for multipurpose lighters": 1,
+  "violate mandatory standard for play yards": 2,
+  "violate mandatory standard for portable fuel containers": 2,
+  "violate mandatory standard for teething toys": 1,
+  "violate mandatory standard for toys": 42,
+  "violate mandatory standard for toys:": 1,
+  "violate mandatory standards for children's sleepwear": 3,
+  "violate mandatory standards for children’s sleepwear": 2,
+  "violate mandatory standards for mattresses": 1,
+  "violate mandatory standards for nursing pillows": 2,
+  "violate mandatory standards for nursing pillows and infant support cushions": 2,
+  "violate small ball ban": 1,
+  "violate small parts ban": 5,
+  "violate small parts ban and mandatory standard for toys": 2,
+  "violate virginia graeme baker pool & spa safety act": 6,
+  "violates federal crib bumper ban": 4,
+  "violates federal hazardous substances act and phthalates ban": 1,
+  "violates federal lead content and phthalates bans and standard for toys": 1,
+  "violates federal lead content ban": 3,
+  "violates federal lead content ban and mandatory standard for toys": 1,
+  "violates federal phthalates ban": 2,
+  "violates federal regulations for children's upper outerwear": 1,
+  "violates federal rule for children's upper outerwear": 1,
+  "violates federal rule for window coverings": 2,
+  "violates federal standard for gates and enclosures": 1,
+  "violates federal standard for infant sleep products and federal crib bumper ban": 1,
+  "violates federal standard for mattress flammability": 1,
+  "violates federal statute for child-resistant packaging of button cell and coin batteries": 1,
+  "violates federal statute for child-resistant packaging of coin batteries": 2,
+  "violates fhsa labeling requirements": 1,
+  "violates mandatory flammability standard for mattresses": 1,
+  "violates mandatory flammability standards": 2,
+  "violates mandatory flammability standards for children's sleepwear": 5,
+  "violates mandatory standard": 1,
+  "violates mandatory standard for adult portable bed rails": 11,
+  "violates mandatory standard for atvs": 2,
+  "violates mandatory standard for bedside sleepers": 1,
+  "violates mandatory standard for bicycle helmets": 11,
+  "violates mandatory standard for child resistant packaging": 3,
+  "violates mandatory standard for child resistant packaging and fhsa labeling requirements": 1,
+  "violates mandatory standard for child-resistant packaging": 19,
+  "violates mandatory standard for children's portable bed rails": 2,
+  "violates mandatory standard for children's sleepwear": 3,
+  "violates mandatory standard for cigarette lighters": 2,
+  "violates mandatory standard for clothing storage units": 24,
+  "violates mandatory standard for consumer products with button cell batteries": 8,
+  "violates mandatory standard for consumer products with coin batteries": 7,
+  "violates mandatory standard for consumer products with coin batteries and statute for battery packaging": 1,
+  "violates mandatory standard for crib mattresses": 3,
+  "violates mandatory standard for gates and enclosures": 6,
+  "violates mandatory standard for high chairs": 2,
+  "violates mandatory standard for infant bath seats": 2,
+  "violates mandatory standard for infant sleep products": 10,
+  "violates mandatory standard for infant sleep products and inclined sleepers ban": 1,
+  "violates mandatory standard for infant support cushions": 1,
+  "violates mandatory standard for magnets": 1,
+  "violates mandatory standard for mattress flammability": 2,
+  "violates mandatory standard for multipurpose lighters": 3,
+  "violates mandatory standard for portable fuel containers": 1,
+  "violates mandatory standard for portable fuel containers and fhsa labeling requirements": 1,
+  "violates mandatory standard for portable hook-on chairs": 1,
+  "violates mandatory standard for strollers": 2,
+  "violates mandatory standard for toy magnets": 1,
+  "violates mandatory standard for toys": 25,
+  "violates mandatory standards for children's sleepwear": 3,
+  "violates mandatory standards for mattresses": 1,
+  "violates mandatory standards for portable fuel containers": 5,
+  "violates mandatory standards for portable fuel containers and hazardous substances": 1,
+  "violates multiple federal safety standards": 1,
+  "violates multiple mandatory standards": 1,
+  "violates multiple standards": 1,
+  "violates small ball ban": 1,
+  "violates small parts ban": 3,
+  "violates the mandatory toy standard and child resistant coin battery packaging standard": 1,
+  "violates the mandatory toy standard for batteries": 1,
+  "violates the small ball ban": 3,
+  "violates the small parts ban": 1,
+  "violates virginia graeme baker pool & spa safety act": 6,
+  "violation of bath seat requirements": 1,
+  "violation of child resistant packaging requirement": 1,
+  "violation of federal atv safety regulations": 2,
+  "violation of federal atv safety standard": 4,
+  "violation of federal ban for lead in paint": 2,
+  "violation of federal ban on crib bumpers": 2,
+  "violation of federal crib bumper ban": 3,
+  "violation of federal firework safety standards": 1,
+  "violation of federal flammability regulation for clothing": 1,
+  "violation of federal flammability regulations": 12,
+  "violation of federal flammability regulations for children's sleepwear": 4,
+  "violation of federal flammability requirement": 1,
+  "violation of federal flammability standard": 9,
+  "violation of federal flammability standard (recall alert)": 1,
+  "violation of federal flammability standard and burn hazard": 12,
+  "violation of federal flammability standard and fire hazard": 3,
+  "violation of federal flammability standard for mattresses": 1,
+  "violation of federal flammability standards": 9,
+  "violation of federal flammability standards and burn hazard": 35,
+  "violation of federal flammability standards and burn hazard (recall alert)": 4,
+  "violation of federal flammability standards and burn hazard and children's headbands": 1,
+  "violation of federal flammability standards for children's sleepwear": 1,
+  "violation of federal lead content ban": 18,
+  "violation of federal lead content ban (recall alert)": 2,
+  "violation of federal lead content ban and toy safety requirements": 1,
+  "violation of federal lead paint ban": 2,
+  "violation of federal lead paint ban (recall alert)": 1,
+  "violation of federal lead paint ban and lead poisoning hazard (recall alert)": 1,
+  "violation of federal lead paint, lead content, and phthalate content bans": 1,
+  "violation of federal mattress flammability regulation": 2,
+  "violation of federal mattress flammability regulations": 1,
+  "violation of federal mattress flammability standard": 1,
+  "violation of federal mattress flammability standard and fire hazard (recall alert)": 1,
+  "violation of federal mattress pad flammability regulation": 2,
+  "violation of federal mattress pad flammability standard": 1,
+  "violation of federal phthalate ban": 1,
+  "violation of federal regulation for child resistance of portable fuel containers": 1,
+  "violation of federal regulation for child resistant packaging": 3,
+  "violation of federal regulation for child-resistant packaging": 1,
+  "violation of federal regulation for clothing storage units": 4,
+  "violation of federal regulation for full sized cribs": 1,
+  "violation of federal regulation for gates and enclosures": 1,
+  "violation of federal regulation for high chairs": 1,
+  "violation of federal regulation for infant bath seats": 2,
+  "violation of federal regulation for infant sleep products and inclined sleepers ban": 1,
+  "violation of federal regulation for strollers": 1,
+  "violation of federal regulation for toys with small balls": 1,
+  "violation of federal regulations for adult portable bed rails": 3,
+  "violation of federal regulations for atvs": 2,
+  "violation of federal regulations for battery-operated toys": 4,
+  "violation of federal regulations for bicycle helmets": 5,
+  "violation of federal regulations for children's sleepwear": 2,
+  "violation of federal regulations for clothing storage units": 1,
+  "violation of federal regulations for gates and enclosures": 2,
+  "violation of federal regulations for high chairs": 1,
+  "violation of federal regulations for high chairs and stationary activity centers": 1,
+  "violation of federal regulations for infant sleep products": 3,
+  "violation of federal regulations for magnets": 3,
+  "violation of federal regulations for multipurpose lighters": 1,
+  "violation of federal regulations for play yards": 1,
+  "violation of federal regulations for rattles": 1,
+  "violation of federal regulations for sling carriers": 1,
+  "violation of federal regulations for toy magnets": 4,
+  "violation of federal regulations for toys": 1,
+  "violation of federal regulations for window coverings": 8,
+  "violation of federal safety regulation for bicycle helmets": 2,
+  "violation of federal safety regulations for bicycles": 1,
+  "violation of federal safety standard": 2,
+  "violation of federal safety standards": 1,
+  "violation of federal safety standards (recall alert)": 1,
+  "violation of federal standard for bicycle helmets": 1,
+  "violation of federal standard for child resistant packaging": 1,
+  "violation of federal standard for infant sleep products": 1,
+  "violation of federal standard for mattress flammability": 2,
+  "violation of federal standards for high chairs": 1,
+  "violation of federal stroller and carriage safety standard": 3,
+  "violation of fhsa labeling requirement": 1,
+  "violation of flammability regulations": 2,
+  "violation of labeling requirements under the federal hazardous substances act": 1,
+  "violation of mandatory standard for consumer products with button cell batteries": 1,
+  "violation of reese's law federal safety regulations for consumer products with button cell batteries": 1,
+  "violation of reese's law federal safety regulations for consumer products with coin batteries": 1,
+  "violation of safe sleep for babies act on inclined infant sleep products": 1,
+  "violation of small parts requirements": 1,
+  "violation of the children's burn prevention safety act": 1,
+  "violation of the children's gasoline burn prevention act": 2,
+  "violation of the children's gasoline burn prevention safety act": 1,
+  "violation of the children's gasoline burn prevention safety act and the portable fuel container safety act": 1,
+  "violation of the federal flammability regulations for children's sleepwear": 1,
+  "violation of the federal hazardous substances act": 3,
+  "violation of the federal lead content ban": 2,
+  "violation of the federal lead content ban (recall alert)": 1,
+  "violation of the federal lead paint and lead content ban": 2,
+  "violation of the federal lead paint and lead content bans": 1,
+  "violation of the federal lead paint ban": 7,
+  "violation of the federal lead paint ban (recall alert)": 1,
+  "violation of the federal lead paint ban and lead poisoning hazard": 2,
+  "violation of the federal phthalates ban": 2,
+  "violation of the federal regulation for cigarette lighters": 1,
+  "violation of the federal safety regulation for bicycle helmets": 2,
+  "violation of the federal safety regulation for crib mattresses": 3,
+  "violation of the federal safety regulation for magnets": 1,
+  "violation of the federal safety regulation for sling carriers": 1,
+  "violation of the federal safety regulation for toy magnet sets": 2,
+  "violation of the federal safety regulation for toys": 1,
+  "violation of the federal safety regulations": 2,
+  "violation of the federal safety standards": 1,
+  "violation of the federal standard for portable hook-on chairs": 1,
+  "violation of the inclined sleeper ban": 1,
+  "violation of the poison prevention packaging act": 2,
+  "violation of the virginia graeme baker pool and spa safety act": 9,
+  "violation of the virginia graeme baker pool and spa safety act and entrapment hazard": 3,
+  "violation to the federal safety regulation for crib mattresses": 1,
+  "violations of federal atv safety standard": 1,
+  "violations of federal lead content and phthalates bans": 1,
+  "violations of federal phthalates and lead content bans": 2,
+  "violations of federal phthalates and lead content bans (recall alert)": 1,
+  "violations of federal regulation for clothing storage units": 3,
+  "violations of federal regulation for gates and enclosures": 1,
+  "violations of federal regulations for bunk beds (recall alert)": 1,
+  "violations of federal regulations for cigarette lighters": 1,
+  "violations of federal regulations for clothing storage units": 2,
+  "violations of federal regulations for consumer products with coin batteries": 2,
+  "violations of federal regulations for high chairs": 1,
+  "violations of federal regulations for infant sleep products": 1,
+  "violations of federal safety standard": 1,
+  "violations of federal safety standard for all-terrain vehicles (atvs) and risk of injury": 1,
+  "violations of federal safety standards": 1,
+  "violations of federal standard for clothing storage units": 2,
+  "violations of federal standard for consumer products with coin batteries": 1,
+  "violations of federal standard for infant sleep products": 1,
+  "violations of multiple federal standards (recall alert)": 1,
+  "violations of reese's law federal safety regulations for consumer products with button cell batteries and child resistant button cell battery packaging": 1,
+  "violations of reese's law federal safety regulations for consumer products with coin batteries": 1,
+  "violations of reese's law federal safety regulations for consumer products with coin batteries and child resistant coin battery packaging": 2,
+  "violations of standard for coin battery products and statute for battery packaging": 1,
+  "violations of the federal lead content ban and federal hazardous substances act": 2,
+  "violations of the federal lead paint and phthalates bans": 1,
+  "violations of the federal safety regulation for crib mattresses": 3,
+  "violations of the federal safety regulation for mattresses": 1,
+  "violations of the federal safety regulations for high chairs and booster seats": 1,
+  "violations of the federal standard for infant walkers and lead content ban": 1,
+  "violations to the federal safety regulation for crib mattresses": 1
+ },
+ "title_without_due_to": 24,
+ "total_records_all_years": 10144,
+ "units_kinds": {
+  "About N": 1690,
+  "About N（括号补充，如加拿大/墨西哥另售）": 562,
+  "N": 34,
+  "N（括号补充）": 4,
+  "其他写法": 102,
+  "空": 1
+ },
+ "weekday": {
+  "周一": 9,
+  "周三": 313,
+  "周二": 25,
+  "周五": 17,
+  "周六": 0,
+  "周四": 2029,
+  "周日": 0
+ }
+}
