@@ -22,7 +22,7 @@ reports/distribution-1a.json        同一份报告的机器可读版，给 1b �
 config/keywords-1a.json             分布报告用的诊断关键词（不是 1b 冻结的筛选词表）
 integrations/us-reg-monitor.json    将来和 SAPPORORONIN/us-reg-monitor 联动的映射文件，目前为空（D-25）
 docs/architecture.md、docs/plan.md  定稿方案（架构为准）
-docs/decisions.md                   决策日志和评审来源的唯一正本（D-01 至 D-25，R-01 至 R-02）
+docs/decisions.md                   决策日志和评审来源的唯一正本（D-01 至 D-26，R-01 至 R-02）
 rules/filter.json、rules/overrides.json             收录筛选规则和人工覆盖表
 rules/classify.json、rules/classify_overrides.json 四维分类规则和人工标签
 rules/prevention_map.json           失效机理 → 预防环节对应表（推断，第 2 批）
@@ -61,7 +61,8 @@ python3 scripts/classify.py                   # 四维分类
 python3 scripts/check.py                      # 全部校验
 python3 scripts/gold.py                       # 金标准集复现
 python3 scripts/audit.py report               # 漏检审计结果
-python3 scripts/build_site.py                 # 生成看板到 build/site/
+python3 scripts/build_site.py                 # 生成看板到 build/site/（样式表在 scripts/site_style.py，D-26）
+python3 scripts/site_diff.py --ref <起点提交>  # 只改样式时：起点和当前各构建一次，逐页比对文字、链接和数据，必须零差异（D-26）
 python3 scripts/snapshot_release.py verify    # 核对 Release 快照哈希（要联网）
 python3 -m unittest discover -s tests         # 测试
 ```
