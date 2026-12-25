@@ -1,7 +1,7 @@
 """Risk cards (docs/architecture.md 3.4; R-02, D-15, D-19, D-20).
 
 A card is one matrix cell (display row x mechanism family). Cards live in cards/<id>.md and hold only two
-hand-written parts: "## 法规和测试方法" (facts, every item quotes a registered official source) and, on full
+hand-written parts: "## 法规和测试方法" (facts, every item quotes a registered official source: CPSC guidance or eCFR) and, on full
 cards, "## 常见根因" (inference). Everything else on a card - counts, years, breakdowns, injury and death
 reports, typical recalls - is computed here from data/recalls/classified.jsonl.
 
@@ -37,8 +37,8 @@ FULL_CELLS = {  # D-20, JAX 2026-12-25 03:57Z
 }
 TYPICAL_N = {"full": 5, "brief": 3}
 INFER_LEAD = "以下是按机理归纳的一般性推断，不是对任何一家公司召回原因的说明。"
-ITEM_RE = re.compile(r"^- \{(?P<src>[A-Z]+-\d+)\} “(?P<quote>[^”]+)” (?P<text>.+)$")
-CPSC_URL = re.compile(r"^https://www\.cpsc\.gov/\S+$")
+ITEM_RE = re.compile(r"^- \{(?P<src>[A-Z]+-\d+[a-z]*(?:-\d+)?)\} “(?P<quote>[^”]+)” (?P<text>.+)$")
+OFFICIAL_URL = re.compile(r"^https://(?:www\.cpsc\.gov|www\.ecfr\.gov|uscode\.house\.gov|www\.federalregister\.gov)/\S+$")  # CPSC guidance, eCFR, US Code, Federal Register (D-23, D-24)
 
 
 # ---------------------------------------------------------------- card files
@@ -86,6 +86,21 @@ def source_rows():
 def source_url(row):
     m = re.search(r"https://[^\s|）)]+", row or "")
     return m.group(0) if m else ""
+
+
+def verified_excerpts():
+    """{EC-/US-/FR- id: all verified quotes of that source in sources/ecfr.json, joined} (D-23, D-24). A card quote
+    from these sources must be part of one of them, so a card cannot cite text that scripts/ecfr.py verify does not
+    re-check against the official original."""
+    import json
+    path = C.ROOT / "sources" / "ecfr.json"
+    if not path.exists():
+        return {}
+    reg = json.loads(path.read_text(encoding="utf-8"))
+    out = {}
+    for e in reg.get("entries", []) + reg.get("usc", []) + reg.get("fr", []):
+        out[e["id"]] = "\n".join(q["text"] for q in e.get("quotes", []))
+    return out
 
 
 # ---------------------------------------------------------------- cells and facts
@@ -149,10 +164,11 @@ def facts(card, rows, vocab, as_of=""):
 
 # ---------------------------------------------------------------- checks
 def problems(cards, rows, vocab):
-    """Empty list = pass. Threshold both ways, tiers per D-20, fact items quote registered cpsc.gov sources
+    """Empty list = pass. Threshold both ways, tiers per D-20, fact items quote registered cpsc.gov / ecfr.gov sources
     verbatim and add no number the source row lacks, notes have no numbers, full cards have causes."""
     bad = []
     srcs = source_rows()
+    verified = verified_excerpts()
     ids = [c["id"] for c in cards]
     if len(set(ids)) != len(ids):
         bad.append("duplicate card id")
@@ -183,10 +199,12 @@ def problems(cards, rows, vocab):
             if row is None:
                 bad.append(f"{c['id']}: source {it['src']} is not registered in sources.md")
                 continue
-            if not CPSC_URL.match(source_url(row)):
-                bad.append(f"{c['id']}: source {it['src']} has no cpsc.gov link")
+            if not OFFICIAL_URL.match(source_url(row)):
+                bad.append(f"{c['id']}: source {it['src']} has no official (cpsc.gov, ecfr.gov, uscode.house.gov, federalregister.gov) link")
             if it["quote"] not in row:
                 bad.append(f"{c['id']}: quote not found word for word in the {it['src']} row: {it['quote'][:50]}")
+            if it["src"][:3] in ("EC-", "US-", "FR-") and it["quote"] not in verified.get(it["src"], ""):
+                bad.append(f"{c['id']}: quote is not a verified excerpt of {it['src']} in sources/ecfr.json: {it['quote'][:50]}")
             row_text = re.sub(r"`[^`]*`|https?://\S+", " ", row)  # hashes and links are not text
             for num in re.findall(r"\d+", it["text"]):
                 if not re.search(r"(?<!\d)" + num + r"(?!\d)", row_text):

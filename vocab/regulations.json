@@ -1,92 +1,116 @@
 {
-  "_note": "法规 / 标准维度（architecture 3.3）。只按召回原文里写到的法规说法归类；每个法规 id 的官方出处见 sources.md（source 字段）。",
+  "_note": "法规 / 标准维度（architecture 3.3）。只按召回原文里写到的法规说法归类；每个法规 id 的官方出处见 sources.md：source 是 cpsc.gov 指引页，ecfr 是 eCFR 正文，usc 是美国法典正文（D-23、D-24，sources/ecfr.json）。有 source 的 id 必须有 ecfr 或 usc，否则列在 sources/ecfr.json 的 pending 里。",
   "version": "1b-1",
   "frozen": "2026-12-25",
   "entries": [
     {
       "id": "16cfr1615-1616",
       "zh": "儿童睡衣燃烧性标准（0–6X 码 1615，7–14 码 1616）",
-      "source": "SR-05"
+      "source": "SR-05",
+      "ecfr": ["EC-1615", "EC-1616"]
     },
     {
       "id": "16cfr1610",
       "zh": "服装纺织品燃烧性标准",
-      "source": "SR-05"
+      "source": "SR-05",
+      "ecfr": ["EC-1610"]
     },
     {
       "id": "16cfr1630-1631",
       "zh": "地毯燃烧性标准（大地毯 1630、小地毯 1631；召回原文不区分）",
-      "source": "SR-05"
+      "source": "SR-05",
+      "ecfr": ["EC-1630", "EC-1631"]
     },
     {
       "id": "16cfr1632",
       "zh": "床垫和床垫保护垫燃烧性标准",
-      "source": "SR-12"
+      "source": "SR-12",
+      "ecfr": ["EC-1632"]
     },
     {
       "id": "16cfr1120",
       "zh": "儿童上身外衣拉绳（实质性产品危害清单）",
-      "source": "SR-06"
+      "source": "SR-06",
+      "ecfr": ["EC-1120"]
     },
     {
       "id": "16cfr1501",
-      "zh": "三岁以下儿童用品小零件禁令",
-      "source": "SR-12"
+      "zh": "三岁以下儿童用品小零件禁令（条文 16 CFR 1500.18(a)(9)，判定方法 16 CFR 1501）",
+      "source": "SR-12",
+      "ecfr": ["EC-1501", "EC-1500"]
     },
     {
       "id": "16cfr1303",
       "zh": "含铅涂料禁令",
-      "source": "SR-12"
+      "source": "SR-12",
+      "ecfr": ["EC-1303"]
     },
     {
       "id": "cpsia-lead-content",
       "zh": "儿童产品总铅含量限值（15 U.S.C. § 1278a）",
-      "source": "SR-12"
+      "source": "SR-12",
+      "ecfr": [],
+      "usc": ["US-1278a"]
     },
     {
       "id": "16cfr1307",
       "zh": "邻苯二甲酸酯禁令",
-      "source": "SR-12"
+      "source": "SR-12",
+      "ecfr": ["EC-1307"]
     },
     {
       "id": "16cfr1309",
       "zh": "床围禁令（Safe Sleep for Babies Act）",
-      "source": "SR-07"
+      "source": "SR-07",
+      "ecfr": ["EC-1309"]
     },
     {
       "id": "16cfr1236",
       "zh": "婴儿睡眠产品标准",
-      "source": "SR-11"
+      "source": "SR-11",
+      "ecfr": ["EC-1236"]
     },
     {
       "id": "16cfr1242",
       "zh": "哺乳枕标准",
-      "source": "SR-09"
+      "source": "SR-09",
+      "ecfr": ["EC-1242"]
     },
     {
       "id": "16cfr1243",
       "zh": "婴儿支撑垫标准",
-      "source": "SR-10"
+      "source": "SR-10",
+      "ecfr": ["EC-1243"]
     },
     {
       "id": "16cfr1228",
       "zh": "婴儿背巾（sling carriers）标准",
-      "source": "SR-12"
+      "source": "SR-12",
+      "ecfr": ["EC-1228"]
     },
     {
       "id": "16cfr1263",
       "zh": "纽扣电池、硬币电池产品标准（Reese's Law）",
-      "source": "SR-08"
+      "source": "SR-08",
+      "ecfr": ["EC-1263"]
     },
     {
       "id": "16cfr1250",
       "zh": "玩具标准（引用 ASTM F963）",
-      "source": "SR-12"
+      "source": "SR-12",
+      "ecfr": ["EC-1250"]
     },
     {
       "id": "16cfr1510",
       "zh": "婴儿摇铃标准",
-      "source": "SR-12"
+      "source": "SR-12",
+      "ecfr": ["EC-1510", "EC-1500"]
+    },
+    {
+      "id": "federal-flammability-unspecified",
+      "zh": "联邦燃烧性要求（原文未写具体标准）",
+      "source": null,
+      "note": "召回原文写违反联邦燃烧性要求，但没写哪条标准；不对应某一部法规，所以没有出处和 eCFR 链接。计入“原文写明违反强制标准”（D-24）"
     },
     {
       "id": "industry-standard",

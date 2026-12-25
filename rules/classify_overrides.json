@@ -1,24 +1,24 @@
 {
   "_note": "Manual classification labels (architecture 3.3). 'add' puts a label that the rules cannot read from the text; 'remove' takes a rule label off. Each added label carries a quote from the official recall text and a reason.",
-  "version": "1b-classify-overrides-2",
+  "version": "1b-classify-overrides-3",
   "overrides": [
     {
       "id": "CO-001",
       "recall_number": "24-299",
-      "reason": "危害原文只写“联邦燃烧性要求”，没写标准名；帽子是服装，按服装纺织品燃烧性归类（SR-05：16 CFR 1610 适用于服装纺织品）。",
+      "reason": "危害原文只写“联邦燃烧性要求”，没写标准名。机理记为“不符合联邦燃烧性要求（原文未写具体标准）”（燃烧性族），法规记为“联邦燃烧性要求（原文未写具体标准）”，都不归 16 CFR 1610：eCFR §1610.1(c)(1) 写明 1610 不适用于不遮盖颈、脸、肩的帽子（EC-1610，D-24）。",
       "add": {
         "mechanisms": [
           {
-            "id": "flam-clothing-textiles",
+            "id": "flam-federal-unspecified",
             "quote": "The hats violate federal flammability requirements, posing a risk of burn injuries to consumers.",
-            "reason": "帽子属服装，原文未写标准名"
+            "reason": "原文写违反联邦燃烧性要求，没写哪条标准（D-24）"
           }
         ],
         "regulations": [
           {
-            "id": "16cfr1610",
+            "id": "federal-flammability-unspecified",
             "quote": "The hats violate federal flammability requirements",
-            "reason": "服装纺织品燃烧性标准（SR-05）；原文未写标准名，按产品类型归"
+            "reason": "原文写违反联邦燃烧性要求，没写哪条标准（D-24）"
           }
         ]
       }

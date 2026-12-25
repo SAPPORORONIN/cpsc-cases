@@ -1,0 +1,541 @@
+{
+ "_note": "法规原文登记（D-23、D-24）。entries 是 eCFR 正文（sources.md 的 EC-xxxx 行），usc 是美国法典正文（US- 行，众议院法律修订办公室 uscode.house.gov），fr 是联邦公报公告（FR- 行，federalregister.gov 接口）。quotes 是原文逐字摘录（空白合并）；sha256 是取回原文的哈希。重新核对：python3 scripts/ecfr.py verify（要联网；uscode.house.gov 页面带网站模板，哈希可能随页面改版变，摘录还在即可）。pending 是有出处但还没核到正文的法规 id。",
+ "version": "1",
+ "entries": [
+  {
+   "id": "EC-1610",
+   "part": "1610",
+   "title": "16 CFR Part 1610—STANDARD FOR THE FLAMMABILITY OF CLOTHING TEXTILES",
+   "url": "https://www.ecfr.gov/current/title-16/chapter-II/subchapter-D/part-1610",
+   "api_url": "https://www.ecfr.gov/api/versioner/v1/full/2026-12-22/title-16.xml?part=1610",
+   "as_of": "2026-12-22",
+   "latest_amended_on": "2024-04-22",
+   "fetched_on": "2026-12-25",
+   "sha256": "999b2d42992930725da0d9c8678b43ee6c1520d6507987c0cb2efb9a729850f5",
+   "bytes": 97265,
+   "quotes": [
+    {
+     "where": "§1610.1(b)",
+     "text": "The Standard provides methods of testing the flammability of clothing and textiles intended to be used for clothing, establishes three classes of flammability"
+    },
+    {
+     "where": "§1610.1(c)(1)",
+     "text": "This standard shall not apply to: (1) Hats, provided they do not constitute or form part of a covering for the neck, face, or shoulders when worn by individuals;"
+    },
+    {
+     "where": "§1610.4(c)",
+     "text": "Class 3 textiles exhibit rapid and intense burning, are dangerously flammable and shall not be used for clothing."
+    }
+   ]
+  },
+  {
+   "id": "EC-1611",
+   "part": "1611",
+   "title": "16 CFR Part 1611—STANDARD FOR THE FLAMMABILITY OF VINYL PLASTIC FILM",
+   "url": "https://www.ecfr.gov/current/title-16/chapter-II/subchapter-D/part-1611",
+   "api_url": "https://www.ecfr.gov/api/versioner/v1/full/2026-12-22/title-16.xml?part=1611",
+   "as_of": "2026-12-22",
+   "latest_amended_on": "2016-10-02",
+   "fetched_on": "2026-12-25",
+   "sha256": "aece1a3d65f197986854ec1753c4c5f52a1a89287ca8086e401ed56ab48c78b0",
+   "bytes": 46641,
+   "quotes": [
+    {
+     "where": "§1611.1",
+     "text": "The purpose of this standard is to promulgate a minimum standard for flammability of vinyl plastic film which are subject to the requirements of the Flammable Fabrics Act."
+    }
+   ]
+  },
+  {
+   "id": "EC-1615",
+   "part": "1615",
+   "title": "16 CFR Part 1615—STANDARD FOR THE FLAMMABILITY OF CHILDREN'S SLEEPWEAR: SIZES 0 THROUGH 6X (FF 3-71)",
+   "url": "https://www.ecfr.gov/current/title-16/chapter-II/subchapter-D/part-1615",
+   "api_url": "https://www.ecfr.gov/api/versioner/v1/full/2026-12-22/title-16.xml?part=1615",
+   "as_of": "2026-12-22",
+   "latest_amended_on": "2016-10-02",
+   "fetched_on": "2026-12-25",
+   "sha256": "a72b38158aa3a5255033f10442fa98bad00b4495408c5a76cbf990686e7b4c1e",
+   "bytes": 113049,
+   "quotes": [
+    {
+     "where": "§1615.1(a)",
+     "text": "Children's Sleepwear means any product of wearing apparel up to and including size 6X, such as nightgowns, pajamas, or similar or related items, such as robes, intended to be worn primarily for sleeping or activities related to sleeping, except:"
+    },
+    {
+     "where": "§1615.1(a)(2)(3)",
+     "text": "(2) “Infant garments,” as defined by section 1615.1(c), below; and (3) “Tight-fitting garments,” as defined by section 1615.1(o), below."
+    },
+    {
+     "where": "§1615.1(c)(1)",
+     "text": "(1) Is sized nine months or smaller;"
+    },
+    {
+     "where": "§1615.1(c)(3)",
+     "text": "(3) Complies with all applicable requirements of the Standard for the Flammability of Clothing Textiles (16 CFR part 1610) and the Standard for the Flammability of Vinyl Plastic Film (16 CFR part 1611); and"
+    },
+    {
+     "where": "§1615.3(b)(1)",
+     "text": "The average char length of five specimens shall not exceed 17.8 cm. (7.0 in.)."
+    }
+   ]
+  },
+  {
+   "id": "EC-1616",
+   "part": "1616",
+   "title": "16 CFR Part 1616—STANDARD FOR THE FLAMMABILITY OF CHILDREN'S SLEEPWEAR: SIZES 7 THROUGH 14 (FF 5-74)",
+   "url": "https://www.ecfr.gov/current/title-16/chapter-II/subchapter-D/part-1616",
+   "api_url": "https://www.ecfr.gov/api/versioner/v1/full/2026-12-22/title-16.xml?part=1616",
+   "as_of": "2026-12-22",
+   "latest_amended_on": "2016-10-02",
+   "fetched_on": "2026-12-25",
+   "sha256": "2361141c33804a38f93e743ce9b16b8568f8b183c91fcbabe2d47ce24d17d801",
+   "bytes": 131771,
+   "quotes": [
+    {
+     "where": "§1616.2(a)",
+     "text": "Children's sleepwear means any product of wearing apparel size 7 through 14, such as nightgowns, pajamas, or similar or related items, such as robes, intended to be worn primarily for sleeping or activities related to sleeping, except:"
+    },
+    {
+     "where": "§1616.2(a)(1)(2)",
+     "text": "(1) Diapers and underwear; and (2) “Tight-fitting garments” as defined by section 1616.2(m), below."
+    },
+    {
+     "where": "§1616.1(e)",
+     "text": "The flammability standards for clothing textiles and vinyl plastic film, parts 1610 and 1611 of this chapter, are superseded by this part 1616 insofar as they apply to items defined in § 1616.2(c)."
+    }
+   ]
+  },
+  {
+   "id": "EC-1630",
+   "part": "1630",
+   "title": "16 CFR Part 1630—STANDARD FOR THE SURFACE FLAMMABILITY OF CARPETS AND RUGS (FF 1-70)",
+   "url": "https://www.ecfr.gov/current/title-16/chapter-II/subchapter-D/part-1630",
+   "api_url": "https://www.ecfr.gov/api/versioner/v1/full/2026-12-22/title-16.xml?part=1630",
+   "as_of": "2026-12-22",
+   "latest_amended_on": "2016-10-02",
+   "fetched_on": "2026-12-25",
+   "sha256": "7d30e2cbff3c0714f14c5e40beeb380cebf9c5098d27e3aa2b08efda55350b52",
+   "bytes": 45654,
+   "quotes": [
+    {
+     "where": "§1630.2(a)",
+     "text": "This Standard provides a test method to determine the surface flammability of carpets and rugs when exposed to a standard small source of ignition under carefully prescribed draft-protected conditions."
+    }
+   ]
+  },
+  {
+   "id": "EC-1631",
+   "part": "1631",
+   "title": "16 CFR Part 1631—STANDARD FOR THE SURFACE FLAMMABILITY OF SMALL CARPETS AND RUGS (FF 2-70)",
+   "url": "https://www.ecfr.gov/current/title-16/chapter-II/subchapter-D/part-1631",
+   "api_url": "https://www.ecfr.gov/api/versioner/v1/full/2026-12-22/title-16.xml?part=1631",
+   "as_of": "2026-12-22",
+   "latest_amended_on": "2016-10-02",
+   "fetched_on": "2026-12-25",
+   "sha256": "154cd3aa1db9aba7a39fc3a864382846e3bddf2151e0b3b3ef148b54e6a38e26",
+   "bytes": 44347,
+   "quotes": [
+    {
+     "where": "§1631.2(a)",
+     "text": "This Standard provides a test method to determine the surface flammability of small carpets and rugs when exposed to a standard small source of ignition under carefully prescribed draft-protected conditions."
+    }
+   ]
+  },
+  {
+   "id": "EC-1632",
+   "part": "1632",
+   "title": "16 CFR Part 1632—STANDARD FOR THE FLAMMABILITY OF MATTRESSES AND MATTRESS PADS (FF 4-72, AMENDED)",
+   "url": "https://www.ecfr.gov/current/title-16/chapter-II/subchapter-D/part-1632",
+   "api_url": "https://www.ecfr.gov/api/versioner/v1/full/2026-12-22/title-16.xml?part=1632",
+   "as_of": "2026-12-22",
+   "latest_amended_on": "2021-07-23",
+   "fetched_on": "2026-12-25",
+   "sha256": "e8ab70920ae9516952e285823e6d6e68320a23432a975aeacf5c9da321c7ea23",
+   "bytes": 67515,
+   "quotes": [
+    {
+     "where": "§1632.2(a)(1)",
+     "text": "The standard prescribes a test to determine the ignition resistance of a mattress or a mattress pad when exposed to a lighted cigarette."
+    },
+    {
+     "where": "§1632.2(b)(1)",
+     "text": "All mattresses, as defined in § 1632.1(a), and all mattress pads, as defined in § 1632.1(b), manufactured or imported after the effective date of this amendment are subject to the requirements of the standard as amended."
+    }
+   ]
+  },
+  {
+   "id": "EC-1120",
+   "part": "1120",
+   "title": "16 CFR Part 1120—SUBSTANTIAL PRODUCT HAZARD LIST",
+   "url": "https://www.ecfr.gov/current/title-16/chapter-II/subchapter-B/part-1120",
+   "api_url": "https://www.ecfr.gov/api/versioner/v1/full/2026-12-22/title-16.xml?part=1120",
+   "as_of": "2026-12-22",
+   "latest_amended_on": "2022-12-28",
+   "fetched_on": "2026-12-25",
+   "sha256": "bae3515764a856e2eef34f6774412aa535b09e3ec1655c5dc44e61e1998af88e",
+   "bytes": 14252,
+   "quotes": [
+    {
+     "where": "§1120.3",
+     "text": "The following products or class of products shall be deemed to be substantial product hazards under section 15(a)(2) of the CPSA:"
+    },
+    {
+     "where": "§1120.3(b)(1)",
+     "text": "Children's upper outerwear in sizes 2T to 16 or the equivalent, and having one or more drawstrings, that is subject to, but not in conformance with, the requirements of ASTM F 1816-97 (incorporated by reference, see § 1120.4)."
+    },
+    {
+     "where": "§1120.3(b)(2)(iii)",
+     "text": "For example, a coat sized 12 through 14 remains subject to the prohibition of hood and neck area drawstrings, even though this requirement of ASTM F 1816-97 only applies to garments up to size 12."
+    }
+   ]
+  },
+  {
+   "id": "EC-1303",
+   "part": "1303",
+   "title": "16 CFR Part 1303—BAN OF LEAD-CONTAINING PAINT AND CERTAIN CONSUMER PRODUCTS BEARING LEAD-CONTAINING PAINT",
+   "url": "https://www.ecfr.gov/current/title-16/chapter-II/subchapter-B/part-1303",
+   "api_url": "https://www.ecfr.gov/api/versioner/v1/full/2026-12-22/title-16.xml?part=1303",
+   "as_of": "2026-12-22",
+   "latest_amended_on": "2016-10-02",
+   "fetched_on": "2026-12-25",
+   "sha256": "6022026a24168a3259b505d806c9905ad1842a3e1cf6cbb0cab9e7060239873b",
+   "bytes": 19992,
+   "quotes": [
+    {
+     "where": "§1303.4(b)",
+     "text": "(b) Toys and other articles intended for use by children that bear “lead-containing paint.”"
+    },
+    {
+     "where": "§1303.1(c)",
+     "text": "The 0.06 percent is reduced to 0.009 percent effective August 14, 2009 as mandated by Congress in section 101(f) of the Consumer Product Safety Improvement Act of 2008, Public Law 110-314."
+    }
+   ]
+  },
+  {
+   "id": "EC-1307",
+   "part": "1307",
+   "title": "16 CFR Part 1307—PROHIBITION OF CHILDREN'S TOYS AND CHILD CARE ARTICLES CONTAINING SPECIFIED PHTHALATES",
+   "url": "https://www.ecfr.gov/current/title-16/chapter-II/subchapter-B/part-1307",
+   "api_url": "https://www.ecfr.gov/api/versioner/v1/full/2026-12-22/title-16.xml?part=1307",
+   "as_of": "2026-12-22",
+   "latest_amended_on": "2018-07-23",
+   "fetched_on": "2026-12-25",
+   "sha256": "b76fa297e283c181d3508107536f5e7579a048b1e3d46cce15b2e699ce909188",
+   "bytes": 3527,
+   "quotes": [
+    {
+     "where": "§1307.3(a)",
+     "text": "any children's toy or child care article that contains concentrations of more than 0.1 percent of di-(2-ethylhexyl) phthalate (DEHP) , dibutyl phthalate (DBP), or benzyl butyl phthalate (BBP) is prohibited."
+    },
+    {
+     "where": "§1307.3(b)",
+     "text": "any children's toy or child care article that contains concentrations of more than 0.1 percent of diisononyl phthalate (DINP), diisobutyl phthalate (DIBP), di-n-pentyl phthalate (DPENP), di-n-hexyl phthalate (DHEXP), or dicyclohexyl phthalate (DCHP) is prohibited."
+    },
+    {
+     "where": "§1307.3(c)",
+     "text": "the restrictions stated in paragraphs (a) and (b) of this section apply to any plasticized component part of a children's toy or child care article or any other component part of a children's toy or child care article that is made of other materials that may contain phthalates."
+    }
+   ]
+  },
+  {
+   "id": "EC-1309",
+   "part": "1309",
+   "title": "16 CFR Part 1309—BAN OF CRIB BUMPERS",
+   "url": "https://www.ecfr.gov/current/title-16/chapter-II/subchapter-B/part-1309",
+   "api_url": "https://www.ecfr.gov/api/versioner/v1/full/2026-12-22/title-16.xml?part=1309",
+   "as_of": "2026-12-22",
+   "latest_amended_on": "2024-07-27",
+   "fetched_on": "2026-12-25",
+   "sha256": "d96120c244b57000e74e16ebd4daad010f5ae61f9a66314cddb7cc52b099094a",
+   "bytes": 2536,
+   "quotes": [
+    {
+     "where": "§1309.3",
+     "text": "Any crib bumper, as defined in section 1309.2, regardless of the date of manufacture, is a banned hazardous product under section 8 of the Consumer Product Safety Act (15 U.S.C. 2057)."
+    },
+    {
+     "where": "§1309.2(3)",
+     "text": "(3) Does not include a non-padded mesh crib liner."
+    },
+    {
+     "where": "§1309.4",
+     "text": "By statute, the effective date of this ban is November 12, 2022."
+    }
+   ]
+  },
+  {
+   "id": "EC-1236",
+   "part": "1236",
+   "title": "16 CFR Part 1236—SAFETY STANDARD FOR INFANT SLEEP PRODUCTS",
+   "url": "https://www.ecfr.gov/current/title-16/chapter-II/subchapter-B/part-1236",
+   "api_url": "https://www.ecfr.gov/api/versioner/v1/full/2026-12-22/title-16.xml?part=1236",
+   "as_of": "2026-12-22",
+   "latest_amended_on": "2022-06-23",
+   "fetched_on": "2026-12-25",
+   "sha256": "9976487dc82c066fdf7192ab9ab83f2fc232090b213f5e9d16e76aa1a7dc9d3b",
+   "bytes": 10403,
+   "quotes": [
+    {
+     "where": "§1236.1",
+     "text": "This part establishes a consumer product safety standard for infant sleep products, including inclined and flat sleep surfaces, that applies to all products marketed or intended to provide a sleeping accommodation for an infant up to 5 months of age"
+    },
+    {
+     "where": "§1236.2(b)（替换 ASTM F3118-17a 6.9.1）",
+     "text": "6.9.1 Infant Sleep Product—The angle of the seat back/sleep surface intended for sleep along the occupant's head to toe axis relative to the horizontal shall not exceed 10 degrees when tested in accordance with 7.11.2."
+    }
+   ]
+  },
+  {
+   "id": "EC-1242",
+   "part": "1242",
+   "title": "16 CFR Part 1242—SAFETY STANDARD FOR NURSING PILLOWS",
+   "url": "https://www.ecfr.gov/current/title-16/chapter-II/subchapter-B/part-1242",
+   "api_url": "https://www.ecfr.gov/api/versioner/v1/full/2026-12-22/title-16.xml?part=1242",
+   "as_of": "2026-12-22",
+   "latest_amended_on": "2025-05-05",
+   "fetched_on": "2026-12-25",
+   "sha256": "87d2f1927414608d9fe4061f2ad8e46e203436d0e13788231c60c121c5f6748e",
+   "bytes": 28370,
+   "quotes": [
+    {
+     "where": "§1242.1(a)",
+     "text": "This part, a consumer product safety standard, prescribes requirements intended to reduce the risk of death and injury from hazards associated with nursing pillows, as defined in § 1242.2."
+    },
+    {
+     "where": "§1242.1(b)",
+     "text": "all nursing pillows that are manufactured after April 23, 2025, are subject to the requirements of this part."
+    }
+   ]
+  },
+  {
+   "id": "EC-1243",
+   "part": "1243",
+   "title": "16 CFR Part 1243—SAFETY STANDARD FOR INFANT SUPPORT CUSHIONS",
+   "url": "https://www.ecfr.gov/current/title-16/chapter-II/subchapter-B/part-1243",
+   "api_url": "https://www.ecfr.gov/api/versioner/v1/full/2026-12-22/title-16.xml?part=1243",
+   "as_of": "2026-12-22",
+   "latest_amended_on": "2025-05-05",
+   "fetched_on": "2026-12-25",
+   "sha256": "1d57857fd9844ab3ad26c1d35993129e195e42f110261456f6c9275d304ffd76",
+   "bytes": 32157,
+   "quotes": [
+    {
+     "where": "§1243.1(a)",
+     "text": "This includes but is not limited to infant positioners, nursing pillows with a dual use for lounging, infant loungers, and infant props or cushions used to support an infant."
+    },
+    {
+     "where": "§1243.1(b)",
+     "text": "All infant support cushions manufactured after May 5, 2025, are subject to the requirements of this part."
+    }
+   ]
+  },
+  {
+   "id": "EC-1228",
+   "part": "1228",
+   "title": "16 CFR Part 1228—SAFETY STANDARD FOR SLING CARRIERS",
+   "url": "https://www.ecfr.gov/current/title-16/chapter-II/subchapter-B/part-1228",
+   "api_url": "https://www.ecfr.gov/api/versioner/v1/full/2026-12-22/title-16.xml?part=1228",
+   "as_of": "2026-12-22",
+   "latest_amended_on": "2022-11-21",
+   "fetched_on": "2026-12-25",
+   "sha256": "1167d8a8d3f02fdfde170d1b22d66f14f9d7a8db065e4f232b1b32bb740b906c",
+   "bytes": 2662,
+   "quotes": [
+    {
+     "where": "§1228.1",
+     "text": "This part establishes a consumer product safety standard for sling carriers."
+    },
+    {
+     "where": "§1228.2(a)",
+     "text": "each sling carrier must comply with all applicable provisions of ASTM F2907-22, Standard Consumer Safety Specification for Sling Carriers, approved on April 1, 2022."
+    }
+   ]
+  },
+  {
+   "id": "EC-1263",
+   "part": "1263",
+   "title": "16 CFR Part 1263—SAFETY STANDARD FOR BUTTON CELL OR COIN BATTERIES AND CONSUMER PRODUCTS CONTAINING SUCH BATTERIES",
+   "url": "https://www.ecfr.gov/current/title-16/chapter-II/subchapter-B/part-1263",
+   "api_url": "https://www.ecfr.gov/api/versioner/v1/full/2026-12-22/title-16.xml?part=1263",
+   "as_of": "2026-12-22",
+   "latest_amended_on": "2026-11-18",
+   "fetched_on": "2026-12-25",
+   "sha256": "69b9bfedcd28a158c8f18161712d012a9245fa16c90ff0ea5d6d0d223e4fae3b",
+   "bytes": 14936,
+   "quotes": [
+    {
+     "where": "§1263.1(a)",
+     "text": "this part establishes performance and labeling requirements for consumer products containing button cell or coin batteries to prevent child access to batteries during reasonably foreseeable use and misuse of the consumer product."
+    },
+    {
+     "where": "§1263.1(c)",
+     "text": "Any object designed, manufactured, or marketed as a plaything for children under 14 years of age that is in compliance with the battery accessibility and labeling requirements of 16 CFR part 1250 is exempt from the requirements of this part."
+    },
+    {
+     "where": "§1263.3",
+     "text": "Each consumer product containing button cell or coin batteries shall comply with ANSI/UL 4200A, Standard for Safety for Products Incorporating Button Batteries or Coin Cell Batteries, approved on August 30, 2023."
+    },
+    {
+     "where": "§1263.3 页首",
+     "text": "Link to an amendment published at 91 FR 74090, Nov. 18, 2026."
+    }
+   ]
+  },
+  {
+   "id": "EC-1250",
+   "part": "1250",
+   "title": "16 CFR Part 1250—SAFETY STANDARD FOR TOYS",
+   "url": "https://www.ecfr.gov/current/title-16/chapter-II/subchapter-B/part-1250",
+   "api_url": "https://www.ecfr.gov/api/versioner/v1/full/2026-12-22/title-16.xml?part=1250",
+   "as_of": "2026-12-22",
+   "latest_amended_on": "2026-06-15",
+   "fetched_on": "2026-12-25",
+   "sha256": "0c80cb7ee927892c6cb37737ca30d545a8c5da46906ddf7d024f172c024135d4",
+   "bytes": 37285,
+   "quotes": [
+    {
+     "where": "§1250.1",
+     "text": "This part establishes a consumer product safety standard for toys."
+    },
+    {
+     "where": "§1250.2(a)",
+     "text": "(a) Each toy must comply with all applicable provisions of ASTM F963-23 (incorporated by reference, see § 1250.10)."
+    }
+   ]
+  },
+  {
+   "id": "EC-1500",
+   "part": "1500",
+   "title": "§ 1500.18 Banned toys and other banned articles intended for use by children.",
+   "url": "https://www.ecfr.gov/current/title-16/chapter-II/subchapter-C/part-1500/section-1500.18",
+   "api_url": "https://www.ecfr.gov/api/versioner/v1/full/2026-12-22/title-16.xml?part=1500&section=1500.18",
+   "as_of": "2026-12-22",
+   "latest_amended_on": "2026-09-17",
+   "fetched_on": "2026-12-25",
+   "sha256": "5a774452d4070d492eff38f17fb09fbd31f026e792791943d7c292f2af1f0251",
+   "bytes": 17895,
+   "quotes": [
+    {
+     "where": "§1500.18(a)(9)",
+     "text": "(9) Any toy or other article intended for use by children under 3 years of age which presents a choking, aspiration, or ingestion hazard because of small parts as determined by part 1501 of this chapter and which is introduced into interstate commerce after January 1, 1980."
+    },
+    {
+     "where": "§1500.18(a)(15)",
+     "text": "(15) Any rattle (as defined in § 1510.2 of this chapter) that is introduced into interstate commerce on or after August 21, 1978, and that does not comply with the requirements of part 1510 of this chapter."
+    }
+   ]
+  },
+  {
+   "id": "EC-1501",
+   "part": "1501",
+   "title": "16 CFR Part 1501—METHOD FOR IDENTIFYING TOYS AND OTHER ARTICLES INTENDED FOR USE BY CHILDREN UNDER 3 YEARS OF AGE WHICH PRESENT CHOKING, ASPIRATION, OR INGESTION HAZARDS BECAUSE OF SMALL PARTS",
+   "url": "https://www.ecfr.gov/current/title-16/chapter-II/subchapter-C/part-1501",
+   "api_url": "https://www.ecfr.gov/api/versioner/v1/full/2026-12-22/title-16.xml?part=1501",
+   "as_of": "2026-12-22",
+   "latest_amended_on": "2016-10-02",
+   "fetched_on": "2026-12-25",
+   "sha256": "9c32ae9c546c9f39cfa9910e26d9d638229c2795e9f5b8ff01a3343464a935c1",
+   "bytes": 8023,
+   "quotes": [
+    {
+     "where": "§1501.1",
+     "text": "Section 1500.18(a)(9) of this chapter classifies as a banned hazardous substance any toy or other article intended for use by children under 3 years of age that presents a choking, aspiration, or ingestion hazard because of small parts."
+    },
+    {
+     "where": "§1501.2(a)",
+     "text": "stuffed, plush, and flocked animals and other figures"
+    },
+    {
+     "where": "§1501.3(d)",
+     "text": "(d) Children's clothing and accessories, such as shoe lace holders and buttons;"
+    },
+    {
+     "where": "§1501.4(b)(2)",
+     "text": "Any components or pieces (excluding paper, fabric, yarn, fuzz, elastic, and string) which have become detached from the article as a result of the use and abuse testing shall be placed into the cylinder, one at a time."
+    }
+   ]
+  },
+  {
+   "id": "EC-1510",
+   "part": "1510",
+   "title": "16 CFR Part 1510—REQUIREMENTS FOR RATTLES",
+   "url": "https://www.ecfr.gov/current/title-16/chapter-II/subchapter-C/part-1510",
+   "api_url": "https://www.ecfr.gov/api/versioner/v1/full/2026-12-22/title-16.xml?part=1510",
+   "as_of": "2026-12-22",
+   "latest_amended_on": "2016-10-02",
+   "fetched_on": "2026-12-25",
+   "sha256": "b19a0c343f300fbde54819034cc8baee5b4427404faa04f2f077f33d15c95fdc",
+   "bytes": 3909,
+   "quotes": [
+    {
+     "where": "§1510.1",
+     "text": "This part 1510 sets forth the requirement whereby rattles (as defined in § 1510.2) are not banned articles under § 1500.18(a)(15) of this chapter."
+    },
+    {
+     "where": "§1510.3",
+     "text": "No portion of a rattle, when tested in accordance with the procedure of § 1510.4 below, shall be capable of entering and penetrating to the full depth of a cavity in a test fixture with dimensions shown in figure 1."
+    }
+   ]
+  }
+ ],
+ "pending": {},
+ "usc": [
+  {
+   "id": "US-1278a",
+   "section": "15 U.S.C. § 1278a",
+   "title": "Children’s products containing lead; lead paint rule",
+   "url": "https://uscode.house.gov/us/usc/t15/s1278a/",
+   "current_through": "Public Law 119-162 (December 17, 2026), except for Public Law 119-155",
+   "fetched_on": "2026-12-25",
+   "sha256": "a2cfb421f4a92af5d2e1de7f2650e4791189ef45f296938211b381e586f79a07",
+   "bytes": 38756,
+   "quotes": [
+    {
+     "where": "§1278a(a)(1)",
+     "text": "any children’s product (as defined in section 3(a) of the Consumer Product Safety Act ( 15 U.S.C. 2052 (a))) that contains more lead than the limit established by paragraph (2) shall be treated as a banned hazardous substance under the Federal Hazardous Substances Act ( 15 U.S.C. 1261 et seq.)."
+    },
+    {
+     "where": "§1278a(a)(2)(B)",
+     "text": "the lead limit referred to in paragraph (1) is 300 parts per million total lead content by weight for any part of the product."
+    },
+    {
+     "where": "§1278a(a)(2)(C) 开头",
+     "text": "(C) 100 parts per million Except as provided in subparagraphs (D) and (E), beginning on the date that is 3 years after August 14, 2008, subparagraph (B) shall be applied by substituting"
+    },
+    {
+     "where": "§1278a(b) 标题",
+     "text": "(b) Exclusion of certain materials or products and inaccessible component parts"
+    },
+    {
+     "where": "页首",
+     "text": "The United States Code Online is current through Public Law 119-162 (December 17, 2026), except for Public Law 119-155."
+    }
+   ]
+  }
+ ],
+ "fr": [
+  {
+   "id": "FR-2026-12695",
+   "citation": "91 FR 37957",
+   "publication_date": "2026-06-24",
+   "title": "Notice of Commission Determination Regarding Technological Feasibility of Lead Content Reduction",
+   "url": "https://www.federalregister.gov/documents/2026/06/24/2026-12695/notice-of-commission-determination-regarding-technological-feasibility-of-lead-content-reduction",
+   "api_url": "https://www.federalregister.gov/api/v1/documents/2026-12695.json?fields%5B%5D=abstract&fields%5B%5D=action&fields%5B%5D=citation&fields%5B%5D=document_number&fields%5B%5D=publication_date&fields%5B%5D=title&fields%5B%5D=type&fields%5B%5D=html_url&fields%5B%5D=pdf_url&fields%5B%5D=start_page&fields%5B%5D=end_page",
+   "fetched_on": "2026-12-25",
+   "sha256": "0b246e263124125d84e0ebb70044412053fcd5c988a6848539514cddf6654bb9",
+   "bytes": 1125,
+   "quotes": [
+    {
+     "where": "标题",
+     "text": "Notice of Commission Determination Regarding Technological Feasibility of Lead Content Reduction"
+    },
+    {
+     "where": "摘要（SUMMARY）",
+     "text": "The Commission has determined that current regulations already require the lowest amount of lead that is technologically feasible to achieve. Therefore, the Commission is not revising these lead limits at this time."
+    }
+   ],
+   "not_read": "正文和 PDF 没读到：federalregister.gov 正文页跳转到 unblock.federalregister.gov 人机验证页，PDF 在 www.govinfo.gov（本环境被拒）"
+  }
+ ]
+}

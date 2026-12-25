@@ -73,6 +73,9 @@ def zh(vocab, kind, i):
     return vocab[kind].get(i, {}).get("zh", i)
 
 
+SRC_KIND = {"EC-": "eCFR 法规正文", "US-": "美国法典正文", "FR-": "联邦公报公告"}
+
+
 def sources_urls():
     """{source id: first https link in its sources.md row}"""
     out = {}
@@ -129,6 +132,17 @@ def build():
     tr = trends.compute(rows, vocab, as_of)
     events = trends.load_events()
     src_url = sources_urls()
+
+    def ecfr_links(rid):
+        ent = vocab["regulations"].get(rid, {})
+        if ent.get("source") is None:
+            return "—"
+        names = {"EC-1500": "16 CFR 1500.18", "US-1278a": "15 U.S.C. § 1278a"}
+        refs = (ent.get("ecfr") or []) + (ent.get("usc") or [])
+        if not refs:
+            return "待核"
+        return "、".join(f'<a href="{e(src_url.get(x, ""))}">{e(names.get(x, x.replace("EC-", "16 CFR ")))}</a>' for x in refs)
+
     cat_names = [cat_zh[c] for c in stats.CAT_ORDER]
     panels = []
     for kind in trends.YEAR_KINDS:
@@ -205,7 +219,8 @@ b.onchange=show;k.onchange=show;}})();
 <h2>危害后果</h2><p class="muted">一条召回可有多个危害后果，相加大于召回总数。</p>
 {table(['危害后果', '召回次数'], [[e(zh(vocab, 'hazards', h)), n] for h, n in st['hazards'].items()], (1,))}
 <h2>法规 / 标准</h2><p class="muted">只按召回危害原文写到的法规说法归类；原文没写法规的记为“原文未写明法规”，这不等于没有适用的强制标准（例如儿童风帽拉绳召回 21-114、22-202 原文没引用 16 CFR 1120）。一条召回可有多个，相加大于召回总数。</p>
-{table(['法规 / 标准', '召回次数'], [[e(zh(vocab, 'regulations', x)), f'<a href="list.html?regulation={x}">{n}</a>'] for x, n in st['regulations'].items()], (1,))}"""
+{table(['法规 / 标准', '法规正文', '召回次数'], [[e(zh(vocab, 'regulations', x)), ecfr_links(x), f'<a href="list.html?regulation={x}">{n}</a>'] for x, n in st['regulations'].items()], (2,))}
+<p class="muted">“法规正文”链接各法规的现行条文：16 CFR 各部分链接 eCFR（2026-12-25 按截至 2026-12-22 的版本核对，D-23）；总铅含量是法典条文，链接美国法典（D-24）。“联邦燃烧性要求（原文未写具体标准）”不对应某一部法规，没有链接。</p>"""
     pages["mechanisms.html"] = ("按机理", body)
 
     # ---------- prevention stages (batch 2: qualitative grouping, all inference)
@@ -275,7 +290,7 @@ b.onchange=show;k.onchange=show;}})();
             parts.append(f"<p>报告死亡 {len(f['deaths'])} 条；报告伤害 {len(f['injuries'])} 条（含报告死亡的）；原文报告危害事件发生 {len(f['events'])} 条（含报告伤害的，不进门槛，D-21）。按召回公告的伤害说明判定。</p>")
         parts.append(f"""<h3>典型召回（{len(f['typical'])} 条）</h3><p class="muted">按固定规则选：先报告死亡的，再报告伤害的，再按已披露的美国 Units 从大到小，再按日期从近到远。每条链接 CPSC 公告原文。</p>
 <ul>{''.join(rec_line(n) for n in f['typical'])}</ul>""")
-        items = "".join(f'<li>{e(it["text"])}<div class="muted">出处 <a href="{e(cardmod.source_url(srcrows.get(it["src"])))}">{e(it["src"])}</a>（CPSC 官方页面）原句：“{e(it["quote"])}”</div></li>' for it in c["facts"])
+        items = "".join(f'<li>{e(it["text"])}<div class="muted">出处 <a href="{e(cardmod.source_url(srcrows.get(it["src"])))}">{e(it["src"])}</a>（{SRC_KIND.get(it["src"][:3], "CPSC 官方页面")}）原句：“{e(it["quote"])}”</div></li>' for it in c["facts"])
         notes = "".join(f'<p class="muted">{e(n)}</p>' for n in c["notes"])
         parts.append(f"<h3>法规和测试方法</h3><ul>{items}</ul>{notes}<p class=\"muted\">完整来源登记见 <a href=\"{REPO_URL}/blob/main/sources.md\">sources.md</a>。</p></div>")
         stage_items = []
@@ -417,7 +432,7 @@ draw();})();
 <h2>待归类</h2><p>{', '.join(st['unclassified']) or '目前没有待归类的召回。'}</p>
 <h2>数据问题（警告，不阻止上线）</h2>
 {table(['问题', '条数（2020 年起全接口）'], [[e(k), v] for k, v in dist.get('data_issue_counts', {}).items()], (1,))}
-<h2>来源</h2><p>召回数据：CPSC 召回接口（SR-04）。法规出处：cpsc.gov 企业指引页（SR-05 至 SR-12）。完整来源登记见 <a href="{REPO_URL}/blob/main/sources.md">sources.md</a>。</p>"""
+<h2>来源</h2><p>召回数据：CPSC 召回接口（SR-04）。法规出处：cpsc.gov 企业指引页（SR-05 至 SR-16）、eCFR 法规正文（EC-xxxx，D-23）、美国法典和联邦公报（US-1278a、FR-2026-12695，D-24）。完整来源登记见 <a href="{REPO_URL}/blob/main/sources.md">sources.md</a>。</p>"""
     pages["method.html"] = ("口径与数据质量", body)
 
     for name, (title, b) in pages.items():

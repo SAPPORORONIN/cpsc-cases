@@ -39,11 +39,16 @@ Batch 2 adds (docs/architecture.md 3.6, 3.7 items 3 and 5):
   pages          the built prevention page says "推断", has no percentage and names no company from the records
   regulation-basis  every regulation label quotes text that cites a rule (standard, ban, regulation, requirement,
                  law, Act, violate, mandatory, substantial product hazard), never a bare substance keyword (D-22)
+D-23 adds:
+  ecfr           every regulation id with a source has official-text source rows: eCFR (vocab ecfr field -> EC-xxxx)
+                 or, for a statute, the US Code (vocab usc field -> US-xxxx; D-24); each in sources.md and
+                 sources/ecfr.json with link, fetch address, version, SHA-256 and verbatim quotes found in the row;
+                 an id without one must be listed as pending (warning, with the reason)
 Batch 3 adds (docs/architecture.md 3.4; D-19, D-20):
   cards          at most one card per cell; tiers per D-20; a cell meeting the threshold (>= 5 recalls, or a death or
                  injury reported) without a card, or a card whose cell fell below it, is a WARNING (daily data
-                 updates can cross the threshold; cards are written in a batch); every fact item quotes a registered cpsc.gov source
-                 word for word and adds no number the source row lacks; notes carry no numbers
+                 updates can cross the threshold; cards are written in a batch); every fact item quotes a registered cpsc.gov or
+                 ecfr.gov source word for word and adds no number the source row lacks; notes carry no numbers
   card-facts     every generated card number (count, years, rolling, mechanisms, subcategories, death and injury
                  lists, typical recalls) is recounted straight from the records; listed recalls link to cpsc.gov
   card-pages     each built card has the fact area before the inference area; the inference area says 推断,
@@ -69,6 +74,7 @@ import stats  # noqa: E402
 import prevention  # noqa: E402
 import trends  # noqa: E402
 import cards  # noqa: E402
+import ecfr  # noqa: E402
 
 DROP_RATIO = 0.99
 URL_RE = re.compile(r"^https://www\.cpsc\.gov/Recalls/\d{4}/\S+$")
@@ -466,6 +472,24 @@ def check_regulation_basis(res, rows):
     res.ok("regulation-basis", f"{n} regulation labels each quote text that cites a rule")
 
 
+def check_ecfr(res, vocab):
+    """D-23: every regulation id is backed by the official eCFR text (or listed as pending with the reason)."""
+    try:
+        reg = ecfr.load()
+    except Exception as exc:  # noqa: BLE001
+        res.fail("ecfr", f"sources/ecfr.json does not parse: {exc}")
+        return
+    bad, warn = ecfr.problems(reg, ecfr.source_rows(), vocab["regulations"])
+    for b in bad:
+        res.fail("ecfr", b)
+    for w in warn:
+        res.warn("ecfr", w)
+    n = sum(1 for e in vocab["regulations"].values() if e.get("ecfr"))
+    nu = sum(1 for e in vocab["regulations"].values() if e.get("usc") and not e.get("ecfr"))
+    res.ok("ecfr", f"{len(reg['entries'])} eCFR rows, {len(reg.get('usc', []))} US Code, {len(reg.get('fr', []))} Federal Register; "
+                   f"{n} regulation ids verified against eCFR, {nu} against the US Code, {len(warn)} pending")
+
+
 def check_batch2(res, rows, vocab):
     for b in prevention.problems(prevention.load(), vocab):
         res.fail("prevention", b)
@@ -562,6 +586,7 @@ def main(argv=None):
     check_counting(res, rows, vocab)
     check_audit(res)
     check_regulation_basis(res, rows)
+    check_ecfr(res, vocab)
     check_batch2(res, rows, vocab)
     return finish(res)
 

@@ -47,6 +47,23 @@
       ]
     },
     {
+      "mechanism": "flam-federal-unspecified",
+      "stages": [
+        {
+          "stage": "material-acceptance",
+          "why": "轻薄、起绒或拉毛面料在准入时就要有燃烧性依据。"
+        },
+        {
+          "stage": "testing-certification",
+          "why": "先确认产品适用哪条联邦燃烧性要求，再按它送检。"
+        },
+        {
+          "stage": "change-control",
+          "why": "换面料、换后整理工艺后重新确认。"
+        }
+      ]
+    },
+    {
       "mechanism": "flam-carpet-rug",
       "stages": [
         {

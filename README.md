@@ -35,7 +35,9 @@ golden/gold-1b.jsonl                金标准集 120 条
 audit/2026-12-25.json               第一次漏检审计（抽样和逐条判定）
 reports/findings-1b.md              1b 结果和需要知道的事
 .github/workflows/update.yml        定时更新、隔离、校验、自动提交和 Pages 部署
-sources.md                          来源登记
+sources.md                          来源登记（SR- 指引页，EC- eCFR 法规正文，US- 美国法典，FR- 联邦公报）
+sources/ecfr.json                   法规正文（eCFR、美国法典、联邦公报）的机读记录：链接、接口地址、版本日期、哈希、逐字摘录（D-23）
+reports/findings-ecfr.md            法规原文核对结果和待定事项
 scripts/                            拉取、标准化、报告、校验、看板（只用 Python 标准库）
 tests/                              测试（合成数据，不是 CPSC 记录）
 ```
@@ -54,6 +56,7 @@ python3 scripts/fetch.py --mode incremental   # 增量：LastPublishDate 在最�
 python3 scripts/normalize.py                  # 生成标准化记录
 python3 scripts/report.py                     # 生成分布报告
 python3 scripts/scope.py                      # 收录筛选
+python3 scripts/ecfr.py verify                # 重新从 eCFR、美国法典、联邦公报取正文，核对哈希和逐字摘录（要联网，手动运行）
 python3 scripts/classify.py                   # 四维分类
 python3 scripts/check.py                      # 全部校验
 python3 scripts/gold.py                       # 金标准集复现
@@ -87,6 +90,7 @@ python3 -m unittest discover -s tests         # 测试
 | gold | 金标准集全部复现 | 不合并 |
 | counting | 第 4 节计数口径的加总关系 | 不合并 |
 | audit | 漏检审计逐条判定完，估计值没超上限 | 不合并 |
+| ecfr | 每个法规 id 有正文出处（`vocab/regulations.json` 的 `ecfr`、`usc` 字段 → `sources.md` 的 EC、US 行和 `sources/ecfr.json`），摘录逐字在来源行里；没核到的列为待核（D-23、D-24） | 不合并（待核只警告） |
 | 数据问题 | 标题与链接不符、链接写法、日期顺序等（见分布报告第 12 节） | 只警告 |
 
 ## 标准化做了什么

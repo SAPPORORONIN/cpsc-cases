@@ -77,6 +77,13 @@
       "textile_material": true
     },
     {
+      "id": "flam-federal-unspecified",
+      "level": "mechanism",
+      "family": "fam-flam",
+      "zh": "不符合联邦燃烧性要求（原文未写具体标准）",
+      "textile_material": true
+    },
+    {
       "id": "flam-industry-standard",
       "level": "mechanism",
       "family": "fam-flam",
