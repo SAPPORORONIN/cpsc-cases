@@ -29,6 +29,7 @@ import trends  # noqa: E402
 import cards as cardmod  # noqa: E402
 import charts  # noqa: E402
 import prevention  # noqa: E402
+from site_style import CSS  # noqa: E402  (D-26: visual only)
 
 OUT = C.BUILD / "site"
 REPO_URL = "https://github.com/SAPPORORONIN/cpsc-cases"
@@ -37,20 +38,6 @@ NOTICE = ("这里的数字是<strong>召回次数</strong>，不是发生率或�
 MULTI = "一条召回可计入多个机理，各机理相加大于召回总数。"
 NAV = [("index.html", "总览"), ("years.html", "趋势"), ("mechanisms.html", "按机理"), ("prevention.html", "预防环节（推断）"), ("cards.html", "风险卡"), ("list.html", "召回列表"), ("method.html", "口径与数据质量")]
 YEAR_HEAD = {"calendar": "年份", "fiscal": "财年"}
-CSS = """
-body{font-family:-apple-system,"PingFang SC","Noto Sans CJK SC","Microsoft YaHei",sans-serif;margin:0;color:#1d1d1f;background:#fafafa;line-height:1.55}
-header{background:#1f3a5f;color:#fff;padding:14px 24px}header a{color:#fff;text-decoration:none;font-weight:600;font-size:20px}
-nav{background:#fff;border-bottom:1px solid #ddd;padding:8px 24px}nav a{margin-right:18px;color:#1f3a5f;text-decoration:none}nav a.on{font-weight:700;border-bottom:2px solid #1f3a5f}
-main{max-width:1180px;margin:0 auto;padding:18px 24px 48px}
-.notice{background:#fff8e6;border:1px solid #f0d58a;padding:10px 14px;border-radius:6px;font-size:14px;margin-bottom:18px}
-.cards{display:flex;gap:12px;flex-wrap:wrap}.card{background:#fff;border:1px solid #e3e3e3;border-radius:8px;padding:12px 16px;min-width:150px}
-.card .n{font-size:28px;font-weight:700;color:#1f3a5f}.card .l{font-size:13px;color:#555}
-table{border-collapse:collapse;background:#fff;margin:8px 0 18px;font-size:14px}th,td{border:1px solid #e1e1e1;padding:5px 9px;text-align:left;vertical-align:top}
-th{background:#f1f4f8}td.num,th.num{text-align:right}.muted{color:#666;font-size:13px}.tag{display:inline-block;background:#eef2f7;border-radius:4px;padding:0 6px;margin:1px 2px;font-size:12px}
-.cell0{color:#bbb}.cellhi{background:#e4ecf7;font-weight:600}details summary{cursor:pointer;color:#1f3a5f}.filters select{margin:0 10px 8px 0}
-.minis{display:flex;flex-wrap:wrap;gap:6px 14px}.chart{margin:6px 0 4px}.fact{background:#fff;border:1px solid #e3e3e3;border-radius:8px;padding:6px 16px 10px}.infer{background:#f3f0fa;border:1px solid #d6cdee;border-radius:8px;padding:6px 16px 10px;margin-top:18px}.infer h2,.infer h3{border-color:#d6cdee}.badge{display:inline-block;background:#6a4ce2;color:#fff;border-radius:4px;padding:0 7px;font-size:12px;margin-left:6px;vertical-align:middle}
-h2{margin-top:28px;border-bottom:1px solid #ddd;padding-bottom:4px}footer{font-size:12px;color:#777;margin-top:30px}
-"""
 
 
 def e(x):
@@ -59,9 +46,9 @@ def e(x):
 
 def page(name, title, body, as_of):
     nav = "".join(f'<a href="{h}" class="{"on" if h == name else ""}">{t}</a>' for h, t in NAV)
-    return f"""<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+    return f"""<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light dark">
 <title>{e(title)} · CPSC CASES</title><style>{CSS}</style></head><body>
-<header><a href="index.html">CPSC CASES</a> <span style="opacity:.8">美国 CPSC 纺织相关消费品召回看板</span></header><nav>{nav}</nav><main>
+<header><a href="index.html">CPSC CASES</a> <span class="sub" style="opacity:.8">美国 CPSC 纺织相关消费品召回看板</span></header><nav>{nav}</nav><main>
 <div class="notice">{NOTICE}</div><h1>{e(title)}</h1>{body}
 <footer>数据：CPSC 官方召回接口，截至 {e(as_of)}（UTC 取数时间）。每条召回都链接到 cpsc.gov 公告原文。源码和来源登记：<a href="{REPO_URL}">{REPO_URL}</a></footer>
 </main></body></html>"""
@@ -88,9 +75,9 @@ def sources_urls():
 
 
 def table(headers, rows, num_cols=()):
-    h = "".join(f'<th class="{"num" if i in num_cols else ""}">{x}</th>' for i, x in enumerate(headers))
+    h = "".join(f'<th scope="col" class="{"num" if i in num_cols else ""}">{x}</th>' for i, x in enumerate(headers))
     b = "".join("<tr>" + "".join(f'<td class="{"num" if i in num_cols else ""}">{c}</td>' for i, c in enumerate(r)) + "</tr>" for r in rows)
-    return f"<table><tr>{h}</tr>{b}</table>"
+    return f'<div class="tbl"><table><thead><tr>{h}</tr></thead><tbody>{b}</tbody></table></div>'
 
 
 def fmt(n):
@@ -333,7 +320,7 @@ b.onchange=show;k.onchange=show;}})();
 一条召回可计入多个机理。</p>
 <div class="filters">类目 <select id="f-cat"></select> 矩阵行 <select id="f-row"></select> 机理族 <select id="f-family"></select>
 机理 <select id="f-mech"></select> 法规 <select id="f-reg"></select> 年份 <select id="f-year"></select> <span id="count" class="muted"></span></div>
-<table id="list"><thead><tr><th>召回日期</th><th>编号</th><th>标题 / 产品</th><th>类目</th><th>失效机理</th><th>法规</th><th class="num">美国 Units</th><th>公司 / 产地</th></tr></thead><tbody></tbody></table>
+<div class="tbl"><table id="list"><thead><tr><th>召回日期</th><th>编号</th><th>标题 / 产品</th><th>类目</th><th>失效机理</th><th>法规</th><th class="num">美国 Units</th><th>公司 / 产地</th></tr></thead><tbody></tbody></table></div>
 <script>
 (async function(){
 const d=await (await fetch('data/recalls.json')).json();const L=d.labels;const R=d.recalls;
