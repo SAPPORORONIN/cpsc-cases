@@ -4,7 +4,7 @@
 
 ## 1. 概况
 
-- 最近一次全量取数：2026-12-25T02:12:37Z（UTC），来源 `https://www.saferproducts.gov/RestWebServices/Recall`，按 `RecallDateStart`/`RecallDateEnd` 逐年分段拉取
+- 最近一次全量取数：2026-12-27T16:58:44Z（UTC），来源 `https://www.saferproducts.gov/RestWebServices/Recall`，按 `RecallDateStart`/`RecallDateEnd` 逐年分段拉取
 - 全接口记录数（全部年份，按 RecallID 去重）：**10144**；接口返回条目 10144；分段重叠且内容不同的记录 0 条
 - 不带日期条件的整表查询返回 10144 条；逐年分段没拉到、靠整表补上的 0 条
 - 2020-01-01 起的记录（本项目范围，未筛类目）：**2393** 条，召回日期从 2020-01-09 到 2026-12-17
